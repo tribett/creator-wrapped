@@ -325,6 +325,14 @@ class ChurchGate(unittest.TestCase):
         self.assertTrue(any("'ava'" in x for x in e))
         self.assertNotIn("Ava", json.dumps(st["privacy"]))
 
+    def test_blocked_name_variants(self):
+        for shown in ("Ava's favorite day", "Ava\u2019s favorite day", "AVA CARTER read", "Thanks to Jos\u00e9!"):
+            st = church_story()
+            st.setdefault("privacy", {})["blocked_names"] = [W.name_hash(n) for n in ("Ava Carter", "Ava", "Jose")]
+            st["outputs"]["slides"]["slides"][3]["headline"] = shown
+            e, _ = errs(signed(st))
+            self.assertTrue(any("must never appear" in x for x in e), shown)
+
     def test_masked_count_does_not_authorize_digits(self):
         st = church_story()
         st["claims"].append({"id": "camp", "kind": "number", "scope": "total", "area": "registrations", "audience": "students",

@@ -22,7 +22,7 @@ Commands (PROJECT is a folder holding story.json):
   doctor                                                    report which tools are available
 """
 import argparse, concurrent.futures as cf, datetime as dt, hashlib, html, json, os, re, shutil
-import subprocess, sys, tempfile
+import subprocess, sys, tempfile, unicodedata
 from pathlib import Path
 
 SKILL_DIR = Path(__file__).resolve().parent.parent
@@ -334,8 +334,17 @@ def church_numbers(text):
     return number_tokens(SPELLED_RE.sub(_spelled, LESS_THAN_10.sub(" ", text or "")))
 
 
+def name_words(text):
+    """Words for name matching, the same way everywhere: accents folded, possessives and apostrophes dropped
+    ("Ava’s" -> "ava", "José" -> "jose", "O'Brien" -> "obrien")."""
+    t = (text or "").replace("\u2019", "'").replace("\u2018", "'").replace("`", "'")
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"'s\b", "", t)
+    return re.findall(r"[a-z]+", t.replace("'", "").replace("`", ""))
+
+
 def name_hash(name):
-    return hashlib.sha256(" ".join(re.findall(r"[a-z']+", name.lower())).encode()).hexdigest()
+    return hashlib.sha256(" ".join(name_words(name)).encode()).hexdigest()
 
 
 def blocked_name_hits(story, text):
@@ -343,7 +352,7 @@ def blocked_name_hits(story, text):
     blocked = set(((story.get("privacy") or {}).get("blocked_names")) or [])
     if not blocked:
         return []
-    words = re.findall(r"[a-z']+", (text or "").lower())
+    words = name_words(text)
     hits = []
     for n in (1, 2, 3):
         for i in range(len(words) - n + 1):
@@ -1435,7 +1444,7 @@ def cmd_block_name(a):
     pr = story.setdefault("privacy", {})
     have = set(pr.get("blocked_names") or [])
     for n in a.names:
-        parts = re.findall(r"[a-z']+", n.lower())
+        parts = name_words(n)
         for form in {" ".join(parts), parts[0] if parts else ""} - {""}:
             have.add(hashlib.sha256(form.encode()).hexdigest())
     pr["blocked_names"] = sorted(have)

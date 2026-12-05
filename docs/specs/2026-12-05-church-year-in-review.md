@@ -1,6 +1,6 @@
 # church-year-in-review — spec
 
-Status: decided in a /grilling session on 2026-12-05 (24 answers from Michael). Built and shipped in v1.2.0.
+Status: decided in a /grilling session on 2026-12-05 (24 answers from Michael). Built and shipped in v1.2.0 (v1.2.1: name-matching fix).
 Target: built, gated and public this weekend (Dec 5–6, 2026).
 
 ## What it is
