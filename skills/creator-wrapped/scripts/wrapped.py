@@ -334,13 +334,16 @@ def church_numbers(text):
     return number_tokens(SPELLED_RE.sub(_spelled, LESS_THAN_10.sub(" ", text or "")))
 
 
+NAME_HASH_VERSION = 2   # bump whenever name_words() changes: older hashes can't be matched and must be re-entered
+
+
 def name_words(text):
     """Words for name matching, the same way everywhere: accents folded, possessives and apostrophes dropped
     ("Ava’s" -> "ava", "José" -> "jose", "O'Brien" -> "obrien")."""
     t = (text or "").replace("\u2019", "'").replace("\u2018", "'").replace("`", "'")
-    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
-    t = re.sub(r"'s\b", "", t)
-    return re.findall(r"[a-z]+", t.replace("'", "").replace("`", ""))
+    t = "".join(c for c in unicodedata.normalize("NFKD", t) if unicodedata.category(c) != "Mn").casefold()
+    t = re.sub(r"'s\b", "", t).replace("'", "")
+    return re.findall(r"[^\W\d_]+", t)   # any script's letters; dashes, bullets, emoji and the rest separate words
 
 
 def name_hash(name):
@@ -352,6 +355,8 @@ def blocked_name_hits(story, text):
     blocked = set(((story.get("privacy") or {}).get("blocked_names")) or [])
     if not blocked:
         return []
+    if (story.get("privacy") or {}).get("blocked_names_version") != NAME_HASH_VERSION:
+        return ["(blocked names saved by an older version: delete privacy.blocked_names and run block-name again)"]
     words = name_words(text)
     hits = []
     for n in (1, 2, 3):
@@ -1443,11 +1448,17 @@ def cmd_block_name(a):
     story = load_story(a.project)
     pr = story.setdefault("privacy", {})
     have = set(pr.get("blocked_names") or [])
+    if have and pr.get("blocked_names_version") != NAME_HASH_VERSION:
+        raise WrappedError("privacy.blocked_names was saved by an older version and can't be matched. "
+                           "Delete it from story.json, then block every name again.")
     for n in a.names:
         parts = name_words(n)
+        if not parts:
+            raise WrappedError(f"'{n}' has no letters to match on; nothing was blocked. Check the spelling.")
         for form in {" ".join(parts), parts[0] if parts else ""} - {""}:
             have.add(hashlib.sha256(form.encode()).hexdigest())
     pr["blocked_names"] = sorted(have)
+    pr["blocked_names_version"] = NAME_HASH_VERSION
     save_story(a.project, story)
     print(f"blocked {len(a.names)} name(s); stored as hashes only")
     return 0

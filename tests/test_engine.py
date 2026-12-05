@@ -320,18 +320,38 @@ class ChurchGate(unittest.TestCase):
     def test_blocked_name_from_staff_notes(self):
         st = church_story()
         st.setdefault("privacy", {})["blocked_names"] = [W.name_hash("Ava Carter"), W.name_hash("Ava")]
+        st["privacy"]["blocked_names_version"] = W.NAME_HASH_VERSION
         st["outputs"]["slides"]["slides"][3]["headline"] = "Thank you, Ava"
         e, _ = errs(signed(st))
         self.assertTrue(any("'ava'" in x for x in e))
         self.assertNotIn("Ava", json.dumps(st["privacy"]))
 
     def test_blocked_name_variants(self):
-        for shown in ("Ava's favorite day", "Ava\u2019s favorite day", "AVA CARTER read", "Thanks to Jos\u00e9!"):
+        for shown in ("Ava's favorite day", "Ava\u2019s favorite day", "AVA CARTER read", "Thanks to Jos\u00e9!",
+                      "Ava\u2014Carter", "Ava\u2013Carter", "Ava\u2022Carter", "Ava\U0001F600Carter", "\u0410\u043d\u044f sang"):
             st = church_story()
-            st.setdefault("privacy", {})["blocked_names"] = [W.name_hash(n) for n in ("Ava Carter", "Ava", "Jose")]
+            st.setdefault("privacy", {})["blocked_names"] = [W.name_hash(n) for n in ("Ava Carter", "Ava", "Jose", "\u0410\u043d\u044f")]
+            st["privacy"]["blocked_names_version"] = W.NAME_HASH_VERSION
             st["outputs"]["slides"]["slides"][3]["headline"] = shown
             e, _ = errs(signed(st))
             self.assertTrue(any("must never appear" in x for x in e), shown)
+
+    def test_old_blocked_names_fail_closed(self):
+        st = church_story()
+        st.setdefault("privacy", {})["blocked_names"] = ["0" * 64]
+        e, _ = errs(signed(st))
+        self.assertTrue(any("older version" in x for x in e))
+
+    def test_block_name_cli(self):
+        with tempfile.TemporaryDirectory() as d:
+            Path(d, "story.json").write_text(json.dumps(church_story()))
+            r = subprocess.run([sys.executable, str(ENGINE), "block-name", d, "---"], capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0)
+            subprocess.run([sys.executable, str(ENGINE), "block-name", d, "Ava Carter"], check=True, capture_output=True)
+            st = json.loads(Path(d, "story.json").read_text())
+        self.assertEqual(st["privacy"]["blocked_names_version"], W.NAME_HASH_VERSION)
+        self.assertNotIn("Ava", json.dumps(st))
+        self.assertEqual(set(st["privacy"]["blocked_names"]), {W.name_hash("Ava Carter"), W.name_hash("Ava")})
 
     def test_masked_count_does_not_authorize_digits(self):
         st = church_story()
