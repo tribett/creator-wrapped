@@ -1,0 +1,542 @@
+{
+ "note": "Planning Center People via MCP: profiles created, and the 'Baptism date' custom field",
+ "people_created": [
+  {
+   "name": "Gabe Kowalski",
+   "created_at": "2026-01-12",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Elena Quinn",
+   "created_at": "2026-07-30",
+   "membership": "Member"
+  },
+  {
+   "name": "Noah Mbeki",
+   "created_at": "2026-05-12",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Caleb Haddad",
+   "created_at": "2026-08-18",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Reid Fischer",
+   "created_at": "2026-04-15",
+   "membership": "Attender"
+  },
+  {
+   "name": "Luke Ortiz",
+   "created_at": "2026-04-19",
+   "membership": "Member"
+  },
+  {
+   "name": "Jordan Fischer",
+   "created_at": "2026-06-05",
+   "membership": "Member"
+  },
+  {
+   "name": "Caleb Diaz",
+   "created_at": "2026-08-31",
+   "membership": "Member"
+  },
+  {
+   "name": "Dev Diaz",
+   "created_at": "2026-07-12",
+   "membership": "Member"
+  },
+  {
+   "name": "Elena Sato",
+   "created_at": "2026-02-08",
+   "membership": "Member"
+  },
+  {
+   "name": "June Kowalski",
+   "created_at": "2026-04-28",
+   "membership": "Member"
+  },
+  {
+   "name": "Joy Vance",
+   "created_at": "2026-08-21",
+   "membership": "Attender"
+  },
+  {
+   "name": "Theo Kowalski",
+   "created_at": "2026-04-26",
+   "membership": "Member"
+  },
+  {
+   "name": "Caleb Iverson",
+   "created_at": "2026-10-28",
+   "membership": "Member"
+  },
+  {
+   "name": "Gabe Quinn",
+   "created_at": "2026-07-20",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Zoe Bennett",
+   "created_at": "2026-08-07",
+   "membership": "Attender"
+  },
+  {
+   "name": "Caleb Vance",
+   "created_at": "2026-07-14",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Noah Kowalski",
+   "created_at": "2026-04-11",
+   "membership": "Member"
+  },
+  {
+   "name": "Luke Okafor",
+   "created_at": "2026-09-13",
+   "membership": "Member"
+  },
+  {
+   "name": "Eli Mbeki",
+   "created_at": "2026-11-30",
+   "membership": "Attender"
+  },
+  {
+   "name": "Nora Quinn",
+   "created_at": "2026-06-23",
+   "membership": "Member"
+  },
+  {
+   "name": "Reid Quinn",
+   "created_at": "2026-09-02",
+   "membership": "Attender"
+  },
+  {
+   "name": "Ivy Iverson",
+   "created_at": "2026-07-28",
+   "membership": "Member"
+  },
+  {
+   "name": "Lena Nguyen",
+   "created_at": "2026-03-11",
+   "membership": "Member"
+  },
+  {
+   "name": "Leah Hale",
+   "created_at": "2026-01-12",
+   "membership": "Attender"
+  },
+  {
+   "name": "Rosa Ortiz",
+   "created_at": "2026-09-28",
+   "membership": "Attender"
+  },
+  {
+   "name": "Leah Reyes",
+   "created_at": "2026-11-17",
+   "membership": "Attender"
+  },
+  {
+   "name": "Sam Kowalski",
+   "created_at": "2026-08-04",
+   "membership": "Member"
+  },
+  {
+   "name": "Owen Brooks",
+   "created_at": "2026-11-07",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Ben Diaz",
+   "created_at": "2026-09-29",
+   "membership": "Member"
+  },
+  {
+   "name": "Anna Quinn",
+   "created_at": "2026-01-12",
+   "membership": "Attender"
+  },
+  {
+   "name": "Esme Fischer",
+   "created_at": "2026-01-27",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Avery Kowalski",
+   "created_at": "2026-10-07",
+   "membership": "Member"
+  },
+  {
+   "name": "Lena Bennett",
+   "created_at": "2026-04-21",
+   "membership": "Attender"
+  },
+  {
+   "name": "Jonah Lindqvist",
+   "created_at": "2026-07-03",
+   "membership": "Member"
+  },
+  {
+   "name": "Priya Hale",
+   "created_at": "2026-01-13",
+   "membership": "Member"
+  },
+  {
+   "name": "Reid Sato",
+   "created_at": "2026-07-27",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Asher Vance",
+   "created_at": "2026-05-08",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Miles Nguyen",
+   "created_at": "2026-03-02",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Jordan Mbeki",
+   "created_at": "2026-05-16",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Sam Okafor",
+   "created_at": "2026-10-26",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Wren Ortiz",
+   "created_at": "2026-04-19",
+   "membership": "Member"
+  },
+  {
+   "name": "Reid Ortiz",
+   "created_at": "2026-06-22",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Grace Ortiz",
+   "created_at": "2026-01-15",
+   "membership": "Attender"
+  },
+  {
+   "name": "Rosa Kowalski",
+   "created_at": "2026-11-08",
+   "membership": "Member"
+  },
+  {
+   "name": "Esme Carter",
+   "created_at": "2026-10-08",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Joy Vance",
+   "created_at": "2026-06-13",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Gabe Diaz",
+   "created_at": "2026-08-09",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Miles Quinn",
+   "created_at": "2026-03-29",
+   "membership": "Attender"
+  },
+  {
+   "name": "Esme Vance",
+   "created_at": "2026-06-28",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Leah Carter",
+   "created_at": "2026-09-03",
+   "membership": "Attender"
+  },
+  {
+   "name": "Eli Carter",
+   "created_at": "2026-09-10",
+   "membership": "Member"
+  },
+  {
+   "name": "Eli Patel",
+   "created_at": "2026-10-06",
+   "membership": "Member"
+  },
+  {
+   "name": "Jordan Brooks",
+   "created_at": "2026-06-15",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Hank Bennett",
+   "created_at": "2026-09-09",
+   "membership": "Member"
+  },
+  {
+   "name": "Zoe Fischer",
+   "created_at": "2025-03-30",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Hank Kowalski",
+   "created_at": "2025-10-08",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Joy Lindqvist",
+   "created_at": "2025-02-04",
+   "membership": "Attender"
+  },
+  {
+   "name": "Theo Lindqvist",
+   "created_at": "2025-10-05",
+   "membership": "Member"
+  },
+  {
+   "name": "Grace Brooks",
+   "created_at": "2025-08-23",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Jonah Bennett",
+   "created_at": "2025-10-28",
+   "membership": "Attender"
+  },
+  {
+   "name": "Sam Kowalski",
+   "created_at": "2025-07-14",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Elena Sato",
+   "created_at": "2025-04-13",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Sam Haddad",
+   "created_at": "2025-03-19",
+   "membership": "Attender"
+  },
+  {
+   "name": "Hazel Hale",
+   "created_at": "2025-02-27",
+   "membership": "Attender"
+  },
+  {
+   "name": "Anna Nguyen",
+   "created_at": "2025-05-01",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Priya Okafor",
+   "created_at": "2025-05-18",
+   "membership": "Attender"
+  },
+  {
+   "name": "Asher Hale",
+   "created_at": "2025-07-16",
+   "membership": "Attender"
+  },
+  {
+   "name": "Dev Brooks",
+   "created_at": "2025-08-11",
+   "membership": "Member"
+  },
+  {
+   "name": "Theo Haddad",
+   "created_at": "2025-06-19",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Ben Carter",
+   "created_at": "2025-06-17",
+   "membership": "Attender"
+  },
+  {
+   "name": "Jonah Hale",
+   "created_at": "2025-03-02",
+   "membership": "Member"
+  },
+  {
+   "name": "Ivy Ortiz",
+   "created_at": "2025-06-01",
+   "membership": "Attender"
+  },
+  {
+   "name": "Marcus Nguyen",
+   "created_at": "2025-11-22",
+   "membership": "Member"
+  },
+  {
+   "name": "Maya Morgan",
+   "created_at": "2025-11-01",
+   "membership": "Attender"
+  },
+  {
+   "name": "Hank Lindqvist",
+   "created_at": "2025-07-16",
+   "membership": "Attender"
+  },
+  {
+   "name": "Hazel Kowalski",
+   "created_at": "2025-06-30",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Joy Brooks",
+   "created_at": "2025-01-30",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Reid Patel",
+   "created_at": "2025-07-01",
+   "membership": "Member"
+  },
+  {
+   "name": "Esme Reyes",
+   "created_at": "2025-02-14",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Rosa Iverson",
+   "created_at": "2025-06-02",
+   "membership": "Member"
+  },
+  {
+   "name": "Asher Iverson",
+   "created_at": "2025-11-20",
+   "membership": "Attender"
+  },
+  {
+   "name": "Rosa Mbeki",
+   "created_at": "2025-08-31",
+   "membership": "Member"
+  },
+  {
+   "name": "Jonah Nguyen",
+   "created_at": "2025-11-22",
+   "membership": "Attender"
+  },
+  {
+   "name": "Jonah Kowalski",
+   "created_at": "2025-05-11",
+   "membership": "Member"
+  },
+  {
+   "name": "Miles Lindqvist",
+   "created_at": "2025-11-06",
+   "membership": "Member"
+  },
+  {
+   "name": "Avery Patel",
+   "created_at": "2025-03-12",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Joy Mbeki",
+   "created_at": "2025-10-09",
+   "membership": "Attender"
+  },
+  {
+   "name": "Elena Fischer",
+   "created_at": "2025-05-10",
+   "membership": "Member"
+  },
+  {
+   "name": "Sam Vance",
+   "created_at": "2025-08-27",
+   "membership": "Attender"
+  },
+  {
+   "name": "Elena Hale",
+   "created_at": "2025-06-04",
+   "membership": "Visitor"
+  },
+  {
+   "name": "Asher Patel",
+   "created_at": "2025-03-22",
+   "membership": "Member"
+  },
+  {
+   "name": "Luke Nguyen",
+   "created_at": "2025-11-03",
+   "membership": "Attender"
+  },
+  {
+   "name": "Wren Brooks",
+   "created_at": "2025-06-25",
+   "membership": "Attender"
+  },
+  {
+   "name": "Theo Haddad",
+   "created_at": "2025-08-09",
+   "membership": "Member"
+  },
+  {
+   "name": "Priya Ortiz",
+   "created_at": "2025-08-11",
+   "membership": "Member"
+  }
+ ],
+ "baptism_field": [
+  {
+   "person_name": "Priya Sato",
+   "field": "Baptism date",
+   "value": "2026-02-02"
+  },
+  {
+   "person_name": "Ruby Fischer",
+   "field": "Baptism date",
+   "value": "2026-01-11"
+  },
+  {
+   "person_name": "Abe Reyes",
+   "field": "Baptism date",
+   "value": "2026-10-11"
+  },
+  {
+   "person_name": "Jonah Okafor",
+   "field": "Baptism date",
+   "value": "2026-03-20"
+  },
+  {
+   "person_name": "Leah Okafor",
+   "field": "Baptism date",
+   "value": "2026-08-28"
+  },
+  {
+   "person_name": "Wren Carter",
+   "field": "Baptism date",
+   "value": "2026-10-15"
+  },
+  {
+   "person_name": "Jordan Bennett",
+   "field": "Baptism date",
+   "value": "2026-05-08"
+  },
+  {
+   "person_name": "Reid Nguyen",
+   "field": "Baptism date",
+   "value": "2026-05-08"
+  },
+  {
+   "person_name": "Eli Quinn",
+   "field": "Baptism date",
+   "value": "2025-10-01"
+  },
+  {
+   "person_name": "Reid Morgan",
+   "field": "Baptism date",
+   "value": "2025-08-23"
+  },
+  {
+   "person_name": "Jordan Haddad",
+   "field": "Baptism date",
+   "value": "2025-08-16"
+  }
+ ]
+}

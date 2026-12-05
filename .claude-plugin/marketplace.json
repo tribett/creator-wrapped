@@ -1,6 +1,6 @@
 {
   "name": "creator-wrapped",
-  "description": "creator-wrapped: a year-end Wrapped skill for creators (LinkedIn carousel or YouTube Short).",
+  "description": "creator-wrapped: year-end Wrapped skills for creators (LinkedIn carousel, YouTube Short) and churches (Planning Center year in review).",
   "owner": {
     "name": "Michael Tribett",
     "url": "https://tribett.dev"
@@ -9,7 +9,7 @@
     {
       "name": "creator-wrapped",
       "source": "./",
-      "description": "Year-end Wrapped for creators: interview, story pitches, LinkedIn carousel or YouTube Short."
+      "description": "Year-end Wrapped for creators (carousel or Short) and churches (Sunday video, members-meeting slides, social carousel from Planning Center)."
     }
   ]
 }

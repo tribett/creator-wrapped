@@ -1,0 +1,1297 @@
+{
+ "note": "Planning Center Groups via MCP: groups with members, group events with attendance",
+ "groups": [
+  {
+   "id": "g0",
+   "name": "Tuesday Group",
+   "group_type": "Small Groups",
+   "members": [
+    "Tess Lindqvist",
+    "Elena Mbeki",
+    "Ben Patel",
+    "Esme Bennett",
+    "Theo Reyes",
+    "Sam Fischer",
+    "Jonah Diaz",
+    "Hank Reyes",
+    "Clara Fischer",
+    "Eli Reyes",
+    "Abe Carter"
+   ]
+  },
+  {
+   "id": "g1",
+   "name": "Thursday Group",
+   "group_type": "Small Groups",
+   "members": [
+    "Abe Patel",
+    "Nora Bennett",
+    "Nora Reyes",
+    "Zoe Hale",
+    "Leah Vance",
+    "Priya Lindqvist",
+    "Priya Diaz",
+    "June Hale",
+    "Owen Bennett"
+   ]
+  },
+  {
+   "id": "g2",
+   "name": "Youth Group",
+   "group_type": "Students",
+   "members": [
+    "Avery Vance",
+    "Ruby Okafor",
+    "Avery Vance",
+    "Theo Reyes"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "group_id": "g0",
+   "starts_at": "2026-01-13",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-01-20",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-01-27",
+   "attended_count": 10
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-02-03",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-02-10",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-02-17",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-02-24",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-03-03",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-03-10",
+   "attended_count": 10
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-03-17",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-03-24",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-03-31",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-04-07",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-04-14",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-04-28",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-05-05",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-05-12",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-05-19",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-05-26",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-06-16",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-06-23",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-06-30",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-07-07",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-07-14",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-07-21",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-07-28",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-08-04",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-08-25",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-09-01",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-09-08",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-09-15",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-09-22",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-09-29",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-10-06",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-10-20",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-10-27",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-11-10",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2026-11-24",
+   "attended_count": 10
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-01-07",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-01-14",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-01-21",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-01-28",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-02-11",
+   "attended_count": 10
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-02-18",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-02-25",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-03-04",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-03-11",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-03-25",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-04-01",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-04-08",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-04-15",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-04-22",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-05-06",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-05-13",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-05-20",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-05-27",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-06-03",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-06-10",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-06-17",
+   "attended_count": 10
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-06-24",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-07-01",
+   "attended_count": 10
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-07-08",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-07-15",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-07-22",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-07-29",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-08-05",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-08-12",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-08-19",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-08-26",
+   "attended_count": 10
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-09-02",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-09-09",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-09-16",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-09-23",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-09-30",
+   "attended_count": 10
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-10-07",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-10-21",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-10-28",
+   "attended_count": 9
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-11-04",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-11-11",
+   "attended_count": 10
+  },
+  {
+   "group_id": "g0",
+   "starts_at": "2025-11-18",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-01-01",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-01-08",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-01-15",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-01-22",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-01-29",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-02-05",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-02-19",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-02-26",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-03-05",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-03-12",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-03-19",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-04-02",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-04-16",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-04-23",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-04-30",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-05-07",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-05-14",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-05-28",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-06-04",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-06-11",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-06-18",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-06-25",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-07-02",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-07-16",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-07-23",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-07-30",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-08-06",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-08-13",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-08-20",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-08-27",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-09-03",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-09-10",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-09-17",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-09-24",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-10-08",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-10-15",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-10-22",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-10-29",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-11-05",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-11-12",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-11-19",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2026-11-26",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-01-02",
+   "attended_count": 4
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-01-09",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-01-16",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-01-23",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-01-30",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-02-06",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-02-13",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-02-20",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-03-06",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-03-13",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-03-20",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-03-27",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-04-03",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-04-10",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-04-17",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-04-24",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-05-01",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-05-08",
+   "attended_count": 4
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-05-15",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-05-22",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-05-29",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-06-05",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-06-12",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-06-19",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-06-26",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-07-03",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-07-10",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-07-17",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-07-24",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-07-31",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-08-07",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-08-14",
+   "attended_count": 8
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-08-28",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-09-04",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-09-11",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-09-18",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-09-25",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-10-02",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-10-09",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-10-16",
+   "attended_count": 5
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-10-23",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-11-06",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-11-13",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-11-20",
+   "attended_count": 6
+  },
+  {
+   "group_id": "g1",
+   "starts_at": "2025-11-27",
+   "attended_count": 7
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-01-07",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-01-14",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-01-21",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-02-04",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-02-11",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-02-25",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-03-04",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-03-11",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-03-18",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-03-25",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-04-01",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-04-08",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-04-22",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-04-29",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-05-06",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-05-20",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-05-27",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-06-03",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-06-10",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-06-17",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-06-24",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-07-08",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-07-22",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-07-29",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-08-05",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-08-12",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-08-19",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-08-26",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-09-02",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-09-09",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-09-16",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-09-23",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-10-07",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-10-14",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-10-21",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-10-28",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-11-04",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-11-11",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-11-18",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2026-11-25",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-01-01",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-01-08",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-01-15",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-01-22",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-01-29",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-02-05",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-02-19",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-02-26",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-03-05",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-03-12",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-03-19",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-03-26",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-04-02",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-04-09",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-04-16",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-04-23",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-04-30",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-05-14",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-05-21",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-05-28",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-06-04",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-06-11",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-07-09",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-07-16",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-07-23",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-07-30",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-08-06",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-08-13",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-08-20",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-08-27",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-09-03",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-09-10",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-09-24",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-10-01",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-10-08",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-10-15",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-10-22",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-10-29",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-11-05",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-11-12",
+   "attended_count": 2
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-11-19",
+   "attended_count": 3
+  },
+  {
+   "group_id": "g2",
+   "starts_at": "2025-11-26",
+   "attended_count": 3
+  }
+ ]
+}

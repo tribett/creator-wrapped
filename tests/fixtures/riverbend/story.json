@@ -1,0 +1,497 @@
+{
+  "schema": "wrapped/2",
+  "kind": "church",
+  "year": 2026,
+  "period": {
+    "start": "2026-01-01",
+    "end": "2026-12-05",
+    "compare": {
+      "start": "2025-01-01",
+      "end": "2025-12-05"
+    }
+  },
+  "church": {
+    "name": "Riverbend Community Church",
+    "handle": "",
+    "website": "https://example.org",
+    "pastor": "Pastor Dana Reyes"
+  },
+  "brand": {
+    "colors": {
+      "ground": "#f3efe7",
+      "ink": "#1d2a3a",
+      "moment": "#b5452f",
+      "work": "#e8b4a0",
+      "people": "#2f5d50",
+      "proof": "#e9b949"
+    },
+    "logo": "logo",
+    "confirmed": true,
+    "from": "example.org (fake test church)"
+  },
+  "privacy": {
+    "giving_optin": null
+  },
+  "audience": {
+    "who": "",
+    "remember": ""
+  },
+  "interview": [],
+  "sources": [
+    {
+      "id": "logo",
+      "type": "logo",
+      "path": "sources/logo.svg",
+      "description": "Church logo",
+      "share_ok": true
+    },
+    {
+      "id": "pc-services",
+      "type": "planning-center",
+      "description": "Planning Center Services: plans, songs, team positions filled",
+      "share_ok": true
+    },
+    {
+      "id": "pc-checkins",
+      "type": "planning-center",
+      "description": "Planning Center Check-Ins: headcounts and check-ins by event",
+      "share_ok": true
+    },
+    {
+      "id": "pc-groups",
+      "type": "planning-center",
+      "description": "Planning Center Groups: active groups, events, attendance",
+      "share_ok": true
+    },
+    {
+      "id": "pc-reg",
+      "type": "planning-center",
+      "description": "Planning Center Registrations: signups",
+      "share_ok": true
+    },
+    {
+      "id": "pc-people",
+      "type": "planning-center",
+      "description": "Planning Center People: new profiles, membership, baptisms field",
+      "share_ok": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "sundays",
+      "kind": "number",
+      "scope": "total",
+      "area": "services",
+      "audience": "all",
+      "source": "pc-services",
+      "text": "104 services planned, up from 101 in 2025",
+      "value": 104,
+      "share_ok": true,
+      "compare_value": 101
+    },
+    {
+      "id": "songs",
+      "kind": "number",
+      "scope": "total",
+      "area": "services",
+      "audience": "all",
+      "source": "pc-services",
+      "text": "412 songs sung",
+      "value": 412,
+      "share_ok": true
+    },
+    {
+      "id": "serving",
+      "kind": "number",
+      "scope": "total",
+      "area": "services",
+      "audience": "all",
+      "source": "pc-services",
+      "text": "2,318 serving slots filled, up from 2,041 in 2025",
+      "value": 2318,
+      "share_ok": true,
+      "compare_value": 2041
+    },
+    {
+      "id": "kids",
+      "kind": "number",
+      "scope": "total",
+      "area": "check_ins",
+      "audience": "kids",
+      "source": "pc-checkins",
+      "text": "9,412 kid check-ins, up from 8,730 in 2025",
+      "value": 9412,
+      "share_ok": true,
+      "compare_value": 8730
+    },
+    {
+      "id": "easter",
+      "kind": "number",
+      "scope": "total",
+      "area": "check_ins",
+      "audience": "all",
+      "source": "pc-checkins",
+      "text": "1,206 people on Easter Sunday, our busiest day",
+      "value": 1206,
+      "share_ok": true
+    },
+    {
+      "id": "groups",
+      "kind": "number",
+      "scope": "total",
+      "area": "groups",
+      "audience": "all",
+      "source": "pc-groups",
+      "text": "46 groups met 1,380 times",
+      "value": 46,
+      "share_ok": true
+    },
+    {
+      "id": "vbs",
+      "kind": "number",
+      "scope": "total",
+      "area": "registrations",
+      "audience": "kids",
+      "source": "pc-reg",
+      "text": "312 kids signed up for VBS",
+      "value": 312,
+      "share_ok": true
+    },
+    {
+      "id": "signups",
+      "kind": "number",
+      "scope": "total",
+      "area": "registrations",
+      "audience": "all",
+      "source": "pc-reg",
+      "text": "1,094 event sign-ups",
+      "value": 1094,
+      "share_ok": true
+    },
+    {
+      "id": "newfaces",
+      "kind": "number",
+      "scope": "total",
+      "area": "people",
+      "audience": "all",
+      "source": "pc-people",
+      "text": "287 new people in our church family, up from 241 in 2025",
+      "value": 287,
+      "share_ok": true,
+      "compare_value": 241
+    },
+    {
+      "id": "baptisms",
+      "kind": "number",
+      "scope": "total",
+      "area": "people",
+      "audience": "all",
+      "source": "pc-people",
+      "text": "23 baptisms, up from 17 in 2025",
+      "value": 23,
+      "share_ok": true,
+      "compare_value": 17
+    }
+  ],
+  "people": [
+    {
+      "name": "Dana Reyes",
+      "adult": true,
+      "role": "lead pastor"
+    }
+  ],
+  "pitches": [],
+  "approved": {
+    "title": "A year of showing up",
+    "pitch": "A",
+    "opening": "Every Sunday someone was there first",
+    "featured": [
+      "serving",
+      "kids",
+      "baptisms"
+    ]
+  },
+  "outputs": {
+    "video": {
+      "music": "generated",
+      "scenes": [
+        {
+          "type": "cover",
+          "headline": "A year of showing up",
+          "body": "Thank you, Riverbend."
+        },
+        {
+          "type": "statement",
+          "headline": "Every Sunday, someone got here first.",
+          "body": "Coffee on. Chairs out. Doors open."
+        },
+        {
+          "type": "number",
+          "figure": "2,318",
+          "headline": "serving slots filled, up from 2,041 in 2025",
+          "source_note": "Planning Center Services",
+          "claims": [
+            "serving"
+          ],
+          "role": "proof"
+        },
+        {
+          "type": "number",
+          "figure": "9,412",
+          "headline": "kid check-ins. Up from 8,730 in 2025.",
+          "source_note": "Planning Center Check-Ins",
+          "claims": [
+            "kids"
+          ],
+          "stage": "pink"
+        },
+        {
+          "type": "chapter",
+          "number": 1,
+          "headline": "Easter filled every seat",
+          "label": "1,206 people on our busiest day",
+          "claims": [
+            "easter"
+          ],
+          "role": "moment"
+        },
+        {
+          "type": "number",
+          "figure": "46",
+          "headline": "groups met 1,380 times",
+          "source_note": "Planning Center Groups",
+          "claims": [
+            "groups"
+          ],
+          "role": "people"
+        },
+        {
+          "type": "number",
+          "figure": "23",
+          "headline": "baptisms. Twenty-three new stories.",
+          "source_note": "Planning Center People",
+          "claims": [
+            "baptisms"
+          ],
+          "stage": "coral"
+        },
+        {
+          "type": "statement",
+          "headline": "287 new people joined our church family.",
+          "claims": [
+            "newfaces"
+          ]
+        },
+        {
+          "type": "closing",
+          "word": "2027",
+          "headline": "Thank you for showing up. Let's keep going.",
+          "signoff": "Riverbend Community Church"
+        }
+      ]
+    },
+    "slides": {
+      "slides": [
+        {
+          "type": "cover",
+          "headline": "A year of showing up",
+          "body": "Thank you, Riverbend."
+        },
+        {
+          "type": "index",
+          "headline": "2026 at a glance",
+          "items": [
+            {
+              "title": "104 services planned",
+              "meta": "Services",
+              "role": "moment"
+            },
+            {
+              "title": "2,318 serving slots filled",
+              "meta": "Volunteers",
+              "role": "people"
+            },
+            {
+              "title": "9,412 kid check-ins",
+              "meta": "Kids",
+              "role": "work"
+            },
+            {
+              "title": "46 groups met 1,380 times",
+              "meta": "Groups",
+              "role": "people"
+            },
+            {
+              "title": "23 baptisms",
+              "meta": "People",
+              "role": "proof"
+            }
+          ],
+          "claims": [
+            "sundays",
+            "serving",
+            "kids",
+            "groups",
+            "baptisms"
+          ]
+        },
+        {
+          "type": "number",
+          "figure": "104",
+          "headline": "services planned. 412 songs sung together.",
+          "source_note": "Planning Center Services \u00b7 101 in 2025",
+          "claims": [
+            "sundays",
+            "songs"
+          ],
+          "role": "moment"
+        },
+        {
+          "type": "number",
+          "figure": "2,318",
+          "headline": "serving slots filled, up from 2,041 in 2025",
+          "source_note": "Planning Center Services",
+          "claims": [
+            "serving"
+          ],
+          "role": "proof"
+        },
+        {
+          "type": "number",
+          "figure": "9,412",
+          "headline": "kid check-ins, up from 8,730 in 2025",
+          "source_note": "Planning Center Check-Ins",
+          "claims": [
+            "kids"
+          ],
+          "stage": "pink"
+        },
+        {
+          "type": "chapter",
+          "number": 1,
+          "headline": "Easter filled every seat",
+          "label": "1,206 people on Easter Sunday, our busiest day",
+          "claims": [
+            "easter"
+          ],
+          "role": "moment"
+        },
+        {
+          "type": "number",
+          "figure": "46",
+          "headline": "groups met 1,380 times",
+          "source_note": "Planning Center Groups",
+          "claims": [
+            "groups"
+          ],
+          "role": "people"
+        },
+        {
+          "type": "number",
+          "figure": "1,094",
+          "headline": "event sign-ups, including 312 kids for VBS",
+          "source_note": "Planning Center Registrations",
+          "claims": [
+            "signups",
+            "vbs"
+          ],
+          "stage": "pink"
+        },
+        {
+          "type": "number",
+          "figure": "287",
+          "headline": "new people in our church family (241 in 2025)",
+          "source_note": "Planning Center People",
+          "claims": [
+            "newfaces"
+          ],
+          "role": "people"
+        },
+        {
+          "type": "number",
+          "figure": "23",
+          "headline": "baptisms, up from 17 in 2025",
+          "source_note": "Planning Center People",
+          "claims": [
+            "baptisms"
+          ],
+          "stage": "coral"
+        },
+        {
+          "type": "closing",
+          "word": "2027",
+          "headline": "Thank you for showing up. Let's keep going.",
+          "signoff": "Pastor Dana Reyes"
+        }
+      ]
+    },
+    "carousel": {
+      "slides": [
+        {
+          "type": "cover",
+          "headline": "A year of showing up",
+          "body": "Thank you, Riverbend."
+        },
+        {
+          "type": "number",
+          "figure": "2,318",
+          "headline": "serving slots filled",
+          "source_note": "Planning Center Services",
+          "claims": [
+            "serving"
+          ],
+          "role": "proof"
+        },
+        {
+          "type": "number",
+          "figure": "9,412",
+          "headline": "kid check-ins",
+          "source_note": "Planning Center Check-Ins",
+          "claims": [
+            "kids"
+          ],
+          "stage": "pink"
+        },
+        {
+          "type": "chapter",
+          "number": 1,
+          "headline": "Easter filled every seat",
+          "label": "1,206 people on our busiest day",
+          "claims": [
+            "easter"
+          ],
+          "role": "moment"
+        },
+        {
+          "type": "number",
+          "figure": "46",
+          "headline": "groups met 1,380 times",
+          "source_note": "Planning Center Groups",
+          "claims": [
+            "groups"
+          ],
+          "role": "people"
+        },
+        {
+          "type": "number",
+          "figure": "23",
+          "headline": "baptisms. Twenty-three new stories.",
+          "source_note": "Planning Center People",
+          "claims": [
+            "baptisms"
+          ],
+          "stage": "coral"
+        },
+        {
+          "type": "closing",
+          "word": "2027",
+          "headline": "Thank you for showing up. Let's keep going.",
+          "signoff": "Riverbend Community Church"
+        }
+      ]
+    }
+  },
+  "signoff": [],
+  "revisions": [],
+  "renders": []
+}

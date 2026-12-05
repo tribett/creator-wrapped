@@ -1,0 +1,1 @@
+Harbor Light colors: white #ffffff, navy #16324f (primary/text), lamp yellow #f2b134, sea blue #5b8fb9, sand #e9dcc3

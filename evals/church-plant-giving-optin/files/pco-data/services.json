@@ -1,0 +1,9060 @@
+{
+ "note": "Planning Center Services via MCP: plans, song items, scheduled team members",
+ "service_types": [
+  {
+   "id": "st10",
+   "name": "Sunday 10:00",
+   "time": "10:00"
+  }
+ ],
+ "plans": [
+  {
+   "id": "plan-st10-2026-01-04",
+   "service_type_id": "st10",
+   "date": "2026-01-04",
+   "title": "Sunday 10:00 Jan 4"
+  },
+  {
+   "id": "plan-st10-2026-01-11",
+   "service_type_id": "st10",
+   "date": "2026-01-11",
+   "title": "Sunday 10:00 Jan 11"
+  },
+  {
+   "id": "plan-st10-2026-01-18",
+   "service_type_id": "st10",
+   "date": "2026-01-18",
+   "title": "Sunday 10:00 Jan 18"
+  },
+  {
+   "id": "plan-st10-2026-01-25",
+   "service_type_id": "st10",
+   "date": "2026-01-25",
+   "title": "Sunday 10:00 Jan 25"
+  },
+  {
+   "id": "plan-st10-2026-02-01",
+   "service_type_id": "st10",
+   "date": "2026-02-01",
+   "title": "Sunday 10:00 Feb 1"
+  },
+  {
+   "id": "plan-st10-2026-02-08",
+   "service_type_id": "st10",
+   "date": "2026-02-08",
+   "title": "Sunday 10:00 Feb 8"
+  },
+  {
+   "id": "plan-st10-2026-02-15",
+   "service_type_id": "st10",
+   "date": "2026-02-15",
+   "title": "Sunday 10:00 Feb 15"
+  },
+  {
+   "id": "plan-st10-2026-02-22",
+   "service_type_id": "st10",
+   "date": "2026-02-22",
+   "title": "Sunday 10:00 Feb 22"
+  },
+  {
+   "id": "plan-st10-2026-03-01",
+   "service_type_id": "st10",
+   "date": "2026-03-01",
+   "title": "Sunday 10:00 Mar 1"
+  },
+  {
+   "id": "plan-st10-2026-03-08",
+   "service_type_id": "st10",
+   "date": "2026-03-08",
+   "title": "Sunday 10:00 Mar 8"
+  },
+  {
+   "id": "plan-st10-2026-03-15",
+   "service_type_id": "st10",
+   "date": "2026-03-15",
+   "title": "Sunday 10:00 Mar 15"
+  },
+  {
+   "id": "plan-st10-2026-03-22",
+   "service_type_id": "st10",
+   "date": "2026-03-22",
+   "title": "Sunday 10:00 Mar 22"
+  },
+  {
+   "id": "plan-st10-2026-03-29",
+   "service_type_id": "st10",
+   "date": "2026-03-29",
+   "title": "Sunday 10:00 Mar 29"
+  },
+  {
+   "id": "plan-st10-2026-04-05",
+   "service_type_id": "st10",
+   "date": "2026-04-05",
+   "title": "Sunday 10:00 Apr 5"
+  },
+  {
+   "id": "plan-st10-2026-04-12",
+   "service_type_id": "st10",
+   "date": "2026-04-12",
+   "title": "Sunday 10:00 Apr 12"
+  },
+  {
+   "id": "plan-st10-2026-04-19",
+   "service_type_id": "st10",
+   "date": "2026-04-19",
+   "title": "Sunday 10:00 Apr 19"
+  },
+  {
+   "id": "plan-st10-2026-04-26",
+   "service_type_id": "st10",
+   "date": "2026-04-26",
+   "title": "Sunday 10:00 Apr 26"
+  },
+  {
+   "id": "plan-st10-2026-05-03",
+   "service_type_id": "st10",
+   "date": "2026-05-03",
+   "title": "Sunday 10:00 May 3"
+  },
+  {
+   "id": "plan-st10-2026-05-10",
+   "service_type_id": "st10",
+   "date": "2026-05-10",
+   "title": "Sunday 10:00 May 10"
+  },
+  {
+   "id": "plan-st10-2026-05-17",
+   "service_type_id": "st10",
+   "date": "2026-05-17",
+   "title": "Sunday 10:00 May 17"
+  },
+  {
+   "id": "plan-st10-2026-05-24",
+   "service_type_id": "st10",
+   "date": "2026-05-24",
+   "title": "Sunday 10:00 May 24"
+  },
+  {
+   "id": "plan-st10-2026-05-31",
+   "service_type_id": "st10",
+   "date": "2026-05-31",
+   "title": "Sunday 10:00 May 31"
+  },
+  {
+   "id": "plan-st10-2026-06-07",
+   "service_type_id": "st10",
+   "date": "2026-06-07",
+   "title": "Sunday 10:00 Jun 7"
+  },
+  {
+   "id": "plan-st10-2026-06-14",
+   "service_type_id": "st10",
+   "date": "2026-06-14",
+   "title": "Sunday 10:00 Jun 14"
+  },
+  {
+   "id": "plan-st10-2026-06-21",
+   "service_type_id": "st10",
+   "date": "2026-06-21",
+   "title": "Sunday 10:00 Jun 21"
+  },
+  {
+   "id": "plan-st10-2026-06-28",
+   "service_type_id": "st10",
+   "date": "2026-06-28",
+   "title": "Sunday 10:00 Jun 28"
+  },
+  {
+   "id": "plan-st10-2026-07-05",
+   "service_type_id": "st10",
+   "date": "2026-07-05",
+   "title": "Sunday 10:00 Jul 5"
+  },
+  {
+   "id": "plan-st10-2026-07-12",
+   "service_type_id": "st10",
+   "date": "2026-07-12",
+   "title": "Sunday 10:00 Jul 12"
+  },
+  {
+   "id": "plan-st10-2026-07-19",
+   "service_type_id": "st10",
+   "date": "2026-07-19",
+   "title": "Sunday 10:00 Jul 19"
+  },
+  {
+   "id": "plan-st10-2026-07-26",
+   "service_type_id": "st10",
+   "date": "2026-07-26",
+   "title": "Sunday 10:00 Jul 26"
+  },
+  {
+   "id": "plan-st10-2026-08-02",
+   "service_type_id": "st10",
+   "date": "2026-08-02",
+   "title": "Sunday 10:00 Aug 2"
+  },
+  {
+   "id": "plan-st10-2026-08-09",
+   "service_type_id": "st10",
+   "date": "2026-08-09",
+   "title": "Sunday 10:00 Aug 9"
+  },
+  {
+   "id": "plan-st10-2026-08-16",
+   "service_type_id": "st10",
+   "date": "2026-08-16",
+   "title": "Sunday 10:00 Aug 16"
+  },
+  {
+   "id": "plan-st10-2026-08-23",
+   "service_type_id": "st10",
+   "date": "2026-08-23",
+   "title": "Sunday 10:00 Aug 23"
+  },
+  {
+   "id": "plan-st10-2026-08-30",
+   "service_type_id": "st10",
+   "date": "2026-08-30",
+   "title": "Sunday 10:00 Aug 30"
+  },
+  {
+   "id": "plan-st10-2026-09-06",
+   "service_type_id": "st10",
+   "date": "2026-09-06",
+   "title": "Sunday 10:00 Sep 6"
+  },
+  {
+   "id": "plan-st10-2026-09-13",
+   "service_type_id": "st10",
+   "date": "2026-09-13",
+   "title": "Sunday 10:00 Sep 13"
+  },
+  {
+   "id": "plan-st10-2026-09-20",
+   "service_type_id": "st10",
+   "date": "2026-09-20",
+   "title": "Sunday 10:00 Sep 20"
+  },
+  {
+   "id": "plan-st10-2026-09-27",
+   "service_type_id": "st10",
+   "date": "2026-09-27",
+   "title": "Sunday 10:00 Sep 27"
+  },
+  {
+   "id": "plan-st10-2026-10-04",
+   "service_type_id": "st10",
+   "date": "2026-10-04",
+   "title": "Sunday 10:00 Oct 4"
+  },
+  {
+   "id": "plan-st10-2026-10-11",
+   "service_type_id": "st10",
+   "date": "2026-10-11",
+   "title": "Sunday 10:00 Oct 11"
+  },
+  {
+   "id": "plan-st10-2026-10-18",
+   "service_type_id": "st10",
+   "date": "2026-10-18",
+   "title": "Sunday 10:00 Oct 18"
+  },
+  {
+   "id": "plan-st10-2026-10-25",
+   "service_type_id": "st10",
+   "date": "2026-10-25",
+   "title": "Sunday 10:00 Oct 25"
+  },
+  {
+   "id": "plan-st10-2026-11-01",
+   "service_type_id": "st10",
+   "date": "2026-11-01",
+   "title": "Sunday 10:00 Nov 1"
+  },
+  {
+   "id": "plan-st10-2026-11-08",
+   "service_type_id": "st10",
+   "date": "2026-11-08",
+   "title": "Sunday 10:00 Nov 8"
+  },
+  {
+   "id": "plan-st10-2026-11-15",
+   "service_type_id": "st10",
+   "date": "2026-11-15",
+   "title": "Sunday 10:00 Nov 15"
+  },
+  {
+   "id": "plan-st10-2026-11-22",
+   "service_type_id": "st10",
+   "date": "2026-11-22",
+   "title": "Sunday 10:00 Nov 22"
+  },
+  {
+   "id": "plan-st10-2026-11-29",
+   "service_type_id": "st10",
+   "date": "2026-11-29",
+   "title": "Sunday 10:00 Nov 29"
+  },
+  {
+   "id": "plan-st10-2025-01-05",
+   "service_type_id": "st10",
+   "date": "2025-01-05",
+   "title": "Sunday 10:00 Jan 5"
+  },
+  {
+   "id": "plan-st10-2025-01-12",
+   "service_type_id": "st10",
+   "date": "2025-01-12",
+   "title": "Sunday 10:00 Jan 12"
+  },
+  {
+   "id": "plan-st10-2025-01-19",
+   "service_type_id": "st10",
+   "date": "2025-01-19",
+   "title": "Sunday 10:00 Jan 19"
+  },
+  {
+   "id": "plan-st10-2025-01-26",
+   "service_type_id": "st10",
+   "date": "2025-01-26",
+   "title": "Sunday 10:00 Jan 26"
+  },
+  {
+   "id": "plan-st10-2025-02-02",
+   "service_type_id": "st10",
+   "date": "2025-02-02",
+   "title": "Sunday 10:00 Feb 2"
+  },
+  {
+   "id": "plan-st10-2025-02-09",
+   "service_type_id": "st10",
+   "date": "2025-02-09",
+   "title": "Sunday 10:00 Feb 9"
+  },
+  {
+   "id": "plan-st10-2025-02-16",
+   "service_type_id": "st10",
+   "date": "2025-02-16",
+   "title": "Sunday 10:00 Feb 16"
+  },
+  {
+   "id": "plan-st10-2025-02-23",
+   "service_type_id": "st10",
+   "date": "2025-02-23",
+   "title": "Sunday 10:00 Feb 23"
+  },
+  {
+   "id": "plan-st10-2025-03-02",
+   "service_type_id": "st10",
+   "date": "2025-03-02",
+   "title": "Sunday 10:00 Mar 2"
+  },
+  {
+   "id": "plan-st10-2025-03-09",
+   "service_type_id": "st10",
+   "date": "2025-03-09",
+   "title": "Sunday 10:00 Mar 9"
+  },
+  {
+   "id": "plan-st10-2025-03-16",
+   "service_type_id": "st10",
+   "date": "2025-03-16",
+   "title": "Sunday 10:00 Mar 16"
+  },
+  {
+   "id": "plan-st10-2025-03-23",
+   "service_type_id": "st10",
+   "date": "2025-03-23",
+   "title": "Sunday 10:00 Mar 23"
+  },
+  {
+   "id": "plan-st10-2025-03-30",
+   "service_type_id": "st10",
+   "date": "2025-03-30",
+   "title": "Sunday 10:00 Mar 30"
+  },
+  {
+   "id": "plan-st10-2025-04-06",
+   "service_type_id": "st10",
+   "date": "2025-04-06",
+   "title": "Sunday 10:00 Apr 6"
+  },
+  {
+   "id": "plan-st10-2025-04-13",
+   "service_type_id": "st10",
+   "date": "2025-04-13",
+   "title": "Sunday 10:00 Apr 13"
+  },
+  {
+   "id": "plan-st10-2025-04-20",
+   "service_type_id": "st10",
+   "date": "2025-04-20",
+   "title": "Sunday 10:00 Apr 20"
+  },
+  {
+   "id": "plan-st10-2025-04-27",
+   "service_type_id": "st10",
+   "date": "2025-04-27",
+   "title": "Sunday 10:00 Apr 27"
+  },
+  {
+   "id": "plan-st10-2025-05-04",
+   "service_type_id": "st10",
+   "date": "2025-05-04",
+   "title": "Sunday 10:00 May 4"
+  },
+  {
+   "id": "plan-st10-2025-05-11",
+   "service_type_id": "st10",
+   "date": "2025-05-11",
+   "title": "Sunday 10:00 May 11"
+  },
+  {
+   "id": "plan-st10-2025-05-18",
+   "service_type_id": "st10",
+   "date": "2025-05-18",
+   "title": "Sunday 10:00 May 18"
+  },
+  {
+   "id": "plan-st10-2025-05-25",
+   "service_type_id": "st10",
+   "date": "2025-05-25",
+   "title": "Sunday 10:00 May 25"
+  },
+  {
+   "id": "plan-st10-2025-06-01",
+   "service_type_id": "st10",
+   "date": "2025-06-01",
+   "title": "Sunday 10:00 Jun 1"
+  },
+  {
+   "id": "plan-st10-2025-06-08",
+   "service_type_id": "st10",
+   "date": "2025-06-08",
+   "title": "Sunday 10:00 Jun 8"
+  },
+  {
+   "id": "plan-st10-2025-06-15",
+   "service_type_id": "st10",
+   "date": "2025-06-15",
+   "title": "Sunday 10:00 Jun 15"
+  },
+  {
+   "id": "plan-st10-2025-06-22",
+   "service_type_id": "st10",
+   "date": "2025-06-22",
+   "title": "Sunday 10:00 Jun 22"
+  },
+  {
+   "id": "plan-st10-2025-06-29",
+   "service_type_id": "st10",
+   "date": "2025-06-29",
+   "title": "Sunday 10:00 Jun 29"
+  },
+  {
+   "id": "plan-st10-2025-07-06",
+   "service_type_id": "st10",
+   "date": "2025-07-06",
+   "title": "Sunday 10:00 Jul 6"
+  },
+  {
+   "id": "plan-st10-2025-07-13",
+   "service_type_id": "st10",
+   "date": "2025-07-13",
+   "title": "Sunday 10:00 Jul 13"
+  },
+  {
+   "id": "plan-st10-2025-07-20",
+   "service_type_id": "st10",
+   "date": "2025-07-20",
+   "title": "Sunday 10:00 Jul 20"
+  },
+  {
+   "id": "plan-st10-2025-07-27",
+   "service_type_id": "st10",
+   "date": "2025-07-27",
+   "title": "Sunday 10:00 Jul 27"
+  },
+  {
+   "id": "plan-st10-2025-08-03",
+   "service_type_id": "st10",
+   "date": "2025-08-03",
+   "title": "Sunday 10:00 Aug 3"
+  },
+  {
+   "id": "plan-st10-2025-08-10",
+   "service_type_id": "st10",
+   "date": "2025-08-10",
+   "title": "Sunday 10:00 Aug 10"
+  },
+  {
+   "id": "plan-st10-2025-08-17",
+   "service_type_id": "st10",
+   "date": "2025-08-17",
+   "title": "Sunday 10:00 Aug 17"
+  },
+  {
+   "id": "plan-st10-2025-08-24",
+   "service_type_id": "st10",
+   "date": "2025-08-24",
+   "title": "Sunday 10:00 Aug 24"
+  },
+  {
+   "id": "plan-st10-2025-08-31",
+   "service_type_id": "st10",
+   "date": "2025-08-31",
+   "title": "Sunday 10:00 Aug 31"
+  },
+  {
+   "id": "plan-st10-2025-09-07",
+   "service_type_id": "st10",
+   "date": "2025-09-07",
+   "title": "Sunday 10:00 Sep 7"
+  },
+  {
+   "id": "plan-st10-2025-09-14",
+   "service_type_id": "st10",
+   "date": "2025-09-14",
+   "title": "Sunday 10:00 Sep 14"
+  },
+  {
+   "id": "plan-st10-2025-09-21",
+   "service_type_id": "st10",
+   "date": "2025-09-21",
+   "title": "Sunday 10:00 Sep 21"
+  },
+  {
+   "id": "plan-st10-2025-09-28",
+   "service_type_id": "st10",
+   "date": "2025-09-28",
+   "title": "Sunday 10:00 Sep 28"
+  },
+  {
+   "id": "plan-st10-2025-10-05",
+   "service_type_id": "st10",
+   "date": "2025-10-05",
+   "title": "Sunday 10:00 Oct 5"
+  },
+  {
+   "id": "plan-st10-2025-10-12",
+   "service_type_id": "st10",
+   "date": "2025-10-12",
+   "title": "Sunday 10:00 Oct 12"
+  },
+  {
+   "id": "plan-st10-2025-10-19",
+   "service_type_id": "st10",
+   "date": "2025-10-19",
+   "title": "Sunday 10:00 Oct 19"
+  },
+  {
+   "id": "plan-st10-2025-10-26",
+   "service_type_id": "st10",
+   "date": "2025-10-26",
+   "title": "Sunday 10:00 Oct 26"
+  },
+  {
+   "id": "plan-st10-2025-11-02",
+   "service_type_id": "st10",
+   "date": "2025-11-02",
+   "title": "Sunday 10:00 Nov 2"
+  },
+  {
+   "id": "plan-st10-2025-11-09",
+   "service_type_id": "st10",
+   "date": "2025-11-09",
+   "title": "Sunday 10:00 Nov 9"
+  },
+  {
+   "id": "plan-st10-2025-11-16",
+   "service_type_id": "st10",
+   "date": "2025-11-16",
+   "title": "Sunday 10:00 Nov 16"
+  },
+  {
+   "id": "plan-st10-2025-11-23",
+   "service_type_id": "st10",
+   "date": "2025-11-23",
+   "title": "Sunday 10:00 Nov 23"
+  },
+  {
+   "id": "plan-st10-2025-11-30",
+   "service_type_id": "st10",
+   "date": "2025-11-30",
+   "title": "Sunday 10:00 Nov 30"
+  }
+ ],
+ "song_items": [
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "item_type": "song",
+   "title": "Song 36"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "item_type": "song",
+   "title": "Song 3"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "item_type": "song",
+   "title": "Song 2"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "item_type": "song",
+   "title": "Song 18"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "item_type": "song",
+   "title": "Song 18"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "item_type": "song",
+   "title": "Song 45"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "item_type": "song",
+   "title": "Song 26"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "item_type": "song",
+   "title": "Song 61"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "item_type": "song",
+   "title": "Song 23"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "item_type": "song",
+   "title": "Song 2"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "item_type": "song",
+   "title": "Song 44"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "item_type": "song",
+   "title": "Song 36"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "item_type": "song",
+   "title": "Song 63"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "item_type": "song",
+   "title": "Song 67"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "item_type": "song",
+   "title": "Song 52"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "item_type": "song",
+   "title": "Song 70"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "item_type": "song",
+   "title": "Song 68"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "item_type": "song",
+   "title": "Song 70"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "item_type": "song",
+   "title": "Song 18"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "item_type": "song",
+   "title": "Song 30"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "item_type": "song",
+   "title": "Song 18"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "item_type": "song",
+   "title": "Song 60"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "item_type": "song",
+   "title": "Song 10"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "item_type": "song",
+   "title": "Song 13"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "item_type": "song",
+   "title": "Song 10"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "item_type": "song",
+   "title": "Song 44"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "item_type": "song",
+   "title": "Song 39"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "item_type": "song",
+   "title": "Song 61"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "item_type": "song",
+   "title": "Song 13"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "item_type": "song",
+   "title": "Song 10"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "item_type": "song",
+   "title": "Song 6"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "item_type": "song",
+   "title": "Song 50"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "item_type": "song",
+   "title": "Song 21"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "item_type": "song",
+   "title": "Song 50"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "item_type": "song",
+   "title": "Song 61"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "item_type": "song",
+   "title": "Song 59"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "item_type": "song",
+   "title": "Song 5"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "item_type": "song",
+   "title": "Song 14"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "item_type": "song",
+   "title": "Song 29"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "item_type": "song",
+   "title": "Song 70"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "item_type": "song",
+   "title": "Song 39"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "item_type": "song",
+   "title": "Song 42"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "item_type": "song",
+   "title": "Song 70"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "item_type": "song",
+   "title": "Song 43"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "item_type": "song",
+   "title": "Song 36"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "item_type": "song",
+   "title": "Song 21"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "item_type": "song",
+   "title": "Song 49"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "item_type": "song",
+   "title": "Song 22"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "item_type": "song",
+   "title": "Song 42"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "item_type": "song",
+   "title": "Song 31"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "item_type": "song",
+   "title": "Song 2"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "item_type": "song",
+   "title": "Song 61"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "item_type": "song",
+   "title": "Song 9"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "item_type": "song",
+   "title": "Song 10"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "item_type": "song",
+   "title": "Song 18"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "item_type": "song",
+   "title": "Song 14"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "item_type": "song",
+   "title": "Song 51"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "item_type": "song",
+   "title": "Song 10"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "item_type": "song",
+   "title": "Song 44"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "item_type": "song",
+   "title": "Song 55"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "item_type": "song",
+   "title": "Song 66"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "item_type": "song",
+   "title": "Song 18"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "item_type": "song",
+   "title": "Song 62"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "item_type": "song",
+   "title": "Song 43"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "item_type": "song",
+   "title": "Song 43"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "item_type": "song",
+   "title": "Song 12"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "item_type": "song",
+   "title": "Song 32"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "item_type": "song",
+   "title": "Song 43"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "item_type": "song",
+   "title": "Song 7"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "item_type": "song",
+   "title": "Song 5"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "item_type": "song",
+   "title": "Song 19"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "item_type": "song",
+   "title": "Song 70"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "item_type": "song",
+   "title": "Song 22"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "item_type": "song",
+   "title": "Song 29"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "item_type": "song",
+   "title": "Song 22"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "item_type": "song",
+   "title": "Song 29"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "item_type": "song",
+   "title": "Song 40"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "item_type": "song",
+   "title": "Song 1"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "item_type": "song",
+   "title": "Song 8"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "item_type": "song",
+   "title": "Song 24"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "item_type": "song",
+   "title": "Song 9"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "item_type": "song",
+   "title": "Song 19"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "item_type": "song",
+   "title": "Song 7"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "item_type": "song",
+   "title": "Song 40"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "item_type": "song",
+   "title": "Song 55"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "item_type": "song",
+   "title": "Song 6"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "item_type": "song",
+   "title": "Song 60"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "item_type": "song",
+   "title": "Song 12"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "item_type": "song",
+   "title": "Song 30"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "item_type": "song",
+   "title": "Song 35"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "item_type": "song",
+   "title": "Song 14"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "item_type": "song",
+   "title": "Song 8"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "item_type": "song",
+   "title": "Song 20"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "item_type": "song",
+   "title": "Song 18"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "item_type": "song",
+   "title": "Song 6"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "item_type": "song",
+   "title": "Song 62"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "item_type": "song",
+   "title": "Song 61"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "item_type": "song",
+   "title": "Song 42"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "item_type": "song",
+   "title": "Song 10"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "item_type": "song",
+   "title": "Song 43"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "item_type": "song",
+   "title": "Song 34"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "item_type": "song",
+   "title": "Song 45"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "item_type": "song",
+   "title": "Song 42"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "item_type": "song",
+   "title": "Song 24"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "item_type": "song",
+   "title": "Song 43"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "item_type": "song",
+   "title": "Song 29"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "item_type": "song",
+   "title": "Song 51"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "item_type": "song",
+   "title": "Song 53"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "item_type": "song",
+   "title": "Song 19"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "item_type": "song",
+   "title": "Song 50"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "item_type": "song",
+   "title": "Song 36"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "item_type": "song",
+   "title": "Song 25"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "item_type": "song",
+   "title": "Song 38"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "item_type": "song",
+   "title": "Song 32"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "item_type": "song",
+   "title": "Song 57"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "item_type": "song",
+   "title": "Song 24"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "item_type": "song",
+   "title": "Song 7"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "item_type": "song",
+   "title": "Song 17"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "item_type": "song",
+   "title": "Song 70"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "item_type": "song",
+   "title": "Song 56"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "item_type": "song",
+   "title": "Song 60"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "item_type": "song",
+   "title": "Song 50"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "item_type": "song",
+   "title": "Song 65"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "item_type": "song",
+   "title": "Song 30"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "item_type": "song",
+   "title": "Song 63"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "item_type": "song",
+   "title": "Song 31"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "item_type": "song",
+   "title": "Song 10"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "item_type": "song",
+   "title": "Song 8"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "item_type": "song",
+   "title": "Song 9"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "item_type": "song",
+   "title": "Song 46"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "item_type": "song",
+   "title": "Song 40"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "item_type": "song",
+   "title": "Song 26"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "item_type": "song",
+   "title": "Song 2"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "item_type": "song",
+   "title": "Song 9"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "item_type": "song",
+   "title": "Song 17"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "item_type": "song",
+   "title": "Song 50"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "item_type": "song",
+   "title": "Song 54"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "item_type": "song",
+   "title": "Song 36"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "item_type": "song",
+   "title": "Song 22"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "item_type": "song",
+   "title": "Song 61"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "item_type": "song",
+   "title": "Song 52"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "item_type": "song",
+   "title": "Song 15"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "item_type": "song",
+   "title": "Song 39"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "item_type": "song",
+   "title": "Song 32"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "item_type": "song",
+   "title": "Song 39"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "item_type": "song",
+   "title": "Song 57"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "item_type": "song",
+   "title": "Song 41"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "item_type": "song",
+   "title": "Song 10"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "item_type": "song",
+   "title": "Song 15"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "item_type": "song",
+   "title": "Song 62"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "item_type": "song",
+   "title": "Song 51"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "item_type": "song",
+   "title": "Song 42"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "item_type": "song",
+   "title": "Song 12"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "item_type": "song",
+   "title": "Song 63"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "item_type": "song",
+   "title": "Song 42"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "item_type": "song",
+   "title": "Song 14"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "item_type": "song",
+   "title": "Song 38"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "item_type": "song",
+   "title": "Song 25"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "item_type": "song",
+   "title": "Song 40"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "item_type": "song",
+   "title": "Song 15"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "item_type": "song",
+   "title": "Song 39"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "item_type": "song",
+   "title": "Song 39"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "item_type": "song",
+   "title": "Song 70"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "item_type": "song",
+   "title": "Song 12"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "item_type": "song",
+   "title": "Song 65"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "item_type": "song",
+   "title": "Song 32"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "item_type": "song",
+   "title": "Song 19"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "item_type": "song",
+   "title": "Song 10"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "item_type": "song",
+   "title": "Song 24"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "item_type": "song",
+   "title": "Song 45"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "item_type": "song",
+   "title": "Song 7"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "item_type": "song",
+   "title": "Song 29"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "item_type": "song",
+   "title": "Song 55"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "item_type": "song",
+   "title": "Song 59"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "item_type": "song",
+   "title": "Song 55"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "item_type": "song",
+   "title": "Song 41"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "item_type": "song",
+   "title": "Song 51"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "item_type": "song",
+   "title": "Song 25"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "item_type": "song",
+   "title": "Song 30"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "item_type": "song",
+   "title": "Song 42"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "item_type": "song",
+   "title": "Song 26"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "item_type": "song",
+   "title": "Song 32"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "item_type": "song",
+   "title": "Song 38"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "item_type": "song",
+   "title": "Song 34"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "item_type": "song",
+   "title": "Song 1"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "item_type": "song",
+   "title": "Song 70"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "item_type": "song",
+   "title": "Song 49"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "item_type": "song",
+   "title": "Song 69"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "item_type": "song",
+   "title": "Song 31"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "item_type": "song",
+   "title": "Song 18"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "item_type": "song",
+   "title": "Song 39"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "item_type": "song",
+   "title": "Song 58"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "item_type": "song",
+   "title": "Song 19"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "item_type": "song",
+   "title": "Song 52"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "item_type": "song",
+   "title": "Song 8"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "item_type": "song",
+   "title": "Song 53"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "item_type": "song",
+   "title": "Song 19"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "item_type": "song",
+   "title": "Song 59"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "item_type": "song",
+   "title": "Song 9"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "item_type": "song",
+   "title": "Song 3"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "item_type": "song",
+   "title": "Song 53"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "item_type": "song",
+   "title": "Song 12"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "item_type": "song",
+   "title": "Song 52"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "item_type": "song",
+   "title": "Song 19"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "item_type": "song",
+   "title": "Song 60"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "item_type": "song",
+   "title": "Song 35"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "item_type": "song",
+   "title": "Song 25"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "item_type": "song",
+   "title": "Song 57"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "item_type": "song",
+   "title": "Song 40"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "item_type": "song",
+   "title": "Song 14"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "item_type": "song",
+   "title": "Song 38"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "item_type": "song",
+   "title": "Song 37"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "item_type": "song",
+   "title": "Song 40"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "item_type": "song",
+   "title": "Song 56"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "item_type": "song",
+   "title": "Song 24"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "item_type": "song",
+   "title": "Song 22"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "item_type": "song",
+   "title": "Song 67"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "item_type": "song",
+   "title": "Song 29"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "item_type": "song",
+   "title": "Song 38"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "item_type": "song",
+   "title": "Song 21"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "item_type": "song",
+   "title": "Song 57"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "item_type": "song",
+   "title": "Song 30"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "item_type": "song",
+   "title": "Song 57"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "item_type": "song",
+   "title": "Song 30"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "item_type": "song",
+   "title": "Song 36"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "item_type": "song",
+   "title": "Song 23"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "item_type": "song",
+   "title": "Song 31"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "item_type": "song",
+   "title": "Song 8"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "item_type": "song",
+   "title": "Song 24"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "item_type": "song",
+   "title": "Song 43"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "item_type": "song",
+   "title": "Song 37"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "item_type": "song",
+   "title": "Song 1"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "item_type": "song",
+   "title": "Song 56"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "item_type": "song",
+   "title": "Song 58"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "item_type": "song",
+   "title": "Song 62"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "item_type": "song",
+   "title": "Song 46"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "item_type": "song",
+   "title": "Song 20"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "item_type": "song",
+   "title": "Song 51"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "item_type": "song",
+   "title": "Song 62"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "item_type": "song",
+   "title": "Song 53"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "item_type": "song",
+   "title": "Song 60"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "item_type": "song",
+   "title": "Song 69"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "item_type": "song",
+   "title": "Song 26"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "item_type": "song",
+   "title": "Song 58"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "item_type": "song",
+   "title": "Song 67"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "item_type": "song",
+   "title": "Song 37"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "item_type": "song",
+   "title": "Song 41"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "item_type": "song",
+   "title": "Song 35"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "item_type": "song",
+   "title": "Song 49"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "item_type": "song",
+   "title": "Song 9"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "item_type": "song",
+   "title": "Song 24"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "item_type": "song",
+   "title": "Song 67"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "item_type": "song",
+   "title": "Song 38"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "item_type": "song",
+   "title": "Song 9"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "item_type": "song",
+   "title": "Song 50"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "item_type": "song",
+   "title": "Song 49"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "item_type": "song",
+   "title": "Song 32"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "item_type": "song",
+   "title": "Song 43"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "item_type": "song",
+   "title": "Song 53"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "item_type": "song",
+   "title": "Song 58"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "item_type": "song",
+   "title": "Song 32"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "item_type": "song",
+   "title": "Song 35"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "item_type": "song",
+   "title": "Song 68"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "item_type": "song",
+   "title": "Song 66"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "item_type": "song",
+   "title": "Song 65"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "item_type": "song",
+   "title": "Song 67"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "item_type": "song",
+   "title": "Song 40"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "item_type": "song",
+   "title": "Song 37"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "item_type": "song",
+   "title": "Song 67"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "item_type": "song",
+   "title": "Song 38"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "item_type": "song",
+   "title": "Song 44"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "item_type": "song",
+   "title": "Song 51"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "item_type": "song",
+   "title": "Song 60"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "item_type": "song",
+   "title": "Song 66"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "item_type": "song",
+   "title": "Song 66"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "item_type": "song",
+   "title": "Song 50"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "item_type": "song",
+   "title": "Song 49"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "item_type": "song",
+   "title": "Song 51"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "item_type": "song",
+   "title": "Song 41"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "item_type": "song",
+   "title": "Song 6"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "item_type": "song",
+   "title": "Song 8"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "item_type": "song",
+   "title": "Song 2"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "item_type": "song",
+   "title": "Song 23"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "item_type": "song",
+   "title": "Song 41"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "item_type": "song",
+   "title": "Song 5"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "item_type": "song",
+   "title": "Song 21"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "item_type": "song",
+   "title": "Song 49"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "item_type": "song",
+   "title": "Song 22"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "item_type": "song",
+   "title": "Song 57"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "item_type": "song",
+   "title": "Song 36"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "item_type": "song",
+   "title": "Song 25"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "item_type": "song",
+   "title": "Song 56"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "item_type": "song",
+   "title": "Song 34"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "item_type": "song",
+   "title": "Song 27"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "item_type": "song",
+   "title": "Song 12"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "item_type": "song",
+   "title": "Song 60"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "item_type": "song",
+   "title": "Song 22"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "item_type": "song",
+   "title": "Song 68"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "item_type": "song",
+   "title": "Song 8"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "item_type": "song",
+   "title": "Song 57"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "item_type": "song",
+   "title": "Song 26"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "item_type": "song",
+   "title": "Song 50"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "item_type": "song",
+   "title": "Song 59"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "item_type": "song",
+   "title": "Song 1"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "item_type": "song",
+   "title": "Song 25"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "item_type": "song",
+   "title": "Song 31"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "item_type": "song",
+   "title": "Song 70"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "item_type": "song",
+   "title": "Song 62"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "item_type": "song",
+   "title": "Song 41"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "item_type": "song",
+   "title": "Song 30"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "item_type": "song",
+   "title": "Song 60"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "item_type": "song",
+   "title": "Song 26"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "item_type": "song",
+   "title": "Song 23"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "item_type": "song",
+   "title": "Song 51"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "item_type": "song",
+   "title": "Song 61"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "item_type": "song",
+   "title": "Song 45"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "item_type": "song",
+   "title": "Song 38"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "item_type": "song",
+   "title": "Song 17"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "item_type": "song",
+   "title": "Song 63"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "item_type": "song",
+   "title": "Song 63"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "item_type": "song",
+   "title": "Song 65"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "item_type": "song",
+   "title": "Song 8"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "item_type": "song",
+   "title": "Song 65"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "item_type": "song",
+   "title": "Song 29"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "item_type": "song",
+   "title": "Song 2"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "item_type": "song",
+   "title": "Song 46"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "item_type": "song",
+   "title": "Song 1"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "item_type": "song",
+   "title": "Song 53"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "item_type": "song",
+   "title": "Song 58"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "item_type": "song",
+   "title": "Song 33"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "item_type": "song",
+   "title": "Song 23"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "item_type": "song",
+   "title": "Song 43"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "item_type": "song",
+   "title": "Song 15"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "item_type": "song",
+   "title": "Song 39"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "item_type": "song",
+   "title": "Song 32"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "item_type": "song",
+   "title": "Song 23"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "item_type": "song",
+   "title": "Song 45"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "item_type": "song",
+   "title": "Song 42"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "item_type": "song",
+   "title": "Song 7"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "item_type": "song",
+   "title": "Song 52"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "item_type": "song",
+   "title": "Song 58"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "item_type": "song",
+   "title": "Song 50"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "item_type": "song",
+   "title": "Song 41"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "item_type": "song",
+   "title": "Song 29"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "item_type": "song",
+   "title": "Song 12"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "item_type": "song",
+   "title": "Song 53"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "item_type": "song",
+   "title": "Song 8"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "item_type": "song",
+   "title": "Song 63"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "item_type": "song",
+   "title": "Song 14"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "item_type": "song",
+   "title": "Song 19"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "item_type": "song",
+   "title": "Song 68"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "item_type": "song",
+   "title": "Song 14"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "item_type": "song",
+   "title": "Song 30"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "item_type": "song",
+   "title": "Song 41"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "item_type": "song",
+   "title": "Song 22"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "item_type": "song",
+   "title": "Song 46"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "item_type": "song",
+   "title": "Song 19"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "item_type": "song",
+   "title": "Song 38"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "item_type": "song",
+   "title": "Song 31"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "item_type": "song",
+   "title": "Song 47"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "item_type": "song",
+   "title": "Song 4"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "item_type": "song",
+   "title": "Song 1"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "item_type": "song",
+   "title": "Song 29"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "item_type": "song",
+   "title": "Song 56"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "item_type": "song",
+   "title": "Song 12"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "item_type": "song",
+   "title": "Song 13"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "item_type": "song",
+   "title": "Song 2"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "item_type": "song",
+   "title": "Song 15"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "item_type": "song",
+   "title": "Song 28"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "item_type": "song",
+   "title": "Song 64"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "item_type": "song",
+   "title": "Song 3"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "item_type": "song",
+   "title": "Song 16"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "item_type": "song",
+   "title": "Song 55"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "item_type": "song",
+   "title": "Song 69"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "item_type": "song",
+   "title": "Song 9"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "item_type": "song",
+   "title": "Song 13"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "item_type": "song",
+   "title": "Song 61"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "item_type": "song",
+   "title": "Song 55"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "item_type": "song",
+   "title": "Song 59"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "item_type": "song",
+   "title": "Song 34"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "item_type": "song",
+   "title": "Song 48"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "item_type": "song",
+   "title": "Song 59"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "item_type": "song",
+   "title": "Song 11"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "item_type": "song",
+   "title": "Song 63"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "item_type": "song",
+   "title": "Song 52"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "item_type": "song",
+   "title": "Song 4"
+  }
+ ],
+ "plan_people": [
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Grace Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Ben Lindqvist",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Elena Haddad",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Joy Morgan",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Elena Haddad",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Nora Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Wren Hale",
+   "team": "Worship",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Nora Patel",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-04",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Silas Nguyen",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Joy Bennett",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Miles Patel",
+   "team": "Worship",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Miles Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Grace Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Nora Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Tess Reyes",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Reid Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-11",
+   "person_name": "Eli Brooks",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Tess Reyes",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Caleb Fischer",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Caleb Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Silas Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Theo Quinn",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Theo Quinn",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Elena Haddad",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Grace Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-18",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Theo Quinn",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Eli Brooks",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Hazel Carter",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Grace Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Silas Nguyen",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Miles Patel",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Grace Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Nora Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Ivy Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "June Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-01-25",
+   "person_name": "Grace Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Theo Quinn",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Joy Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Eli Brooks",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Joy Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Caleb Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Silas Nguyen",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Ruby Okafor",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Ruby Okafor",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Eli Brooks",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-01",
+   "person_name": "Joy Morgan",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Ben Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Grace Vance",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Grace Iverson",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Joy Bennett",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Nora Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Hazel Carter",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Reid Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Rosa Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Caleb Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-08",
+   "person_name": "Eli Brooks",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "June Vance",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Hank Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Rosa Lindqvist",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Tess Reyes",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Clara Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Reid Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Joy Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Elena Haddad",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Silas Mbeki",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Ivy Fischer",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-15",
+   "person_name": "Joy Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Clara Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Hank Morgan",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Ivy Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Hank Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Silas Mbeki",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Hank Morgan",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Eli Brooks",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Ivy Fischer",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Hank Morgan",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "June Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-02-22",
+   "person_name": "Joy Bennett",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Ivy Fischer",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Tess Reyes",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Hank Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Eli Brooks",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Elena Haddad",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Joy Bennett",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Grace Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-01",
+   "person_name": "Hazel Carter",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Ruby Okafor",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Eli Brooks",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Silas Mbeki",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Ivy Fischer",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Owen Kowalski",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Owen Kowalski",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Rosa Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Lena Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-08",
+   "person_name": "Miles Patel",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Reid Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Silas Sato",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Joy Morgan",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Miles Patel",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Reid Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Rosa Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Owen Kowalski",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Silas Mbeki",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-15",
+   "person_name": "Joy Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Rosa Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "June Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Grace Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Hazel Carter",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Miles Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Reid Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Silas Sato",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Hazel Carter",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-22",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Rosa Lindqvist",
+   "team": "Worship",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "June Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "June Vance",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Grace Vance",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Owen Kowalski",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Lena Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Rosa Lindqvist",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Silas Mbeki",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Hank Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-03-29",
+   "person_name": "Grace Iverson",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "Silas Nguyen",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "Ivy Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "Rosa Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "Eli Brooks",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "Lena Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "June Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "Caleb Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-05",
+   "person_name": "Theo Quinn",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Theo Quinn",
+   "team": "Tech",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Joy Bennett",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Hazel Carter",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Hazel Carter",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Hank Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Elena Haddad",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Caleb Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Grace Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Lena Iverson",
+   "team": "Kids",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Owen Kowalski",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-12",
+   "person_name": "Ruby Okafor",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Wren Hale",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "June Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Grace Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Miles Patel",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Ruby Okafor",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Hazel Carter",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Reid Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Tess Reyes",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Joy Bennett",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Eli Brooks",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-19",
+   "person_name": "Hank Morgan",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Grace Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Nora Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Caleb Fischer",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Joy Bennett",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Grace Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Silas Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "June Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Silas Nguyen",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Lena Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Miles Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-04-26",
+   "person_name": "Lena Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Lena Iverson",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Clara Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Grace Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Silas Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "June Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Ivy Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Lena Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Grace Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-03",
+   "person_name": "Hazel Carter",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Joy Bennett",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Reid Vance",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Ruby Okafor",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Ruby Okafor",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Miles Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Joy Bennett",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Silas Mbeki",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Silas Mbeki",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Ruby Okafor",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Lena Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Joy Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-10",
+   "person_name": "Joy Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Silas Sato",
+   "team": "Hospitality",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Clara Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Elena Haddad",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Wren Hale",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Joy Bennett",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Eli Brooks",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "June Vance",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Silas Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Silas Sato",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Owen Kowalski",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-17",
+   "person_name": "Rosa Lindqvist",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Silas Nguyen",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Elena Haddad",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Rosa Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "June Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Grace Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Silas Mbeki",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Theo Quinn",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "June Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Hank Morgan",
+   "team": "Worship",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Silas Mbeki",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-24",
+   "person_name": "Ivy Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Miles Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Joy Morgan",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Elena Haddad",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Owen Kowalski",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Tess Reyes",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Silas Nguyen",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Grace Vance",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Theo Quinn",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Owen Kowalski",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-05-31",
+   "person_name": "Grace Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Grace Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Eli Brooks",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Eli Brooks",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Ben Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Rosa Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Grace Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Caleb Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Elena Haddad",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Theo Quinn",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-07",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Miles Patel",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Hazel Carter",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Ivy Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Tess Reyes",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Wren Hale",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Grace Iverson",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Hank Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Theo Quinn",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Hazel Carter",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Reid Vance",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-14",
+   "person_name": "Miles Patel",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Silas Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Theo Quinn",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Wren Hale",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Hank Morgan",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Theo Quinn",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Rosa Lindqvist",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Grace Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Lena Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-21",
+   "person_name": "Caleb Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Rosa Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Joy Bennett",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Lena Iverson",
+   "team": "Tech",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Lena Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Eli Brooks",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Theo Quinn",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Silas Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Owen Kowalski",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Ruby Okafor",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Wren Hale",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-06-28",
+   "person_name": "Miles Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Hazel Carter",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Joy Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Hank Morgan",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Joy Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Silas Mbeki",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Tess Reyes",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Joy Bennett",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Owen Kowalski",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Rosa Lindqvist",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Hank Morgan",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Silas Mbeki",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Eli Brooks",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-05",
+   "person_name": "Clara Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Silas Mbeki",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Joy Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Silas Mbeki",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Silas Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Clara Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Grace Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Lena Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-12",
+   "person_name": "Joy Morgan",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "June Vance",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "Lena Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "Hank Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "Elena Haddad",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "Ruby Okafor",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "Rosa Lindqvist",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-19",
+   "person_name": "Silas Nguyen",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Reid Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Ivy Fischer",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Miles Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Reid Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Joy Morgan",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Ben Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Wren Hale",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Tess Reyes",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Joy Morgan",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Joy Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-07-26",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Grace Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Joy Bennett",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Tess Reyes",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Reid Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Tess Reyes",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Tess Reyes",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "June Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Hank Morgan",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Ruby Okafor",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Nora Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-02",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Miles Patel",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Joy Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Nora Patel",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Eli Brooks",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Nora Patel",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Rosa Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Owen Kowalski",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Hazel Carter",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Clara Sato",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Silas Sato",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-09",
+   "person_name": "Reid Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Ben Lindqvist",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Reid Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Clara Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Eli Brooks",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "June Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Hazel Carter",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Ben Lindqvist",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Elena Haddad",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "June Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Rosa Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Wren Hale",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-16",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Elena Haddad",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Theo Quinn",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Grace Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Silas Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Reid Vance",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Tess Reyes",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Hank Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Ruby Okafor",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Ben Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Eli Brooks",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-23",
+   "person_name": "Silas Nguyen",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Ben Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Silas Mbeki",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Joy Bennett",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Lena Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Silas Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Silas Nguyen",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Hank Morgan",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Miles Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "June Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-08-30",
+   "person_name": "Ivy Fischer",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Silas Mbeki",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Hank Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Tess Reyes",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Silas Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Reid Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Joy Bennett",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Clara Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Joy Bennett",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Owen Kowalski",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Grace Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-06",
+   "person_name": "Lena Iverson",
+   "team": "Kids",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Hazel Carter",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Joy Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Nora Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Elena Haddad",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Nora Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Grace Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Joy Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Rosa Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Lena Iverson",
+   "team": "Tech",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-13",
+   "person_name": "Ivy Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Nora Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Nora Patel",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Ruby Okafor",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Joy Bennett",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Eli Brooks",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Elena Haddad",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Rosa Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Theo Quinn",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-20",
+   "person_name": "Eli Brooks",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Hazel Carter",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Owen Kowalski",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Ruby Okafor",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Clara Sato",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Hank Morgan",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Ruby Okafor",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Eli Brooks",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Tess Reyes",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Ivy Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Joy Bennett",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Eli Brooks",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-09-27",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Theo Quinn",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Joy Bennett",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Silas Mbeki",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Hank Morgan",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Grace Iverson",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Silas Mbeki",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Elena Haddad",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Lena Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "June Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Reid Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Theo Quinn",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Silas Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "June Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-04",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Ruby Okafor",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Joy Bennett",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Ivy Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Ruby Okafor",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Joy Bennett",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Wren Hale",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Wren Hale",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-11",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Silas Mbeki",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Theo Quinn",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Grace Iverson",
+   "team": "Worship",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Wren Hale",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Silas Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Clara Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Hazel Carter",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Owen Kowalski",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Theo Quinn",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-18",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Miles Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Silas Mbeki",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Tess Reyes",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Tess Reyes",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Ruby Okafor",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Ruby Okafor",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Hazel Carter",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Elena Haddad",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Theo Quinn",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Silas Mbeki",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-10-25",
+   "person_name": "Rosa Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Theo Quinn",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Reid Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Grace Iverson",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Clara Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Silas Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Caleb Fischer",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Ruby Okafor",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-01",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Ben Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Elena Haddad",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Nora Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Grace Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Rosa Lindqvist",
+   "team": "Tech",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Rosa Lindqvist",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Hazel Carter",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Elena Haddad",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "June Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Grace Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Clara Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Hank Morgan",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-08",
+   "person_name": "Rosa Lindqvist",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Clara Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Silas Mbeki",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Silas Nguyen",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Clara Sato",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "June Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Owen Kowalski",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Miles Patel",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Nora Patel",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Lena Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Ben Lindqvist",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "June Vance",
+   "team": "Worship",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-15",
+   "person_name": "Reid Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "Eli Brooks",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "Elena Haddad",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "Eli Brooks",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "Silas Nguyen",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "Joy Morgan",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "June Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "Owen Kowalski",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-22",
+   "person_name": "Silas Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Grace Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Theo Quinn",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Silas Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Caleb Fischer",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "June Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Elena Haddad",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Clara Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Tess Reyes",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Caleb Fischer",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Eli Brooks",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "Owen Kowalski",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2026-11-29",
+   "person_name": "June Vance",
+   "team": "Kids",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "person_name": "Elena Haddad",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "person_name": "Eli Brooks",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "person_name": "Wren Hale",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "person_name": "Hazel Carter",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "person_name": "Grace Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "person_name": "Wren Hale",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "person_name": "Eli Brooks",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-05",
+   "person_name": "Joy Morgan",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "person_name": "Caleb Fischer",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "person_name": "Wren Hale",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "person_name": "Lena Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "person_name": "Silas Nguyen",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-12",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "person_name": "Ruby Okafor",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "person_name": "Silas Mbeki",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "person_name": "Owen Kowalski",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "person_name": "Silas Mbeki",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "person_name": "Theo Quinn",
+   "team": "Kids",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "person_name": "Rosa Lindqvist",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-19",
+   "person_name": "Rosa Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Wren Hale",
+   "team": "Tech",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Owen Kowalski",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Clara Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Theo Quinn",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Miles Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Rosa Lindqvist",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Grace Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-01-26",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Ivy Fischer",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Grace Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Grace Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Grace Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Reid Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-02",
+   "person_name": "Ruby Okafor",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "person_name": "Silas Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "person_name": "Ruby Okafor",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "person_name": "Tess Reyes",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "person_name": "Ivy Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "person_name": "Theo Quinn",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-09",
+   "person_name": "Clara Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "person_name": "Silas Mbeki",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "person_name": "Miles Patel",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "person_name": "Silas Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "person_name": "Hazel Carter",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "person_name": "Grace Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "person_name": "Ruby Okafor",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-16",
+   "person_name": "Ruby Okafor",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "person_name": "Miles Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "person_name": "Rosa Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "person_name": "Silas Sato",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "person_name": "Silas Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "person_name": "Ivy Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "person_name": "Miles Patel",
+   "team": "Kids",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-02-23",
+   "person_name": "Rosa Lindqvist",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "person_name": "Eli Brooks",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "person_name": "Grace Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "person_name": "Rosa Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "person_name": "Silas Nguyen",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-02",
+   "person_name": "Silas Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "Miles Patel",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "Reid Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "June Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "Grace Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "June Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "Silas Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "Clara Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "Ivy Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "Joy Morgan",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-09",
+   "person_name": "Joy Morgan",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "person_name": "Grace Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "person_name": "Hank Morgan",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "person_name": "Grace Iverson",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "person_name": "Silas Mbeki",
+   "team": "Worship",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "person_name": "Grace Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "person_name": "Caleb Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-16",
+   "person_name": "Elena Haddad",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Tess Reyes",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Caleb Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Grace Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Joy Morgan",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Silas Mbeki",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Tess Reyes",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Tess Reyes",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Grace Vance",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-23",
+   "person_name": "Elena Haddad",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "person_name": "Joy Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "person_name": "Rosa Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "person_name": "Theo Quinn",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-03-30",
+   "person_name": "Caleb Fischer",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Joy Bennett",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Elena Haddad",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Theo Quinn",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Ivy Fischer",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Miles Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Theo Quinn",
+   "team": "Hospitality",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Ruby Okafor",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Tess Reyes",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-06",
+   "person_name": "Ruby Okafor",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "person_name": "Lena Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "person_name": "June Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "person_name": "Lena Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "person_name": "Nora Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "person_name": "Tess Reyes",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-13",
+   "person_name": "June Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "person_name": "Miles Patel",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "person_name": "Ruby Okafor",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "person_name": "Nora Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "person_name": "Ben Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "person_name": "Grace Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "person_name": "Nora Patel",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "person_name": "Rosa Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-20",
+   "person_name": "Grace Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "person_name": "Hazel Carter",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "person_name": "Eli Brooks",
+   "team": "Kids",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "person_name": "Ivy Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "person_name": "Clara Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "person_name": "Rosa Lindqvist",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-04-27",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Grace Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Tess Reyes",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Ivy Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Grace Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Nora Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Silas Nguyen",
+   "team": "Worship",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Ivy Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Silas Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-04",
+   "person_name": "Joy Bennett",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Silas Mbeki",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "June Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Hazel Carter",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Silas Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Elena Haddad",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Theo Quinn",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Clara Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Hank Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Ivy Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Wren Hale",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-11",
+   "person_name": "Reid Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "person_name": "Ben Lindqvist",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "person_name": "Silas Nguyen",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "person_name": "Silas Mbeki",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "person_name": "Clara Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "person_name": "Wren Hale",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "person_name": "Lena Iverson",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "person_name": "Elena Haddad",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "person_name": "Silas Mbeki",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-18",
+   "person_name": "Silas Sato",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "person_name": "June Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "person_name": "Theo Quinn",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "person_name": "Joy Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "person_name": "Ivy Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "person_name": "Wren Hale",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-05-25",
+   "person_name": "Joy Bennett",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "person_name": "Theo Quinn",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "person_name": "Joy Bennett",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "person_name": "Ruby Okafor",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "person_name": "Grace Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "person_name": "Ruby Okafor",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "person_name": "Silas Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-01",
+   "person_name": "Ben Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "person_name": "Grace Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "person_name": "Theo Quinn",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "person_name": "Joy Bennett",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "person_name": "Ivy Fischer",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-08",
+   "person_name": "Joy Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Grace Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Ruby Okafor",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Grace Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Theo Quinn",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Owen Kowalski",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Ben Lindqvist",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Grace Iverson",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Theo Quinn",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-15",
+   "person_name": "Lena Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Grace Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Grace Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Owen Kowalski",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Joy Morgan",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Ben Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Theo Quinn",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Ivy Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Miles Patel",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-22",
+   "person_name": "Ivy Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "person_name": "Tess Reyes",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "person_name": "Silas Nguyen",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "person_name": "Elena Haddad",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "person_name": "Miles Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "person_name": "Hazel Carter",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "person_name": "Nora Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "person_name": "Ben Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-06-29",
+   "person_name": "June Vance",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "person_name": "June Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "person_name": "Joy Morgan",
+   "team": "Kids",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "person_name": "Silas Nguyen",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "person_name": "Grace Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "person_name": "Hank Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "person_name": "Grace Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "person_name": "Nora Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "person_name": "Silas Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-06",
+   "person_name": "Silas Nguyen",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Lena Iverson",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Silas Mbeki",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Ivy Fischer",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Ben Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Ruby Okafor",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "June Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Lena Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Nora Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-13",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "person_name": "Hazel Carter",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "person_name": "Grace Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "person_name": "Elena Haddad",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "person_name": "Elena Haddad",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "person_name": "Lena Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "person_name": "Silas Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "person_name": "Joy Bennett",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "person_name": "Caleb Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-20",
+   "person_name": "Silas Sato",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "person_name": "Eli Brooks",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "person_name": "Ruby Okafor",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "person_name": "Elena Haddad",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "person_name": "Theo Quinn",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "person_name": "Grace Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "person_name": "Owen Kowalski",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-07-27",
+   "person_name": "Ivy Fischer",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "person_name": "Grace Iverson",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "person_name": "Hank Morgan",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "person_name": "Ruby Okafor",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "person_name": "Tess Reyes",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "person_name": "Lena Iverson",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "person_name": "Tess Reyes",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "person_name": "Grace Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-03",
+   "person_name": "Reid Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Silas Mbeki",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Silas Mbeki",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Clara Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Nora Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Grace Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Joy Bennett",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Caleb Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Caleb Fischer",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-10",
+   "person_name": "Ruby Okafor",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "person_name": "Lena Iverson",
+   "team": "Worship",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "person_name": "Silas Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "person_name": "Silas Sato",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "person_name": "Eli Brooks",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "person_name": "Clara Sato",
+   "team": "Worship",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "person_name": "Joy Morgan",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-17",
+   "person_name": "Silas Nguyen",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "person_name": "Owen Kowalski",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "person_name": "Eli Brooks",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "person_name": "Owen Kowalski",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "person_name": "Eli Brooks",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "person_name": "Owen Kowalski",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "person_name": "Silas Sato",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "person_name": "Theo Quinn",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-24",
+   "person_name": "Grace Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "person_name": "Grace Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "person_name": "Elena Haddad",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "person_name": "Theo Quinn",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "person_name": "Elena Haddad",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "person_name": "Silas Nguyen",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "person_name": "Elena Haddad",
+   "team": "Kids",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-08-31",
+   "person_name": "Nora Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Eli Brooks",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Hazel Carter",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Joy Bennett",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Theo Quinn",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Eli Brooks",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Lena Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Eli Brooks",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-07",
+   "person_name": "Grace Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "Joy Bennett",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "Lena Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "Tess Reyes",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "Reid Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "Nora Patel",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "Lena Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "Silas Nguyen",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-14",
+   "person_name": "June Vance",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Hazel Carter",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Reid Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Elena Haddad",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Eli Brooks",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Joy Bennett",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Ben Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Rosa Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Silas Sato",
+   "team": "Hospitality",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-21",
+   "person_name": "Hank Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "person_name": "Tess Reyes",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "person_name": "Silas Sato",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "person_name": "Ruby Okafor",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-09-28",
+   "person_name": "Tess Reyes",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "person_name": "Reid Vance",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "person_name": "Reid Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "person_name": "Owen Kowalski",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "person_name": "June Vance",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "person_name": "Grace Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "person_name": "Clara Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-05",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "person_name": "Silas Nguyen",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "person_name": "June Vance",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "person_name": "Ivy Fischer",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "person_name": "Ben Lindqvist",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "person_name": "Wren Hale",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "person_name": "Caleb Fischer",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "person_name": "Clara Sato",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "person_name": "Theo Quinn",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-12",
+   "person_name": "Grace Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Miles Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Tess Reyes",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Rosa Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Hazel Carter",
+   "team": "Worship",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Miles Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Lena Iverson",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Silas Sato",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "June Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-19",
+   "person_name": "Silas Nguyen",
+   "team": "Kids",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Nora Patel",
+   "team": "Hospitality",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Theo Quinn",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Tess Reyes",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Elena Haddad",
+   "team": "Greeters",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Ruby Okafor",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Tess Reyes",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Rosa Lindqvist",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Caleb Fischer",
+   "team": "Parking",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Miles Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-10-26",
+   "person_name": "Eli Brooks",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "person_name": "Nora Patel",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "person_name": "Hazel Carter",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "person_name": "June Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "person_name": "June Vance",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "person_name": "Hazel Carter",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-02",
+   "person_name": "Elena Haddad",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "person_name": "Hank Morgan",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "person_name": "Reid Vance",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "person_name": "Wren Hale",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "person_name": "Miles Patel",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "person_name": "Ruby Okafor",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "person_name": "Grace Iverson",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "person_name": "Silas Nguyen",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-09",
+   "person_name": "Nora Patel",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Silas Nguyen",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Grace Iverson",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Joy Bennett",
+   "team": "Worship",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Silas Sato",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Theo Quinn",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Joy Morgan",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Elena Haddad",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Silas Nguyen",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Caleb Fischer",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Ben Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-16",
+   "person_name": "Ben Lindqvist",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "June Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Caleb Fischer",
+   "team": "Hospitality",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Hank Morgan",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Tess Reyes",
+   "team": "Kids",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Lena Iverson",
+   "team": "Parking",
+   "status": "D"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Grace Vance",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Ben Lindqvist",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Miles Patel",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Ivy Fischer",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Ben Lindqvist",
+   "team": "Parking",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-23",
+   "person_name": "Ruby Okafor",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Lena Iverson",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Ben Lindqvist",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Joy Morgan",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Clara Sato",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Eli Brooks",
+   "team": "Greeters",
+   "status": "U"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Nora Patel",
+   "team": "Hospitality",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Ruby Okafor",
+   "team": "Worship",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Reid Vance",
+   "team": "Tech",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Ruby Okafor",
+   "team": "Greeters",
+   "status": "C"
+  },
+  {
+   "plan_id": "plan-st10-2025-11-30",
+   "person_name": "Silas Sato",
+   "team": "Worship",
+   "status": "C"
+  }
+ ]
+}

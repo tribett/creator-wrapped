@@ -1,7 +1,7 @@
 {
   "name": "creator-wrapped",
-  "version": "1.1.0",
-  "description": "Interview a creator, find the story of their year, and produce a LinkedIn carousel (PDF + caption) or a YouTube Short (MP4) or script, Spotify Wrapped style.",
+  "version": "1.2.0",
+  "description": "Year-end Wrapped skills. creator-wrapped: interview a creator, find the story of their year, and produce a LinkedIn carousel or YouTube Short. church-year-in-review: a church's year from Planning Center as a 16:9 Sunday video, members-meeting slides and a social carousel, with privacy rules enforced.",
   "author": {
     "name": "Michael Tribett",
     "url": "https://tribett.dev"
@@ -15,6 +15,8 @@
     "year-in-review",
     "linkedin",
     "youtube-shorts",
-    "carousel"
+    "carousel",
+    "church",
+    "planning-center"
   ]
 }

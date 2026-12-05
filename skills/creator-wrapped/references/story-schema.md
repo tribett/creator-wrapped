@@ -7,7 +7,7 @@ absolute). `STORY.md` is a human-readable mirror, rewritten on each render or by
 
 ```jsonc
 {
-  "schema": "creator-wrapped/1",
+  "schema": "wrapped/2", "kind": "creator",   // the shared format; older "creator-wrapped/1" files still work
   "year": 2026,
   "creator": {
     "name": "Theo Marsh", "handle": "@theothrows",

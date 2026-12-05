@@ -25,8 +25,11 @@ body { font-family: "MarqueeSans", "Inter", Arial, sans-serif; color: var(--ink)
 /* ---------- format dimensions ---------- */
 .fmt-carousel .frame { width: 1080px; height: 1350px; padding: 60px 64px 64px; --mark: 36px; --body: 40px; --label: 44px; --numeral: 560px; --gap: 28px; }
 .fmt-short .frame { width: 1080px; height: 1920px; padding: 190px 150px 440px 72px; --mark: 36px; --body: 50px; --label: 54px; --numeral: 600px; --gap: 36px; }
-@page { size: 1080px 1350px; margin: 0; }
-.fmt-carousel .frame { page-break-after: always; break-after: page; }
+/* 16:9, read across a room: slides (members meeting) and video (Sunday screens, title-safe padding) */
+.fmt-slides .frame { width: 1920px; height: 1080px; padding: 56px 96px 64px; --mark: 36px; --body: 48px; --label: 52px; --numeral: 520px; --gap: 24px; }
+.fmt-video .frame { width: 1920px; height: 1080px; padding: 90px 150px 90px; --mark: 36px; --body: 52px; --label: 56px; --numeral: 440px; --gap: 24px; }
+/* page size is set per format by the renderer (@page in the document head) */
+.fmt-carousel .frame, .fmt-slides .frame { page-break-after: always; break-after: page; }
 
 .frame { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: var(--gap); background: var(--grey); }
 .stage-grey { background: var(--grey); color: var(--ink); }
@@ -77,7 +80,7 @@ body { font-family: "MarqueeSans", "Inter", Arial, sans-serif; color: var(--ink)
 .quote .who { display: flex; flex-direction: column; gap: 14px; flex: 0 0 auto; }
 
 /* ---------- number ---------- */
-.number .figure { font-weight: 400; letter-spacing: -0.07em; line-height: 0.8; flex: 0 0 auto; }
+.number .figure { font-weight: 400; letter-spacing: -0.07em; line-height: 0.8; flex: 0 0 auto; padding-bottom: 0.1em; }
 .number .numlabel { flex: 1 1 auto; }
 .number .src { flex: 0 0 auto; }
 
@@ -107,8 +110,28 @@ body { font-family: "MarqueeSans", "Inter", Arial, sans-serif; color: var(--ink)
 .clip .marks { margin-bottom: auto; color: var(--paper-on-dark); }
 .clip .panel { padding: 36px 40px 40px; display: flex; flex-direction: column; gap: 18px; }
 
+/* ---------- logo (church brand), sits in the top-left marking ---------- */
+.logo { height: calc(var(--mark) * 2); width: auto; max-width: 40%; object-fit: contain; object-position: left center; display: block; flex: 0 0 auto; }
+.marks { min-height: calc(var(--mark) * 1.2); }
+.fmt-video .numeral { margin-left: 0; }
+.cover .logo, .closing .logo { height: calc(var(--mark) * 3); }
+
+/* ---------- 16:9 layouts ---------- */
+.fmt-slides .strip, .fmt-video .strip { flex-basis: 200px; margin: 0 -96px -64px; }
+.fmt-video .strip { margin: 0 -150px -90px; }
+.fmt-slides .cover .lede, .fmt-video .cover .lede { max-width: 60%; }
+.fmt-slides .number, .fmt-video .number { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto; column-gap: 64px; }
+.fmt-slides .number .marks, .fmt-video .number .marks { grid-column: 1 / -1; }
+.fmt-slides .number .figure, .fmt-video .number .figure { grid-column: 1; grid-row: 2; align-self: end; }
+.fmt-slides .number .numlabel, .fmt-video .number .numlabel { grid-column: 2; grid-row: 2; align-self: end; max-height: 100%; }
+.fmt-slides .number .src, .fmt-video .number .src { grid-column: 1 / -1; grid-row: 3; }
+.fmt-slides .statement .lede, .fmt-video .statement .lede { max-width: 55%; }
+.fmt-slides .rows .row, .fmt-video .rows .row { padding: 16px 0; }
+.fmt-slides .quote .quote-text, .fmt-video .quote .quote-text { max-width: 85%; }
+
 /* ---------- draft stamp ---------- */
-.draft-stamp { position: absolute; top: 0; left: 0; right: 0; background: var(--ink); color: var(--yellow); text-align: center; padding: 8px; z-index: 50; }
+.draft-stamp { position: absolute; top: 0; left: 0; right: 0; background: #b00020; color: #ffffff; text-align: center; padding: 8px; z-index: 50; }
+.fmt-video .draft-stamp { top: 24px; left: 96px; right: 96px; }   /* above the header, still on screen through the 5% push-in */
 
 /* ---------- layers for video compositing ---------- */
 body.layer-fg, body.layer-fg .frame { background: transparent !important; }

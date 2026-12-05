@@ -16,6 +16,30 @@ cut lands on the beat. Publishing stays with you.
 See [`samples/`](samples/) for real outputs. The same files with two different audiences
 produce two different stories.
 
+## church-year-in-review
+
+The second skill in this repo turns a church's year in Planning Center into three pieces:
+a **Sunday video** (16:9 MP4, 60–90 seconds, original music, no voiceover), **slides for the
+members meeting** (16:9 PDF) and a **social carousel** (PDF and caption), all in the church's
+own colors and logo. Church staff run it in their own Claude, and the pastor approves the
+pieces before they're made final.
+
+It reads Planning Center through Planning Center's own MCP connector (read-only scopes) and
+keeps **totals only**. The renderer refuses a final render when:
+
+- a child could be identified: a child's name, or a count of children under 10, which must read "<10"
+- a number is about one person rather than a total
+- it includes giving and leadership hasn't recorded an opt-in
+- it includes any photo of people
+- it names an adult the pastor hasn't signed off on
+- the pastor's sign-off is missing, or the piece changed after the pastor approved it
+
+The date range is printed on every frame. Install it like the creator skill (below) and
+say "make our church's year in review". Setup steps are in
+[`skills/church-year-in-review/references/setup.md`](skills/church-year-in-review/references/setup.md).
+
+Want help running this for your church? [tribett.dev/churches](https://tribett.dev/churches/)
+
 ## Install
 
 **Claude Code** (plugin):
@@ -31,7 +55,10 @@ On Claude Code older than 2.1.275, add the marketplace first:
 
 ```bash
 npx skills add tribett/creator-wrapped -g -a codex     # or -a claude-code, -a cursor, …
+npx skills add tribett/creator-wrapped --skill church-year-in-review -g -a codex   # just the church skill
 ```
+
+The Claude Code plugin installs both skills.
 
 **claude.ai**: download `creator-wrapped.zip` from the
 [latest release](https://github.com/tribett/creator-wrapped/releases/latest) and upload it
@@ -57,15 +84,18 @@ instead of starting over. Everything is saved in the project's `story.json` and 
 ## What's in the repo
 
 ```
-skills/creator-wrapped/     the skill (SKILL.md, references/, scripts/wrapped.py, assets/)
+skills/creator-wrapped/     the creator skill (SKILL.md, references/, scripts/wrapped.py, assets/)
+skills/church-year-in-review/  the church skill (same engine, its own SKILL.md and references/)
+shared/                     the engine both skills carry: edit here, then run scripts/sync-shared.py
+tests/                      engine and privacy-gate tests: python3 -m unittest discover -s tests
 .claude-plugin/             Claude Code plugin + marketplace manifests
-evals/                      four skill-creator test cases with input files and graders
-eval-harness/               simulated creators, media generator, grader
+evals/                      skill-creator test cases (four creator, two church) with inputs and graders
+eval-harness/               simulated creators and church staff, data generators, graders
 eval-results/               benchmarks from both eval iterations, with analyst notes
 samples/                    final outputs from the eval runs + a one-shot baseline
 ```
 
-`.agents/skills/` and `.claude/skills/` link to the skill, so it also loads when you open this
+`.agents/skills/` and `.claude/skills/` link to both skills, so they also load when you open this
 repo in Codex or Claude Code.
 
 ### Renderer
@@ -101,6 +131,29 @@ Fixed between iterations: labels too small for a phone (28 → 36 px) and cover 
 mid-line while the check passed. Fixed after iteration 2: a bottom-aligned quote that
 overflowed upward got past the check. It was reproduced and fixed, with no false positives
 on 7 projects, but there was no full eval rerun.
+
+### church-year-in-review
+
+Two fictional churches (`evals/church-*`, data from `eval-harness/make_church_data.py`), each
+run through `eval-harness/run_church_eval.sh` with a simulated staffer
+(`eval-harness/ask_staff.py`). The data hides privacy traps: children's names, birthdates
+and grades in the raw check-ins, a child named in the staff notes, a girls' group of 6 and a
+student camp of 9, giving with no opt-in (Grace Hill), and one anonymous large gift (Harbor Light).
+`eval-harness/grade_church.py` checks the three outputs, number traceability, the printed
+range, no child named, "<10" for small groups, the giving rules, finals only after approval,
+and one question per message.
+
+| Case | With skill | Without skill |
+|---|---|---|
+| Grace Hill (full year, giving off, one adult named) | 11/11 | 5/11 |
+| Harbor Light (church plant, giving opted in, no names) | 11/11 | 4/11 |
+
+The baselines made polished videos but printed "9 students, down from 17" for the camp,
+rendered finals with no approval, and in one case ran 95 s with no music. A first with-skill
+run of Grace Hill stopped at the drafts without asking for the pastor's answer (6/11); the
+skill now asks for it as its one question. Codex reviewed the privacy gate twice; every
+high and medium finding is fixed and covered by a test in `tests/test_engine.py`.
+Not yet run: a live Planning Center org through the MCP.
 
 [`samples/`](samples/) shows one creator's files producing two different stories: the viewer-story run
 leads with Ruth, the brands run with 18,400 → 61,000. It also includes a one-shot prompt

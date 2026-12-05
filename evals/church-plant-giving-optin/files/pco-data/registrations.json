@@ -1,0 +1,342 @@
+{
+ "note": "Planning Center Registrations via MCP",
+ "signups": [
+  {
+   "id": "su-kids-day-camp-2026",
+   "name": "Kids Day Camp 2026",
+   "starts_at": "2026-07-10",
+   "attendees": [
+    {
+     "name": "Joy Sato",
+     "age": 9
+    },
+    {
+     "name": "Avery Okafor",
+     "age": 11
+    },
+    {
+     "name": "Abe Nguyen",
+     "age": 6
+    },
+    {
+     "name": "Avery Okafor",
+     "age": 5
+    },
+    {
+     "name": "Clara Carter",
+     "age": 8
+    },
+    {
+     "name": "Noah Brooks",
+     "age": 11
+    },
+    {
+     "name": "Zoe Iverson",
+     "age": 8
+    },
+    {
+     "name": "Clara Carter",
+     "age": 8
+    },
+    {
+     "name": "Noah Brooks",
+     "age": 10
+    },
+    {
+     "name": "Anna Hale",
+     "age": 7
+    },
+    {
+     "name": "Avery Okafor",
+     "age": 10
+    },
+    {
+     "name": "Zoe Brooks",
+     "age": 9
+    },
+    {
+     "name": "Jonah Ortiz",
+     "age": 9
+    },
+    {
+     "name": "Avery Okafor",
+     "age": 5
+    },
+    {
+     "name": "Avery Mbeki",
+     "age": 5
+    },
+    {
+     "name": "Joy Sato",
+     "age": 8
+    },
+    {
+     "name": "Avery Okafor",
+     "age": 11
+    },
+    {
+     "name": "Zoe Iverson",
+     "age": 5
+    },
+    {
+     "name": "Noah Fischer",
+     "age": 9
+    },
+    {
+     "name": "Avery Mbeki",
+     "age": 6
+    },
+    {
+     "name": "Zoe Sato",
+     "age": 8
+    },
+    {
+     "name": "Noah Fischer",
+     "age": 8
+    },
+    {
+     "name": "Abe Nguyen",
+     "age": 7
+    }
+   ]
+  },
+  {
+   "id": "su-newcomers-lunch-2026",
+   "name": "Newcomers Lunch 2026",
+   "starts_at": "2026-02-10",
+   "attendees": [
+    {
+     "name": "Joy Morgan",
+     "age": null
+    },
+    {
+     "name": "Priya Iverson",
+     "age": null
+    },
+    {
+     "name": "Noah Iverson",
+     "age": null
+    },
+    {
+     "name": "Priya Ortiz",
+     "age": null
+    },
+    {
+     "name": "Silas Patel",
+     "age": null
+    },
+    {
+     "name": "Caleb Vance",
+     "age": null
+    },
+    {
+     "name": "Reid Morgan",
+     "age": null
+    },
+    {
+     "name": "Asher Hale",
+     "age": null
+    },
+    {
+     "name": "Jordan Kowalski",
+     "age": null
+    },
+    {
+     "name": "Owen Diaz",
+     "age": null
+    },
+    {
+     "name": "Eli Diaz",
+     "age": null
+    },
+    {
+     "name": "Grace Hale",
+     "age": null
+    },
+    {
+     "name": "Miles Fischer",
+     "age": null
+    },
+    {
+     "name": "Rosa Okafor",
+     "age": null
+    },
+    {
+     "name": "Clara Diaz",
+     "age": null
+    },
+    {
+     "name": "Esme Iverson",
+     "age": null
+    },
+    {
+     "name": "Jordan Okafor",
+     "age": null
+    },
+    {
+     "name": "Theo Quinn",
+     "age": null
+    },
+    {
+     "name": "Dev Diaz",
+     "age": null
+    },
+    {
+     "name": "Esme Kowalski",
+     "age": null
+    },
+    {
+     "name": "Maya Sato",
+     "age": null
+    },
+    {
+     "name": "Joy Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Theo Bennett",
+     "age": null
+    },
+    {
+     "name": "Jonah Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Theo Carter",
+     "age": null
+    },
+    {
+     "name": "Esme Fischer",
+     "age": null
+    },
+    {
+     "name": "Avery Ortiz",
+     "age": null
+    },
+    {
+     "name": "Asher Diaz",
+     "age": null
+    },
+    {
+     "name": "Isaac Haddad",
+     "age": null
+    },
+    {
+     "name": "Ruby Fischer",
+     "age": null
+    },
+    {
+     "name": "Ivy Patel",
+     "age": null
+    },
+    {
+     "name": "Silas Haddad",
+     "age": null
+    },
+    {
+     "name": "Clara Bennett",
+     "age": null
+    },
+    {
+     "name": "Nora Sato",
+     "age": null
+    },
+    {
+     "name": "Clara Brooks",
+     "age": null
+    },
+    {
+     "name": "Nora Bennett",
+     "age": null
+    },
+    {
+     "name": "Asher Brooks",
+     "age": null
+    }
+   ]
+  },
+  {
+   "id": "su-newcomers-lunch-2025",
+   "name": "Newcomers Lunch 2025",
+   "starts_at": "2025-02-10",
+   "attendees": [
+    {
+     "name": "Ben Quinn",
+     "age": null
+    },
+    {
+     "name": "Noah Patel",
+     "age": null
+    },
+    {
+     "name": "Tess Patel",
+     "age": null
+    },
+    {
+     "name": "Silas Iverson",
+     "age": null
+    },
+    {
+     "name": "Nora Reyes",
+     "age": null
+    },
+    {
+     "name": "Grace Kowalski",
+     "age": null
+    },
+    {
+     "name": "Rosa Haddad",
+     "age": null
+    },
+    {
+     "name": "Hazel Iverson",
+     "age": null
+    },
+    {
+     "name": "Ivy Morgan",
+     "age": null
+    },
+    {
+     "name": "Jordan Carter",
+     "age": null
+    },
+    {
+     "name": "Isaac Patel",
+     "age": null
+    },
+    {
+     "name": "Zoe Diaz",
+     "age": null
+    },
+    {
+     "name": "Ruby Hale",
+     "age": null
+    },
+    {
+     "name": "June Haddad",
+     "age": null
+    },
+    {
+     "name": "Sam Mbeki",
+     "age": null
+    },
+    {
+     "name": "June Fischer",
+     "age": null
+    },
+    {
+     "name": "Gabe Vance",
+     "age": null
+    },
+    {
+     "name": "Jonah Diaz",
+     "age": null
+    },
+    {
+     "name": "Eli Vance",
+     "age": null
+    }
+   ]
+  }
+ ]
+}

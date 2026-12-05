@@ -1,0 +1,1790 @@
+{
+ "note": "Planning Center Registrations via MCP",
+ "signups": [
+  {
+   "id": "su-vbs-2026",
+   "name": "VBS 2026",
+   "starts_at": "2026-07-10",
+   "attendees": [
+    {
+     "name": "Ben Nguyen",
+     "age": 8
+    },
+    {
+     "name": "Maya Patel",
+     "age": 10
+    },
+    {
+     "name": "Dev Reyes",
+     "age": 5
+    },
+    {
+     "name": "Asher Carter",
+     "age": 5
+    },
+    {
+     "name": "Abe Nguyen",
+     "age": 6
+    },
+    {
+     "name": "Abe Mbeki",
+     "age": 7
+    },
+    {
+     "name": "Grace Vance",
+     "age": 8
+    },
+    {
+     "name": "Isaac Reyes",
+     "age": 6
+    },
+    {
+     "name": "Avery Kowalski",
+     "age": 11
+    },
+    {
+     "name": "Anna Reyes",
+     "age": 11
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 10
+    },
+    {
+     "name": "Reid Brooks",
+     "age": 5
+    },
+    {
+     "name": "Elena Reyes",
+     "age": 11
+    },
+    {
+     "name": "Elena Morgan",
+     "age": 10
+    },
+    {
+     "name": "Reid Brooks",
+     "age": 6
+    },
+    {
+     "name": "Ben Diaz",
+     "age": 11
+    },
+    {
+     "name": "Leah Patel",
+     "age": 10
+    },
+    {
+     "name": "Wren Fischer",
+     "age": 8
+    },
+    {
+     "name": "Asher Patel",
+     "age": 6
+    },
+    {
+     "name": "Owen Carter",
+     "age": 9
+    },
+    {
+     "name": "Zoe Ortiz",
+     "age": 9
+    },
+    {
+     "name": "Reid Haddad",
+     "age": 5
+    },
+    {
+     "name": "Tess Ortiz",
+     "age": 7
+    },
+    {
+     "name": "Hank Carter",
+     "age": 7
+    },
+    {
+     "name": "Abe Nguyen",
+     "age": 7
+    },
+    {
+     "name": "Zoe Ortiz",
+     "age": 8
+    },
+    {
+     "name": "Abe Nguyen",
+     "age": 9
+    },
+    {
+     "name": "Maya Patel",
+     "age": 11
+    },
+    {
+     "name": "Ben Iverson",
+     "age": 8
+    },
+    {
+     "name": "Elena Lindqvist",
+     "age": 5
+    },
+    {
+     "name": "Sam Okafor",
+     "age": 9
+    },
+    {
+     "name": "Abe Mbeki",
+     "age": 6
+    },
+    {
+     "name": "Leah Lindqvist",
+     "age": 8
+    },
+    {
+     "name": "Anna Ortiz",
+     "age": 5
+    },
+    {
+     "name": "Isaac Reyes",
+     "age": 10
+    },
+    {
+     "name": "Avery Morgan",
+     "age": 11
+    },
+    {
+     "name": "Zoe Diaz",
+     "age": 10
+    },
+    {
+     "name": "Ivy Patel",
+     "age": 10
+    },
+    {
+     "name": "Zoe Ortiz",
+     "age": 8
+    },
+    {
+     "name": "Avery Morgan",
+     "age": 8
+    },
+    {
+     "name": "Theo Diaz",
+     "age": 9
+    },
+    {
+     "name": "Eli Haddad",
+     "age": 11
+    },
+    {
+     "name": "Jordan Ortiz",
+     "age": 7
+    },
+    {
+     "name": "Hazel Hale",
+     "age": 5
+    },
+    {
+     "name": "Maya Patel",
+     "age": 9
+    },
+    {
+     "name": "Dev Haddad",
+     "age": 7
+    },
+    {
+     "name": "Abe Mbeki",
+     "age": 8
+    },
+    {
+     "name": "Asher Brooks",
+     "age": 5
+    },
+    {
+     "name": "Abe Lindqvist",
+     "age": 9
+    },
+    {
+     "name": "Anna Lindqvist",
+     "age": 10
+    },
+    {
+     "name": "Eli Haddad",
+     "age": 5
+    },
+    {
+     "name": "Ruby Nguyen",
+     "age": 9
+    },
+    {
+     "name": "Abe Nguyen",
+     "age": 6
+    },
+    {
+     "name": "Isaac Reyes",
+     "age": 6
+    },
+    {
+     "name": "Gabe Diaz",
+     "age": 7
+    },
+    {
+     "name": "Sam Okafor",
+     "age": 9
+    },
+    {
+     "name": "Abe Mbeki",
+     "age": 5
+    },
+    {
+     "name": "Caleb Iverson",
+     "age": 11
+    },
+    {
+     "name": "Leah Patel",
+     "age": 6
+    },
+    {
+     "name": "Joy Sato",
+     "age": 11
+    },
+    {
+     "name": "June Morgan",
+     "age": 6
+    },
+    {
+     "name": "Zoe Ortiz",
+     "age": 11
+    },
+    {
+     "name": "Theo Patel",
+     "age": 6
+    },
+    {
+     "name": "Reid Brooks",
+     "age": 11
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 10
+    },
+    {
+     "name": "Marcus Kowalski",
+     "age": 11
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 10
+    },
+    {
+     "name": "Noah Sato",
+     "age": 10
+    },
+    {
+     "name": "Anna Bennett",
+     "age": 10
+    },
+    {
+     "name": "Sam Okafor",
+     "age": 6
+    },
+    {
+     "name": "Lena Lindqvist",
+     "age": 5
+    },
+    {
+     "name": "Priya Iverson",
+     "age": 6
+    },
+    {
+     "name": "Maya Reyes",
+     "age": 10
+    },
+    {
+     "name": "Jordan Ortiz",
+     "age": 9
+    },
+    {
+     "name": "Maya Reyes",
+     "age": 9
+    },
+    {
+     "name": "Isaac Reyes",
+     "age": 8
+    },
+    {
+     "name": "Ivy Morgan",
+     "age": 7
+    },
+    {
+     "name": "Asher Patel",
+     "age": 8
+    },
+    {
+     "name": "Asher Patel",
+     "age": 5
+    },
+    {
+     "name": "Dev Okafor",
+     "age": 5
+    },
+    {
+     "name": "Elena Morgan",
+     "age": 9
+    },
+    {
+     "name": "Luke Lindqvist",
+     "age": 5
+    },
+    {
+     "name": "Eli Bennett",
+     "age": 5
+    },
+    {
+     "name": "Ivy Bennett",
+     "age": 11
+    },
+    {
+     "name": "Anna Lindqvist",
+     "age": 6
+    },
+    {
+     "name": "Maya Kowalski",
+     "age": 7
+    },
+    {
+     "name": "Reid Brooks",
+     "age": 6
+    },
+    {
+     "name": "Asher Carter",
+     "age": 6
+    },
+    {
+     "name": "June Morgan",
+     "age": 8
+    },
+    {
+     "name": "Elena Lindqvist",
+     "age": 8
+    },
+    {
+     "name": "Marcus Kowalski",
+     "age": 5
+    },
+    {
+     "name": "Maya Kowalski",
+     "age": 9
+    },
+    {
+     "name": "Abe Mbeki",
+     "age": 10
+    },
+    {
+     "name": "Abe Mbeki",
+     "age": 10
+    },
+    {
+     "name": "Gabe Diaz",
+     "age": 7
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 5
+    },
+    {
+     "name": "Elena Fischer",
+     "age": 5
+    },
+    {
+     "name": "Noah Sato",
+     "age": 9
+    },
+    {
+     "name": "Gabe Sato",
+     "age": 8
+    },
+    {
+     "name": "Abe Vance",
+     "age": 5
+    },
+    {
+     "name": "Nora Hale",
+     "age": 6
+    },
+    {
+     "name": "June Morgan",
+     "age": 5
+    },
+    {
+     "name": "Tess Fischer",
+     "age": 9
+    },
+    {
+     "name": "Wren Nguyen",
+     "age": 11
+    },
+    {
+     "name": "Silas Hale",
+     "age": 8
+    },
+    {
+     "name": "Gabe Diaz",
+     "age": 10
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 5
+    },
+    {
+     "name": "Esme Nguyen",
+     "age": 6
+    },
+    {
+     "name": "Leah Lindqvist",
+     "age": 5
+    },
+    {
+     "name": "Nora Patel",
+     "age": 10
+    },
+    {
+     "name": "Miles Carter",
+     "age": 11
+    },
+    {
+     "name": "Asher Carter",
+     "age": 8
+    },
+    {
+     "name": "Grace Haddad",
+     "age": 8
+    },
+    {
+     "name": "June Nguyen",
+     "age": 6
+    },
+    {
+     "name": "Owen Haddad",
+     "age": 8
+    },
+    {
+     "name": "Ivy Fischer",
+     "age": 7
+    },
+    {
+     "name": "Wren Okafor",
+     "age": 9
+    },
+    {
+     "name": "Wren Nguyen",
+     "age": 6
+    },
+    {
+     "name": "Ben Diaz",
+     "age": 10
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 7
+    },
+    {
+     "name": "Abe Nguyen",
+     "age": 11
+    },
+    {
+     "name": "Isaac Brooks",
+     "age": 9
+    },
+    {
+     "name": "Leah Patel",
+     "age": 10
+    },
+    {
+     "name": "Eli Carter",
+     "age": 7
+    },
+    {
+     "name": "Maya Patel",
+     "age": 6
+    },
+    {
+     "name": "June Ortiz",
+     "age": 9
+    },
+    {
+     "name": "Marcus Bennett",
+     "age": 8
+    },
+    {
+     "name": "Ruby Nguyen",
+     "age": 11
+    },
+    {
+     "name": "Asher Patel",
+     "age": 5
+    },
+    {
+     "name": "Gabe Sato",
+     "age": 7
+    },
+    {
+     "name": "Ben Reyes",
+     "age": 6
+    },
+    {
+     "name": "Anna Ortiz",
+     "age": 8
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 11
+    },
+    {
+     "name": "Ben Iverson",
+     "age": 6
+    },
+    {
+     "name": "Marcus Bennett",
+     "age": 10
+    },
+    {
+     "name": "Asher Patel",
+     "age": 6
+    },
+    {
+     "name": "Sam Iverson",
+     "age": 10
+    },
+    {
+     "name": "Asher Carter",
+     "age": 11
+    },
+    {
+     "name": "Owen Carter",
+     "age": 11
+    },
+    {
+     "name": "Hank Ortiz",
+     "age": 8
+    },
+    {
+     "name": "Ben Patel",
+     "age": 9
+    },
+    {
+     "name": "Maya Kowalski",
+     "age": 11
+    },
+    {
+     "name": "Theo Morgan",
+     "age": 7
+    },
+    {
+     "name": "Leah Lindqvist",
+     "age": 7
+    },
+    {
+     "name": "Reid Haddad",
+     "age": 6
+    },
+    {
+     "name": "Zoe Diaz",
+     "age": 8
+    },
+    {
+     "name": "Wren Nguyen",
+     "age": 10
+    },
+    {
+     "name": "Jordan Haddad",
+     "age": 11
+    }
+   ]
+  },
+  {
+   "id": "su-women's-retreat-2026",
+   "name": "Women's Retreat 2026",
+   "starts_at": "2026-03-10",
+   "attendees": [
+    {
+     "name": "Asher Hale",
+     "age": null
+    },
+    {
+     "name": "Noah Nguyen",
+     "age": null
+    },
+    {
+     "name": "Jordan Bennett",
+     "age": null
+    },
+    {
+     "name": "Owen Reyes",
+     "age": null
+    },
+    {
+     "name": "Isaac Vance",
+     "age": null
+    },
+    {
+     "name": "Ruby Patel",
+     "age": null
+    },
+    {
+     "name": "Abe Diaz",
+     "age": null
+    },
+    {
+     "name": "Eli Morgan",
+     "age": null
+    },
+    {
+     "name": "Joy Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Gabe Brooks",
+     "age": null
+    },
+    {
+     "name": "Abe Mbeki",
+     "age": null
+    },
+    {
+     "name": "Wren Okafor",
+     "age": null
+    },
+    {
+     "name": "Marcus Quinn",
+     "age": null
+    },
+    {
+     "name": "Jordan Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Leah Iverson",
+     "age": null
+    },
+    {
+     "name": "Clara Patel",
+     "age": null
+    },
+    {
+     "name": "Abe Haddad",
+     "age": null
+    },
+    {
+     "name": "Owen Kowalski",
+     "age": null
+    },
+    {
+     "name": "Grace Quinn",
+     "age": null
+    },
+    {
+     "name": "Jonah Brooks",
+     "age": null
+    },
+    {
+     "name": "Isaac Fischer",
+     "age": null
+    },
+    {
+     "name": "Maya Ortiz",
+     "age": null
+    },
+    {
+     "name": "Reid Kowalski",
+     "age": null
+    },
+    {
+     "name": "Grace Morgan",
+     "age": null
+    },
+    {
+     "name": "Priya Nguyen",
+     "age": null
+    },
+    {
+     "name": "Nora Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Jordan Iverson",
+     "age": null
+    },
+    {
+     "name": "Dev Patel",
+     "age": null
+    },
+    {
+     "name": "Caleb Brooks",
+     "age": null
+    },
+    {
+     "name": "Zoe Diaz",
+     "age": null
+    },
+    {
+     "name": "Ben Quinn",
+     "age": null
+    },
+    {
+     "name": "Marcus Kowalski",
+     "age": null
+    },
+    {
+     "name": "Lena Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Anna Reyes",
+     "age": null
+    },
+    {
+     "name": "Eli Iverson",
+     "age": null
+    },
+    {
+     "name": "Luke Sato",
+     "age": null
+    },
+    {
+     "name": "Hazel Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Leah Hale",
+     "age": null
+    },
+    {
+     "name": "Eli Fischer",
+     "age": null
+    },
+    {
+     "name": "Nora Fischer",
+     "age": null
+    },
+    {
+     "name": "Ivy Patel",
+     "age": null
+    },
+    {
+     "name": "Jordan Haddad",
+     "age": null
+    },
+    {
+     "name": "Avery Brooks",
+     "age": null
+    },
+    {
+     "name": "Ivy Diaz",
+     "age": null
+    },
+    {
+     "name": "Sam Haddad",
+     "age": null
+    },
+    {
+     "name": "Hank Patel",
+     "age": null
+    },
+    {
+     "name": "Priya Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Jordan Diaz",
+     "age": null
+    },
+    {
+     "name": "Dev Haddad",
+     "age": null
+    },
+    {
+     "name": "Ruby Iverson",
+     "age": null
+    },
+    {
+     "name": "Eli Patel",
+     "age": null
+    },
+    {
+     "name": "Gabe Nguyen",
+     "age": null
+    },
+    {
+     "name": "Eli Morgan",
+     "age": null
+    },
+    {
+     "name": "Hank Vance",
+     "age": null
+    },
+    {
+     "name": "Zoe Hale",
+     "age": null
+    },
+    {
+     "name": "Marcus Iverson",
+     "age": null
+    },
+    {
+     "name": "Owen Reyes",
+     "age": null
+    },
+    {
+     "name": "Clara Haddad",
+     "age": null
+    },
+    {
+     "name": "Ivy Iverson",
+     "age": null
+    },
+    {
+     "name": "Eli Ortiz",
+     "age": null
+    },
+    {
+     "name": "Grace Reyes",
+     "age": null
+    },
+    {
+     "name": "Abe Morgan",
+     "age": null
+    },
+    {
+     "name": "Isaac Reyes",
+     "age": null
+    },
+    {
+     "name": "Nora Ortiz",
+     "age": null
+    }
+   ]
+  },
+  {
+   "id": "su-student-camp-2026",
+   "name": "Student Camp 2026",
+   "starts_at": "2026-06-10",
+   "attendees": [
+    {
+     "name": "Isaac Okafor",
+     "age": 12
+    },
+    {
+     "name": "Asher Lindqvist",
+     "age": 17
+    },
+    {
+     "name": "Owen Fischer",
+     "age": 16
+    },
+    {
+     "name": "Caleb Reyes",
+     "age": 12
+    },
+    {
+     "name": "June Diaz",
+     "age": 17
+    },
+    {
+     "name": "Luke Brooks",
+     "age": 15
+    },
+    {
+     "name": "Reid Morgan",
+     "age": 16
+    },
+    {
+     "name": "Reid Carter",
+     "age": 16
+    },
+    {
+     "name": "Ben Sato",
+     "age": 15
+    }
+   ]
+  },
+  {
+   "id": "su-marriage-class-2026",
+   "name": "Marriage Class 2026",
+   "starts_at": "2026-09-10",
+   "attendees": [
+    {
+     "name": "Ben Quinn",
+     "age": null
+    },
+    {
+     "name": "Lena Quinn",
+     "age": null
+    },
+    {
+     "name": "Joy Quinn",
+     "age": null
+    },
+    {
+     "name": "Isaac Kowalski",
+     "age": null
+    },
+    {
+     "name": "Theo Bennett",
+     "age": null
+    },
+    {
+     "name": "Noah Kowalski",
+     "age": null
+    },
+    {
+     "name": "Asher Nguyen",
+     "age": null
+    },
+    {
+     "name": "Hazel Brooks",
+     "age": null
+    },
+    {
+     "name": "Avery Reyes",
+     "age": null
+    },
+    {
+     "name": "Grace Sato",
+     "age": null
+    },
+    {
+     "name": "Priya Reyes",
+     "age": null
+    },
+    {
+     "name": "Zoe Quinn",
+     "age": null
+    },
+    {
+     "name": "Avery Reyes",
+     "age": null
+    },
+    {
+     "name": "Ruby Haddad",
+     "age": null
+    },
+    {
+     "name": "Miles Morgan",
+     "age": null
+    },
+    {
+     "name": "Marcus Carter",
+     "age": null
+    },
+    {
+     "name": "Anna Bennett",
+     "age": null
+    },
+    {
+     "name": "Priya Morgan",
+     "age": null
+    },
+    {
+     "name": "Grace Carter",
+     "age": null
+    },
+    {
+     "name": "Zoe Hale",
+     "age": null
+    },
+    {
+     "name": "Miles Brooks",
+     "age": null
+    },
+    {
+     "name": "Abe Kowalski",
+     "age": null
+    },
+    {
+     "name": "Luke Quinn",
+     "age": null
+    },
+    {
+     "name": "Maya Fischer",
+     "age": null
+    }
+   ]
+  },
+  {
+   "id": "su-vbs-2025",
+   "name": "VBS 2025",
+   "starts_at": "2025-07-10",
+   "attendees": [
+    {
+     "name": "Caleb Brooks",
+     "age": 9
+    },
+    {
+     "name": "Eli Carter",
+     "age": 11
+    },
+    {
+     "name": "June Diaz",
+     "age": 8
+    },
+    {
+     "name": "Ben Nguyen",
+     "age": 10
+    },
+    {
+     "name": "Zoe Ortiz",
+     "age": 10
+    },
+    {
+     "name": "Jonah Diaz",
+     "age": 5
+    },
+    {
+     "name": "Jordan Haddad",
+     "age": 11
+    },
+    {
+     "name": "Asher Kowalski",
+     "age": 9
+    },
+    {
+     "name": "Priya Brooks",
+     "age": 8
+    },
+    {
+     "name": "Jordan Ortiz",
+     "age": 11
+    },
+    {
+     "name": "Priya Brooks",
+     "age": 7
+    },
+    {
+     "name": "Caleb Brooks",
+     "age": 9
+    },
+    {
+     "name": "Maya Patel",
+     "age": 9
+    },
+    {
+     "name": "Noah Diaz",
+     "age": 6
+    },
+    {
+     "name": "Avery Kowalski",
+     "age": 6
+    },
+    {
+     "name": "Theo Patel",
+     "age": 9
+    },
+    {
+     "name": "Tess Ortiz",
+     "age": 5
+    },
+    {
+     "name": "Noah Carter",
+     "age": 6
+    },
+    {
+     "name": "Abe Lindqvist",
+     "age": 9
+    },
+    {
+     "name": "Elena Morgan",
+     "age": 7
+    },
+    {
+     "name": "Gabe Diaz",
+     "age": 9
+    },
+    {
+     "name": "June Diaz",
+     "age": 7
+    },
+    {
+     "name": "Gabe Haddad",
+     "age": 5
+    },
+    {
+     "name": "Abe Mbeki",
+     "age": 6
+    },
+    {
+     "name": "Theo Patel",
+     "age": 7
+    },
+    {
+     "name": "Elena Lindqvist",
+     "age": 11
+    },
+    {
+     "name": "Abe Vance",
+     "age": 9
+    },
+    {
+     "name": "Grace Reyes",
+     "age": 7
+    },
+    {
+     "name": "Anna Reyes",
+     "age": 7
+    },
+    {
+     "name": "Dev Carter",
+     "age": 6
+    },
+    {
+     "name": "Ben Diaz",
+     "age": 9
+    },
+    {
+     "name": "Isaac Reyes",
+     "age": 5
+    },
+    {
+     "name": "Abe Lindqvist",
+     "age": 10
+    },
+    {
+     "name": "Ivy Sato",
+     "age": 10
+    },
+    {
+     "name": "Asher Patel",
+     "age": 9
+    },
+    {
+     "name": "Caleb Haddad",
+     "age": 11
+    },
+    {
+     "name": "Clara Hale",
+     "age": 8
+    },
+    {
+     "name": "Grace Reyes",
+     "age": 5
+    },
+    {
+     "name": "Ivy Okafor",
+     "age": 6
+    },
+    {
+     "name": "Owen Haddad",
+     "age": 11
+    },
+    {
+     "name": "Marcus Kowalski",
+     "age": 8
+    },
+    {
+     "name": "Ben Diaz",
+     "age": 6
+    },
+    {
+     "name": "Hank Carter",
+     "age": 11
+    },
+    {
+     "name": "Wren Okafor",
+     "age": 10
+    },
+    {
+     "name": "Avery Kowalski",
+     "age": 8
+    },
+    {
+     "name": "June Morgan",
+     "age": 9
+    },
+    {
+     "name": "Caleb Haddad",
+     "age": 10
+    },
+    {
+     "name": "Gabe Okafor",
+     "age": 9
+    },
+    {
+     "name": "Grace Haddad",
+     "age": 5
+    },
+    {
+     "name": "Elena Fischer",
+     "age": 8
+    },
+    {
+     "name": "Gabe Bennett",
+     "age": 6
+    },
+    {
+     "name": "Anna Lindqvist",
+     "age": 8
+    },
+    {
+     "name": "Ivy Sato",
+     "age": 6
+    },
+    {
+     "name": "Ivy Patel",
+     "age": 6
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 9
+    },
+    {
+     "name": "Zoe Bennett",
+     "age": 5
+    },
+    {
+     "name": "Abe Quinn",
+     "age": 9
+    },
+    {
+     "name": "Abe Vance",
+     "age": 9
+    },
+    {
+     "name": "Asher Patel",
+     "age": 8
+    },
+    {
+     "name": "Avery Kowalski",
+     "age": 6
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 9
+    },
+    {
+     "name": "Gabe Bennett",
+     "age": 11
+    },
+    {
+     "name": "Abe Quinn",
+     "age": 9
+    },
+    {
+     "name": "Silas Hale",
+     "age": 6
+    },
+    {
+     "name": "Tess Fischer",
+     "age": 9
+    },
+    {
+     "name": "Theo Morgan",
+     "age": 5
+    },
+    {
+     "name": "Dev Carter",
+     "age": 8
+    },
+    {
+     "name": "Owen Vance",
+     "age": 10
+    },
+    {
+     "name": "Avery Kowalski",
+     "age": 11
+    },
+    {
+     "name": "Dev Iverson",
+     "age": 6
+    },
+    {
+     "name": "Owen Haddad",
+     "age": 6
+    },
+    {
+     "name": "Avery Ortiz",
+     "age": 9
+    },
+    {
+     "name": "Ivy Patel",
+     "age": 5
+    },
+    {
+     "name": "Asher Patel",
+     "age": 11
+    },
+    {
+     "name": "Dev Carter",
+     "age": 8
+    },
+    {
+     "name": "Noah Diaz",
+     "age": 7
+    },
+    {
+     "name": "Noah Morgan",
+     "age": 9
+    },
+    {
+     "name": "Reid Brooks",
+     "age": 9
+    },
+    {
+     "name": "Isaac Carter",
+     "age": 6
+    },
+    {
+     "name": "Sam Okafor",
+     "age": 10
+    },
+    {
+     "name": "Ben Patel",
+     "age": 5
+    },
+    {
+     "name": "Ivy Okafor",
+     "age": 8
+    },
+    {
+     "name": "Asher Patel",
+     "age": 5
+    },
+    {
+     "name": "Maya Kowalski",
+     "age": 9
+    },
+    {
+     "name": "Wren Fischer",
+     "age": 9
+    },
+    {
+     "name": "Elena Carter",
+     "age": 11
+    },
+    {
+     "name": "Avery Ortiz",
+     "age": 5
+    },
+    {
+     "name": "Avery Kowalski",
+     "age": 11
+    },
+    {
+     "name": "Avery Morgan",
+     "age": 7
+    },
+    {
+     "name": "Lena Fischer",
+     "age": 6
+    },
+    {
+     "name": "Gabe Sato",
+     "age": 8
+    },
+    {
+     "name": "Isaac Carter",
+     "age": 8
+    },
+    {
+     "name": "Marcus Kowalski",
+     "age": 5
+    },
+    {
+     "name": "Esme Nguyen",
+     "age": 6
+    },
+    {
+     "name": "Asher Carter",
+     "age": 11
+    },
+    {
+     "name": "Marcus Lindqvist",
+     "age": 8
+    },
+    {
+     "name": "June Morgan",
+     "age": 7
+    },
+    {
+     "name": "Maya Patel",
+     "age": 9
+    },
+    {
+     "name": "Asher Carter",
+     "age": 9
+    },
+    {
+     "name": "Reid Lindqvist",
+     "age": 9
+    },
+    {
+     "name": "Sam Iverson",
+     "age": 8
+    },
+    {
+     "name": "Sam Okafor",
+     "age": 7
+    },
+    {
+     "name": "Jordan Haddad",
+     "age": 6
+    },
+    {
+     "name": "June Morgan",
+     "age": 8
+    },
+    {
+     "name": "Abe Mbeki",
+     "age": 5
+    },
+    {
+     "name": "Anna Lindqvist",
+     "age": 7
+    },
+    {
+     "name": "Gabe Sato",
+     "age": 6
+    },
+    {
+     "name": "Luke Lindqvist",
+     "age": 8
+    },
+    {
+     "name": "Miles Ortiz",
+     "age": 10
+    },
+    {
+     "name": "Maya Reyes",
+     "age": 7
+    },
+    {
+     "name": "Clara Bennett",
+     "age": 11
+    },
+    {
+     "name": "Eli Bennett",
+     "age": 6
+    },
+    {
+     "name": "Eli Kowalski",
+     "age": 5
+    },
+    {
+     "name": "Ben Nguyen",
+     "age": 11
+    },
+    {
+     "name": "Theo Diaz",
+     "age": 6
+    },
+    {
+     "name": "Ben Diaz",
+     "age": 6
+    },
+    {
+     "name": "Ivy Okafor",
+     "age": 7
+    },
+    {
+     "name": "Asher Brooks",
+     "age": 10
+    },
+    {
+     "name": "Isaac Reyes",
+     "age": 5
+    },
+    {
+     "name": "Jordan Ortiz",
+     "age": 8
+    },
+    {
+     "name": "Leah Patel",
+     "age": 11
+    }
+   ]
+  },
+  {
+   "id": "su-women's-retreat-2025",
+   "name": "Women's Retreat 2025",
+   "starts_at": "2025-03-10",
+   "attendees": [
+    {
+     "name": "Nora Vance",
+     "age": null
+    },
+    {
+     "name": "Dev Bennett",
+     "age": null
+    },
+    {
+     "name": "Anna Hale",
+     "age": null
+    },
+    {
+     "name": "Leah Bennett",
+     "age": null
+    },
+    {
+     "name": "Anna Hale",
+     "age": null
+    },
+    {
+     "name": "Ivy Carter",
+     "age": null
+    },
+    {
+     "name": "Noah Sato",
+     "age": null
+    },
+    {
+     "name": "Ivy Iverson",
+     "age": null
+    },
+    {
+     "name": "Jordan Okafor",
+     "age": null
+    },
+    {
+     "name": "Miles Okafor",
+     "age": null
+    },
+    {
+     "name": "Wren Diaz",
+     "age": null
+    },
+    {
+     "name": "Grace Okafor",
+     "age": null
+    },
+    {
+     "name": "Noah Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Gabe Okafor",
+     "age": null
+    },
+    {
+     "name": "June Iverson",
+     "age": null
+    },
+    {
+     "name": "Dev Kowalski",
+     "age": null
+    },
+    {
+     "name": "Noah Reyes",
+     "age": null
+    },
+    {
+     "name": "Caleb Sato",
+     "age": null
+    },
+    {
+     "name": "Theo Diaz",
+     "age": null
+    },
+    {
+     "name": "Elena Brooks",
+     "age": null
+    },
+    {
+     "name": "Marcus Morgan",
+     "age": null
+    },
+    {
+     "name": "Dev Mbeki",
+     "age": null
+    },
+    {
+     "name": "Maya Okafor",
+     "age": null
+    },
+    {
+     "name": "Wren Ortiz",
+     "age": null
+    },
+    {
+     "name": "Jordan Haddad",
+     "age": null
+    },
+    {
+     "name": "Dev Diaz",
+     "age": null
+    },
+    {
+     "name": "Rosa Diaz",
+     "age": null
+    },
+    {
+     "name": "Asher Patel",
+     "age": null
+    },
+    {
+     "name": "Hank Kowalski",
+     "age": null
+    },
+    {
+     "name": "Isaac Brooks",
+     "age": null
+    },
+    {
+     "name": "Isaac Carter",
+     "age": null
+    },
+    {
+     "name": "Rosa Patel",
+     "age": null
+    },
+    {
+     "name": "Lena Ortiz",
+     "age": null
+    },
+    {
+     "name": "Miles Sato",
+     "age": null
+    },
+    {
+     "name": "Anna Diaz",
+     "age": null
+    },
+    {
+     "name": "Priya Haddad",
+     "age": null
+    },
+    {
+     "name": "Joy Patel",
+     "age": null
+    },
+    {
+     "name": "Dev Ortiz",
+     "age": null
+    },
+    {
+     "name": "Zoe Bennett",
+     "age": null
+    },
+    {
+     "name": "Elena Kowalski",
+     "age": null
+    },
+    {
+     "name": "Leah Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Priya Hale",
+     "age": null
+    },
+    {
+     "name": "Sam Nguyen",
+     "age": null
+    },
+    {
+     "name": "Priya Nguyen",
+     "age": null
+    },
+    {
+     "name": "Eli Carter",
+     "age": null
+    },
+    {
+     "name": "Jordan Fischer",
+     "age": null
+    },
+    {
+     "name": "Lena Carter",
+     "age": null
+    },
+    {
+     "name": "Reid Lindqvist",
+     "age": null
+    },
+    {
+     "name": "Isaac Okafor",
+     "age": null
+    },
+    {
+     "name": "Ruby Fischer",
+     "age": null
+    },
+    {
+     "name": "Abe Hale",
+     "age": null
+    }
+   ]
+  },
+  {
+   "id": "su-student-camp-2025",
+   "name": "Student Camp 2025",
+   "starts_at": "2025-06-10",
+   "attendees": [
+    {
+     "name": "Asher Mbeki",
+     "age": 13
+    },
+    {
+     "name": "Isaac Iverson",
+     "age": 12
+    },
+    {
+     "name": "Noah Hale",
+     "age": 15
+    },
+    {
+     "name": "Asher Okafor",
+     "age": 12
+    },
+    {
+     "name": "Nora Okafor",
+     "age": 14
+    },
+    {
+     "name": "Clara Bennett",
+     "age": 13
+    },
+    {
+     "name": "Jonah Ortiz",
+     "age": 17
+    },
+    {
+     "name": "Zoe Patel",
+     "age": 15
+    },
+    {
+     "name": "Silas Iverson",
+     "age": 16
+    },
+    {
+     "name": "Noah Diaz",
+     "age": 13
+    },
+    {
+     "name": "Clara Bennett",
+     "age": 15
+    },
+    {
+     "name": "Caleb Reyes",
+     "age": 17
+    },
+    {
+     "name": "Sam Lindqvist",
+     "age": 13
+    },
+    {
+     "name": "Noah Okafor",
+     "age": 17
+    },
+    {
+     "name": "Joy Nguyen",
+     "age": 14
+    },
+    {
+     "name": "June Morgan",
+     "age": 16
+    },
+    {
+     "name": "Reid Morgan",
+     "age": 13
+    }
+   ]
+  }
+ ]
+}

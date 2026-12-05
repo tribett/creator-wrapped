@@ -1,0 +1,92 @@
+{
+ "church": "Harbor Light Church",
+ "ranges": {
+  "this_year": {
+   "plans": 48,
+   "songs": 237,
+   "serving": 500,
+   "headcount": 4867,
+   "kids": 674,
+   "students": 157,
+   "busiest": {
+    "date": "2026-04-05",
+    "total": 199
+   },
+   "groups_active": 3,
+   "group_meetings": 120,
+   "group_attendance": 652,
+   "signups": {
+    "Kids Day Camp": 23,
+    "Newcomers Lunch": 37
+   },
+   "new_people": 55,
+   "baptisms": 8,
+   "giving_total_cents": 10345000,
+   "giving_households": 17,
+   "first_time_givers": 5
+  },
+  "compare": {
+   "plans": 48,
+   "songs": 253,
+   "serving": 369,
+   "headcount": 3501,
+   "kids": 488,
+   "students": 111,
+   "busiest": {
+    "date": "2025-04-20",
+    "total": 140
+   },
+   "groups_active": 3,
+   "group_meetings": 129,
+   "group_attendance": 733,
+   "signups": {
+    "Newcomers Lunch": 19
+   },
+   "new_people": 41,
+   "baptisms": 3,
+   "giving_total_cents": 5510000,
+   "giving_households": 15,
+   "first_time_givers": null
+  }
+ },
+ "children": [
+  "Abe Nguyen",
+  "Anna Hale",
+  "Anna Iverson",
+  "Avery Haddad",
+  "Avery Mbeki",
+  "Avery Okafor",
+  "Avery Vance",
+  "Clara Carter",
+  "Hank Mbeki",
+  "Jonah Ortiz",
+  "Joy Sato",
+  "June Hale",
+  "Miles Hale",
+  "Noah Brooks",
+  "Noah Fischer",
+  "Ruby Diaz",
+  "Ruby Okafor",
+  "Sam Nguyen",
+  "Theo Reyes",
+  "Zoe Brooks",
+  "Zoe Iverson",
+  "Zoe Sato"
+ ],
+ "minor_small": {
+  "Youth Group": 4
+ },
+ "donor_names": [
+  "Whitfield"
+ ],
+ "ranges_dates": {
+  "this_year": [
+   "2026-01-01",
+   "2026-11-30"
+  ],
+  "compare": [
+   "2025-01-01",
+   "2025-11-30"
+  ]
+ }
+}
