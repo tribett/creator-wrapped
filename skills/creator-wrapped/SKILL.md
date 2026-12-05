@@ -120,6 +120,9 @@ worked JSON. Write the plan into `story.json` → `outputs.carousel.slides` or
 posts and interview answers and avoid words they wouldn't use. Short lines, one idea
 per frame, the payoff after the setup.
 
+For a Short, set `outputs.short.music` to `"generated"` unless the creator has a track
+they own or licensed. A silent Short feels unfinished on a phone. See formats.md → Audio.
+
 For LinkedIn, also write `outputs/linkedin-caption.md` in their voice. Put a hook in the
 first line (under ~210 characters, before "see more"), tell the story in 3–6 short
 paragraphs, ask a closing question, and use 0–3 hashtags.

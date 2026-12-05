@@ -163,6 +163,12 @@ def validate(project, story, fmt, draft=False):
         errors.append("No approved story yet: set approved.pitch/title after the creator chooses an angle.")
     if not slides:
         errors.append(f"outputs.{fmt} has no slides/scenes.")
+    if fmt == "short":
+        music, bpm = spec.get("music"), spec.get("music_bpm")
+        if music and music != "generated" and not resolve_path(project, {"path": music}).exists():
+            errors.append(f"outputs.short.music '{music}' not found. Use a file the creator owns or licensed, or \"generated\".")
+        if bpm is not None and not (isinstance(bpm, (int, float)) and 70 <= bpm <= 160):
+            errors.append("outputs.short.music_bpm must be a number from 70 to 160.")
     hidden_names = [p for p in people if p.get("share_ok") is not True]
     # a work's own title (e.g. "Centering clay in 5 minutes") is a fact from the material, not a claim
     title_numbers = set()
@@ -575,6 +581,81 @@ def render_segment(project, story, s, i, hp, tmp):
     return seg, d
 
 
+# ----------------------------------------------------------------------------- generated music
+# An original, royalty-free bed composed here from sine/noise voices, so it can't be
+# copyright-claimed. Seeded by the creator, so different creators get different beds.
+KEYS = {"A": 220.0, "C": 261.63, "D": 293.66, "E": 164.81, "F": 174.61, "G": 196.0}
+PROGRESSIONS = [  # semitone offsets of each bar's chord root, with major(0)/minor(1) quality
+    [(9, 1), (5, 0), (0, 0), (7, 0)],   # vi IV I V
+    [(0, 0), (7, 0), (9, 1), (5, 0)],   # I V vi IV
+    [(0, 0), (5, 0), (9, 1), (7, 0)],   # I IV vi V
+    [(2, 1), (7, 0), (0, 0), (0, 0)],   # ii V I I
+]
+
+
+def music_plan(story):
+    spec = story["outputs"]["short"]
+    seed = sum(ord(c) for c in f"{story.get('creator', {}).get('name', '')}{story.get('year', '')}")
+    bpm = float(spec.get("music_bpm") or [104, 108, 112, 116, 120][seed % 5])
+    return {"bpm": bpm, "beat": 60.0 / bpm, "key": list(KEYS.values())[seed % len(KEYS)],
+            "prog": PROGRESSIONS[(seed // 5) % len(PROGRESSIONS)]}
+
+
+def snap_to_beats(scenes, beat):
+    """Give each scene a length so every cut (transition start) lands on a beat."""
+    out, t_prev = [], 0.0
+    for k, s in enumerate(scenes):
+        d = float(s.get("duration") or default_duration(s))
+        beats = max(4, round((d - (TRANSITION if k < len(scenes) - 1 else 0)) / beat))
+        s = dict(s, duration=round(beats * beat + (TRANSITION if k < len(scenes) - 1 else 0.6), 4))
+        out.append(s)
+    return out
+
+
+def generate_bed(path, total, plan, duck=()):
+    """Write a mono 32 kHz WAV: kick, offbeat hats, backbeat clap, plucked bass, soft chord pad."""
+    import math, random, struct, wave
+    sr, beat = 32000, plan["beat"]
+    n = int((total + 0.5) * sr)
+    rnd = random.Random(int(plan["bpm"] * 1000 + plan["key"]))
+    noise = [rnd.uniform(-1, 1) for _ in range(sr // 2)]
+    buf = [0.0] * n
+    def add(start, dur, fn):
+        a = int(start * sr)
+        for i in range(max(0, a), min(n, a + int(dur * sr))):
+            buf[i] += fn((i - a) / sr, i - a)
+    nbeats = int(total / beat) + 2
+    for b in range(nbeats):
+        t = b * beat
+        bar = (b // 4) % len(plan["prog"])
+        root_semi, minor = plan["prog"][bar]
+        root = plan["key"] * 2 ** (root_semi / 12)
+        add(t, 0.35, lambda x, j: 0.34 * math.sin(2 * math.pi * (48 + 72 * math.exp(-x * 30)) * x) * math.exp(-x * 16))
+        add(t + beat / 2, 0.06, lambda x, j: 0.06 * (noise[j % len(noise)] - noise[(j - 1) % len(noise)]) * math.exp(-x * 70))
+        if b % 2 == 1:
+            add(t, 0.18, lambda x, j: 0.09 * noise[(j * 7) % len(noise)] * math.exp(-x * 22))
+        if b % 4 in (0, 2) or b % 4 == 3:
+            off = 0 if b % 4 != 3 else beat / 2
+            f = root / 2
+            add(t + off, beat * 0.9, lambda x, j, f=f: 0.28 * math.tanh(1.6 * math.sin(2 * math.pi * f * x)) * math.exp(-x * 5))
+        if b % 4 == 0:
+            third = 3 if minor else 4
+            tones = [root, root * 2 ** (third / 12), root * 2 ** (7 / 12)]
+            dur = 4 * beat
+            add(t, dur, lambda x, j, tones=tones, dur=dur: 0.075 * min(1, x / 0.25) * min(1, (dur - x) / 0.2)
+                * sum(math.sin(2 * math.pi * f * x) + 0.25 * math.sin(4 * math.pi * f * x) for f in tones))
+    for (a, b) in duck:  # dip under clips that keep their own sound
+        for i in range(max(0, int((a - 0.2) * sr)), min(n, int((b + 0.2) * sr))):
+            x = i / sr
+            g = 0.3 if a <= x <= b else 0.3 + 0.7 * (min(abs(x - a), abs(x - b)) / 0.2)
+            buf[i] *= g
+    peak = max(1e-6, max(abs(v) for v in buf))
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes(b"".join(struct.pack("<h", int(32767 * 0.7 * v / peak)) for v in buf))
+    return path
+
+
 def cmd_short(a):
     need("ffmpeg"); need("ffprobe")
     story, scenes, hp, report = prepare(a.project, "short", a.draft, a.force)
@@ -582,6 +663,10 @@ def cmd_short(a):
     outdir.mkdir(exist_ok=True)
     out = Path(a.out) if a.out else next_version(outdir, "youtube-short", ".mp4")
     tmp = Path(tempfile.mkdtemp(prefix="cw-short-"))
+    music = story["outputs"]["short"].get("music")
+    plan = music_plan(story) if music == "generated" else None
+    if plan:
+        scenes = snap_to_beats(scenes, plan["beat"])
     with cf.ThreadPoolExecutor(max_workers=4) as ex:
         futs = [ex.submit(render_segment, a.project, story, s, i, hp, tmp) for i, s in enumerate(scenes, 1)]
         segs = [f.result() for f in futs]
@@ -602,14 +687,18 @@ def cmd_short(a):
         vlast, alast = f"[v{k}]", f"[a{k}]"
     total = offset + segs[-1][1]
     timeline.append({"scene": len(segs), "start": round(t0, 2), "end": round(total, 2)})
-    music = (story["outputs"]["short"].get("music"))
     maps = [vlast, alast]
     if music:
-        mp = resolve_path(a.project, {"path": music})
+        clip_audio = any(s.get("keep_audio") for s in scenes)
+        if plan:
+            duck = [(tl["start"], tl["end"]) for tl, s in zip(timeline, scenes) if s.get("keep_audio")]
+            mp = generate_bed(tmp / "generated-music.wav", total, plan, duck)
+            vol = "1,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000"  # Shorts play back near -14 LUFS
+        else:
+            mp = resolve_path(a.project, {"path": music})
+            vol = 0.22 if clip_audio else 0.8
         inputs += ["-stream_loop", "-1", "-i", str(mp)]
         mi = len(segs)
-        clip_audio = any(s.get("keep_audio") for s in scenes)
-        vol = 0.22 if clip_audio else 0.8
         fc.append(f"[{mi}:a]volume={vol},atrim=duration={total:.3f},afade=t=out:st={max(0,total-1.5):.3f}:d=1.5[m]")
         fc.append(f"{alast}[m]amix=inputs=2:duration=first:normalize=0[amix]")
         maps[1] = "[amix]"
@@ -620,7 +709,10 @@ def cmd_short(a):
          "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS),
          "-profile:v", "high", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(out)])
     shutil.rmtree(tmp, ignore_errors=True)
-    record_render(a.project, story, "short", out, report, {"timeline": timeline, "duration": round(total, 2)})
+    extra = {"timeline": timeline, "duration": round(total, 2)}
+    if plan:
+        extra["music"] = {"generated": True, "bpm": plan["bpm"]}
+    record_render(a.project, story, "short", out, report, extra)
     print(f"short: {out} ({total:.1f}s, {len(segs)} scenes)")
     return out
 

@@ -85,9 +85,17 @@ Example carousel plan (abridged):
 - Use their **clips** wherever you have them (`clip` scenes); stills and typography fill the rest.
 - The text overlays *are* the captions; keep them inside the Shorts safe zone (the
   renderer enforces it: no essential text in the bottom ~420 px or right ~140 px).
-- Audio: clip audio is muted unless `keep_audio: true`. Optional `outputs.short.music`
-  (a file the creator owns or licensed). Otherwise silent, and suggest they add a track
-  in the YouTube app, which handles licensing.
+- Audio: clip audio is muted unless `keep_audio: true`. Set `outputs.short.music`:
+  - `"generated"` (default when they have no track): an original bed the renderer composes
+    from scratch (beat, bass, chords; tempo and key vary by creator). It can't be
+    copyright-claimed, scene lengths snap to the beat so every cut lands on it, it dips
+    ~10 dB under clips with `keep_audio`, and it's normalized to Shorts loudness (−15 LUFS).
+    Optional `music_bpm` (70–160) to set the tempo.
+  - a path to a track the creator owns or licensed, e.g. one from the YouTube Audio Library
+    (free in YouTube Studio; if the track asks for attribution, put it in the description).
+  - omitted: silent apart from kept clip audio.
+  At handoff, tell them they can also lower this audio and add a song in the YouTube app
+  when uploading. YouTube clears those licenses, and popular sounds can help reach.
 - Rhythm: 2.5–4 s per scene, a slower beat on the reveal, a 0.45 s transition. Slide
   transitions between color chapters, circle-open into media (the "aperture").
 

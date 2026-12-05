@@ -40,7 +40,7 @@ absolute). `STORY.md` is a human-readable mirror, rewritten on each render or by
 
   "outputs": {
     "carousel": { "slides": [ /* see formats.md */ ] },
-    "short":    { "scenes": [ /* see formats.md */ ], "music": "sources/track.mp3" }
+    "short":    { "scenes": [ /* see formats.md */ ], "music": "generated", "music_bpm": 112 }  // or a licensed file path
   },
   "revisions": [ { "at": "2026-12-05", "request": "less corporate", "change": "rewrote slides 2,5 + caption in his phrasing" } ],
   "renders": [ /* appended by wrapped.py */ ]
