@@ -328,7 +328,8 @@ class ChurchGate(unittest.TestCase):
 
     def test_blocked_name_variants(self):
         for shown in ("Ava's favorite day", "Ava\u2019s favorite day", "AVA CARTER read", "Thanks to Jos\u00e9!",
-                      "Ava\u2014Carter", "Ava\u2013Carter", "Ava\u2022Carter", "Ava\U0001F600Carter", "\u0410\u043d\u044f sang"):
+                      "Ava\u2014Carter", "Ava\u2013Carter", "Ava\u2022Carter", "Ava\U0001F600Carter", "\u0410\u043d\u044f sang",
+                      "A\u200bva sang", "A\u00adva sang", "A\u2060va sang"):
             st = church_story()
             st.setdefault("privacy", {})["blocked_names"] = [W.name_hash(n) for n in ("Ava Carter", "Ava", "Jose", "\u0410\u043d\u044f")]
             st["privacy"]["blocked_names_version"] = W.NAME_HASH_VERSION

@@ -341,7 +341,8 @@ def name_words(text):
     """Words for name matching, the same way everywhere: accents folded, possessives and apostrophes dropped
     ("Ava’s" -> "ava", "José" -> "jose", "O'Brien" -> "obrien")."""
     t = (text or "").replace("\u2019", "'").replace("\u2018", "'").replace("`", "'")
-    t = "".join(c for c in unicodedata.normalize("NFKD", t) if unicodedata.category(c) != "Mn").casefold()
+    # drop accents and invisible characters (zero-width space, soft hyphen, word joiner) so they can't split a name
+    t = "".join(c for c in unicodedata.normalize("NFKD", t) if unicodedata.category(c) not in ("Mn", "Mc", "Me", "Cf")).casefold()
     t = re.sub(r"'s\b", "", t).replace("'", "")
     return re.findall(r"[^\W\d_]+", t)   # any script's letters; dashes, bullets, emoji and the rest separate words
 
