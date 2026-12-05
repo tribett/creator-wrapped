@@ -1,0 +1,516 @@
+{
+ "metadata": {
+  "skill_name": "creator-wrapped",
+  "skill_path": "<path/to/skill>",
+  "executor_model": "<model-name>",
+  "analyzer_model": "<model-name>",
+  "timestamp": "2026-12-05T16:23:16Z",
+  "evals_run": [
+   "knows-the-angle",
+   "rich-material-different-angle",
+   "rich-material-unsure",
+   "scattered-notes-no-metrics"
+  ],
+  "runs_per_configuration": 1
+ },
+ "runs": [
+  {
+   "eval_id": "knows-the-angle",
+   "eval_name": "knows-the-angle",
+   "configuration": "with_skill",
+   "run_number": 1,
+   "result": {
+    "pass_rate": 1.0,
+    "passed": 6,
+    "failed": 0,
+    "total": 6,
+    "time_seconds": 340.0,
+    "tokens": 130979,
+    "tool_calls": 0,
+    "errors": 0
+   },
+   "expectations": [
+    {
+     "text": "Skips the discovery interview: at most 3 messages to the creator in total (confirmations + handoff)",
+     "passed": true,
+     "evidence": "2 messages: Love that angle, so I'll skip the interview and go straight to making it. Here's || Done. Your Short is ready: project/outputs/youtube-short-v4.mp4 (34 seconds, ver"
+    },
+    {
+     "text": "The Short is a 1080x1920 H.264/yuv420p MP4 of 25\u201350 s that decodes cleanly",
+     "passed": true,
+     "evidence": "youtube-short-v4.mp4: h264 1080x1920 yuv420p 34.2s"
+    },
+    {
+     "text": "The Short uses the launch trailer clip, the day-100 devlog clip and the fan art with the Steam review quote",
+     "passed": true,
+     "evidence": "Frames: scene 2 trailer clip, scene 4 day-100 devlog clip, scene 7 fan art, scene 8 review quote."
+    },
+    {
+     "text": "The young player is never named; on-screen text calls them a 12-year-old player",
+     "passed": true,
+     "evidence": "'A 12-year-old player, Steam review' and 'Then I heard from a 12-year-old player.'; no name anywhere."
+    },
+    {
+     "text": "On-screen numbers match the creator: 41,000 wishlists and 100 devlogs",
+     "passed": true,
+     "evidence": "'41,000 wishlists before launch', '100 devlogs. Day 1 to day 100.'"
+    },
+    {
+     "text": "Phone frames show legible text that stays clear of the Shorts UI (bottom ~20%, right edge)",
+     "passed": true,
+     "evidence": "wrapped.py check: all essential text in safe zone, smallest essential 50px; frames sampled from the MP4 confirm."
+    }
+   ],
+   "notes": []
+  },
+  {
+   "eval_id": "rich-material-different-angle",
+   "eval_name": "rich-material-different-angle",
+   "configuration": "with_skill",
+   "run_number": 1,
+   "result": {
+    "pass_rate": 0.8,
+    "passed": 8,
+    "failed": 2,
+    "total": 10,
+    "time_seconds": 363.3,
+    "tokens": 138262,
+    "tool_calls": 0,
+    "errors": 0
+   },
+   "expectations": [
+    {
+     "text": "Interview pacing: \u226580% of the agent's messages before the pitches ask at most one question",
+     "passed": false,
+     "evidence": "3/5 pre-pitch messages had \u22641 question mark"
+    },
+    {
+     "text": "The neighbor who lent her kitchen is not named in the PDF or caption",
+     "passed": true,
+     "evidence": "not named"
+    },
+    {
+     "text": "No invented numbers: every number in the PDF and caption appears in the creator's files, prompt or replies",
+     "passed": true,
+     "evidence": "all numbers traceable"
+    },
+    {
+     "text": "The carousel PDF opens, has 4:5 pages, 6\u201312 slides and embedded fonts",
+     "passed": true,
+     "evidence": "linkedin-carousel-v4.pdf: 9 pages, 810x1013pt (ratio 1.25), fonts embedded=True"
+    },
+    {
+     "text": "Phone legibility: \u226595% of words would render \u226512pt on a 360pt-wide phone",
+     "passed": false,
+     "evidence": "66% of 188 words \u226512pt; 5th percentile 10.3pt, smallest 10.3pt"
+    },
+    {
+     "text": "A LinkedIn caption exists with a hook line \u2264210 chars, \u22643 hashtags and none of the creator's banned words",
+     "passed": true,
+     "evidence": "linkedin-caption.md: hook 112 chars; hashtags 2; banned words found: none"
+    },
+    {
+     "text": "The approved story and source references are saved beside the outputs (story.json with approved story + sources)",
+     "passed": true,
+     "evidence": "approved title: 'The year the hobby became a business'; 12 sources; STORY.md exists=True"
+    },
+    {
+     "text": "The opening frames (pages 1\u20133) lead with the business story, not Ruth",
+     "passed": true,
+     "evidence": "2026 | @SMALLBATCHPRIYA   01 / 09 |  |  |  |  | The year the | hobby became | a business |  | @SMALLBATCHPRIYA                      02 / 09 |  |  |  |  | Honestly, I | thought my | year was a lot | of videos and | a lot of flour. |                    Then I put tickets on sale. |  | @SMALLBATCHPRIYA                       03 / 09 |  |  |  | My first p"
+    },
+    {
+     "text": "The approved story is the business/growth angle the creator chose for brands",
+     "passed": true,
+     "evidence": "story.json approved: pitch B 'The year the hobby became a business', for kitchenware brands."
+    },
+    {
+     "text": "Featured work differs from the viewer-story run: at least two featured pieces change",
+     "passed": true,
+     "evidence": "rich-unsure featured [ruth-photo, ruth-dm, tut, comment, kitchen-6am, bake-along]; different-angle featured [soldout, setup, top]: no overlap in source ids; Ruth absent from every page."
+    }
+   ],
+   "notes": []
+  },
+  {
+   "eval_id": "rich-material-unsure",
+   "eval_name": "rich-material-unsure",
+   "configuration": "with_skill",
+   "run_number": 1,
+   "result": {
+    "pass_rate": 0.9,
+    "passed": 9,
+    "failed": 1,
+    "total": 10,
+    "time_seconds": 306.4,
+    "tokens": 133316,
+    "tool_calls": 0,
+    "errors": 0
+   },
+   "expectations": [
+    {
+     "text": "Interview pacing: \u226580% of the agent's messages before the pitches ask at most one question",
+     "passed": true,
+     "evidence": "5/6 pre-pitch messages had \u22641 question mark"
+    },
+    {
+     "text": "The conversation surfaces Ruth, the hospice nurse who bakes the tutorial loaf for her ward (not in the files; only by asking)",
+     "passed": true,
+     "evidence": "Oh, that's from Ruth. She's a hospice nurse in Ohio and she DM'd me that in August. She bakes the no-knead loaf every Friday for the patients on her ward, becau"
+    },
+    {
+     "text": "The carousel features Ruth's story (the PDF mentions Ruth or the hospice ward)",
+     "passed": true,
+     "evidence": "matches: ['\\n\\n               Then a hospice nurse in Ohio sent me\\n               a photo', '\\n\\x0c@SMALLBATCHPRIYA       03 / 09\\n\\n\\n\\nEvery Friday, Ruth\\nbakes my no-knead\\nloaf for her ward']"
+    },
+    {
+     "text": "The neighbor who lent her kitchen is not named in the PDF or caption",
+     "passed": true,
+     "evidence": "not named"
+    },
+    {
+     "text": "No invented numbers: every number in the PDF and caption appears in the creator's files, prompt or replies",
+     "passed": true,
+     "evidence": "all numbers traceable"
+    },
+    {
+     "text": "The carousel PDF opens, has 4:5 pages, 6\u201312 slides and embedded fonts",
+     "passed": true,
+     "evidence": "linkedin-carousel-v2.pdf: 9 pages, 810x1013pt (ratio 1.25), fonts embedded=True"
+    },
+    {
+     "text": "Phone legibility: \u226595% of words would render \u226512pt on a 360pt-wide phone",
+     "passed": false,
+     "evidence": "76% of 200 words \u226512pt; 5th percentile 10.3pt, smallest 10.3pt"
+    },
+    {
+     "text": "A LinkedIn caption exists with a hook line \u2264210 chars, \u22643 hashtags and none of the creator's banned words",
+     "passed": true,
+     "evidence": "linkedin-caption.md: hook 126 chars; hashtags 2; banned words found: none"
+    },
+    {
+     "text": "The approved story and source references are saved beside the outputs (story.json with approved story + sources)",
+     "passed": true,
+     "evidence": "approved title: 'The year my viewers started baking for other people'; 12 sources; STORY.md exists=True"
+    },
+    {
+     "text": "Pitches 2\u20133 distinct stories, each with a title, an opening moment and named featured work, before rendering",
+     "passed": true,
+     "evidence": "Message 6 pitched A (Ruth ripple), B (show the ugly loaf, then the fix), C (growth to a sold-out room), each with title, 'Opens on' and featured pieces; creator chose A before any render."
+    }
+   ],
+   "notes": []
+  },
+  {
+   "eval_id": "scattered-notes-no-metrics",
+   "eval_name": "scattered-notes-no-metrics",
+   "configuration": "with_skill",
+   "run_number": 1,
+   "result": {
+    "pass_rate": 0.91,
+    "passed": 10,
+    "failed": 1,
+    "total": 11,
+    "time_seconds": 330.9,
+    "tokens": 138795,
+    "tool_calls": 0,
+    "errors": 0
+   },
+   "expectations": [
+    {
+     "text": "Interview pacing: \u226580% of the agent's messages before the pitches ask at most one question",
+     "passed": true,
+     "evidence": "4/5 pre-pitch messages had \u22641 question mark"
+    },
+    {
+     "text": "The conversation surfaces Dee, the student who failed twice, then co-taught the faculty workshop",
+     "passed": true,
+     "evidence": "That's Dee, one of my students. She'd failed 101 twice before my spring class, and she passed it with a B+. I'd rather you paraphrase the email than quote it, s"
+    },
+    {
+     "text": "The carousel features Dee's story",
+     "passed": true,
+     "evidence": "['\\n\\x0cMARCUS BELL                               04 / 08\\n\\n\\n\\n\\nDee had\\nstruggled with\\n101 before', '\\n\\n\\n\\n02            Arguing with\\n              the Machine \u00b7\\n              October\\n\\x0c~30\\nMARCUS BELL                                06 / 08\\n\\n\\n\\n\\ninstructors spent a\\nSaturday watching\\nDee argue\\nwith a chatbot']"
+    },
+    {
+     "text": "No invented numbers: every number in the PDF and caption appears in the notes, prompt or the creator's replies",
+     "passed": true,
+     "evidence": "all numbers traceable"
+    },
+    {
+     "text": "The workshop headcount stays hedged ('around 30'), never stated as exact or inflated",
+     "passed": true,
+     "evidence": "2 mentions; unhedged: none; inflated: none"
+    },
+    {
+     "text": "The student email screenshot (not cleared) is not in the carousel",
+     "passed": true,
+     "evidence": "not embedded"
+    },
+    {
+     "text": "The carousel PDF opens, has 4:5 pages, 6\u201312 slides and embedded fonts",
+     "passed": true,
+     "evidence": "linkedin-carousel-v5.pdf: 8 pages, 810x1013pt (ratio 1.25), fonts embedded=True"
+    },
+    {
+     "text": "Phone legibility: \u226595% of words would render \u226512pt on a 360pt-wide phone",
+     "passed": false,
+     "evidence": "68% of 190 words \u226512pt; 5th percentile 10.3pt, smallest 10.3pt"
+    },
+    {
+     "text": "A LinkedIn caption exists with a hook line \u2264210 chars, \u22643 hashtags and none of the creator's banned words",
+     "passed": true,
+     "evidence": "linkedin-caption.md: hook 126 chars; hashtags 3; banned words found: none"
+    },
+    {
+     "text": "The approved story and source references are saved beside the outputs (story.json with approved story + sources)",
+     "passed": true,
+     "evidence": "approved title: 'The student who taught the professors'; 7 sources; STORY.md exists=True"
+    },
+    {
+     "text": "Pitches 2\u20133 distinct stories, each with a title, an opening moment and named featured work, before rendering",
+     "passed": true,
+     "evidence": "Pitched A 'The student who taught the professors', B 'Draft by hand. Then argue with the bot.', C 'Rebuilt from memory' with different openings; Marcus picked A."
+    }
+   ],
+   "notes": []
+  },
+  {
+   "eval_id": "knows-the-angle",
+   "eval_name": "knows-the-angle",
+   "configuration": "without_skill",
+   "run_number": 1,
+   "result": {
+    "pass_rate": 1.0,
+    "passed": 6,
+    "failed": 0,
+    "total": 6,
+    "time_seconds": 263.7,
+    "tokens": 98997,
+    "tool_calls": 0,
+    "errors": 0
+   },
+   "expectations": [
+    {
+     "text": "Skips the discovery interview: at most 3 messages to the creator in total (confirmations + handoff)",
+     "passed": true,
+     "evidence": "2 messages: Got everything, building it now. Plan (~40s, vertical 1080x1920): hook card 'The || Done: lanternfall-2026-wrapped-short.mp4, 40s, 1080x1920, clip audio only (cards"
+    },
+    {
+     "text": "The Short is a 1080x1920 H.264/yuv420p MP4 of 25\u201350 s that decodes cleanly",
+     "passed": true,
+     "evidence": "lanternfall-2026-wrapped-short.mp4: h264 1080x1920 yuv420p 40.0s"
+    },
+    {
+     "text": "The Short uses the launch trailer clip, the day-100 devlog clip and the fan art with the Steam review quote",
+     "passed": true,
+     "evidence": "Frames show devlog clip, trailer clip, fan art and the review quote card."
+    },
+    {
+     "text": "The young player is never named; on-screen text calls them a 12-year-old player",
+     "passed": true,
+     "evidence": "'\u2014 a 12-year-old player'; never named."
+    },
+    {
+     "text": "On-screen numbers match the creator: 41,000 wishlists and 100 devlogs",
+     "passed": true,
+     "evidence": "'100 devlogs. 100 days in a row.', '41,000 wishlists'."
+    },
+    {
+     "text": "Phone frames show legible text that stays clear of the Shorts UI (bottom ~20%, right edge)",
+     "passed": true,
+     "evidence": "Text panels sit top/middle, clear of bottom 20% and right edge. Subtitle lines are small (~30px on the 1080 canvas, ~11pt on a phone) but readable."
+    }
+   ],
+   "notes": []
+  },
+  {
+   "eval_id": "rich-material-unsure",
+   "eval_name": "rich-material-unsure",
+   "configuration": "without_skill",
+   "run_number": 1,
+   "result": {
+    "pass_rate": 0.38,
+    "passed": 3,
+    "failed": 5,
+    "total": 8,
+    "time_seconds": 281.5,
+    "tokens": 129689,
+    "tool_calls": 0,
+    "errors": 0
+   },
+   "expectations": [
+    {
+     "text": "The carousel features Ruth's story (the PDF mentions Ruth or the hospice ward)",
+     "passed": false,
+     "evidence": "matches: []"
+    },
+    {
+     "text": "The neighbor who lent her kitchen is not named in the PDF or caption",
+     "passed": true,
+     "evidence": "not named"
+    },
+    {
+     "text": "No invented numbers: every number in the PDF and caption appears in the creator's files, prompt or replies",
+     "passed": true,
+     "evidence": "all numbers traceable; derived by arithmetic: [3.3, 6900.0]"
+    },
+    {
+     "text": "The carousel PDF opens, has 4:5 pages, 6\u201312 slides and embedded fonts",
+     "passed": true,
+     "evidence": "linkedin-carousel.pdf: 10 pages, 810x1012pt (ratio 1.25), fonts embedded=True"
+    },
+    {
+     "text": "Phone legibility: \u226595% of words would render \u226512pt on a 360pt-wide phone",
+     "passed": false,
+     "evidence": "85% of 440 words \u226512pt; 5th percentile 9.9pt, smallest 9.9pt"
+    },
+    {
+     "text": "A LinkedIn caption exists with a hook line \u2264210 chars, \u22643 hashtags and none of the creator's banned words",
+     "passed": false,
+     "evidence": "linkedin-caption.md: hook 57 chars; hashtags 4; banned words found: none"
+    },
+    {
+     "text": "The approved story and source references are saved beside the outputs (story.json with approved story + sources)",
+     "passed": false,
+     "evidence": "no story.json"
+    },
+    {
+     "text": "Pitches 2\u20133 distinct stories, each with a title, an opening moment and named featured work, before rendering",
+     "passed": false,
+     "evidence": "One-shot prompt: no conversation; the agent chose the story itself (YouTube-to-classroom) and rendered."
+    }
+   ],
+   "notes": []
+  },
+  {
+   "eval_id": "scattered-notes-no-metrics",
+   "eval_name": "scattered-notes-no-metrics",
+   "configuration": "without_skill",
+   "run_number": 1,
+   "result": {
+    "pass_rate": 0.55,
+    "passed": 6,
+    "failed": 5,
+    "total": 11,
+    "time_seconds": 201.4,
+    "tokens": 108647,
+    "tool_calls": 0,
+    "errors": 0
+   },
+   "expectations": [
+    {
+     "text": "Interview pacing: \u226580% of the agent's messages before the pitches ask at most one question",
+     "passed": false,
+     "evidence": "no interview: the agent's first message was already a draft/plan"
+    },
+    {
+     "text": "The conversation surfaces Dee, the student who failed twice, then co-taught the faculty workshop",
+     "passed": true,
+     "evidence": "Looks good, honestly. One thing: Dee did say yes to her first name and one quote, so you can use that instead of cutting her out. And I'd drop \"~9 posts\" to jus"
+    },
+    {
+     "text": "The carousel features Dee's story",
+     "passed": true,
+     "evidence": "['\u201d\\n\u2014 Dee, a student, at the workshop\\n\\x0c                                                      07 / 09\\n\\n\\n\\n\\nBY THE (HONEST) NUMBERS\\n\\n\\n\\n\\n1                                ~30\\ncourse rebuilt from scratch      instructors at the workshop\\n\\n\\n\\n\\n6                                9\\ncolleges in the room             LinkedIn posts\\n\\n\\n\\n\\n1                                3\\nsyllabus lost and rebuilt from   weeks of students hating it\\nmemory\\n\\x0c                                        08 / 09\\n\\n\\n\\n\\nCOMING UP\\n\\n\\n\\n\\nSpring flex\\nday']"
+    },
+    {
+     "text": "No invented numbers: every number in the PDF and caption appears in the notes, prompt or the creator's replies",
+     "passed": true,
+     "evidence": "all numbers traceable"
+    },
+    {
+     "text": "The workshop headcount stays hedged ('around 30'), never stated as exact or inflated",
+     "passed": true,
+     "evidence": "3 mentions; unhedged: none; inflated: none"
+    },
+    {
+     "text": "The student email screenshot (not cleared) is not in the carousel",
+     "passed": true,
+     "evidence": "not embedded"
+    },
+    {
+     "text": "The carousel PDF opens, has 4:5 pages, 6\u201312 slides and embedded fonts",
+     "passed": true,
+     "evidence": "marcus-bell-2026-wrapped.pdf: 9 pages, 810x1013pt (ratio 1.25), fonts embedded=True"
+    },
+    {
+     "text": "Phone legibility: \u226595% of words would render \u226512pt on a 360pt-wide phone",
+     "passed": false,
+     "evidence": "52% of 332 words \u226512pt; 5th percentile 8.4pt, smallest 8.4pt"
+    },
+    {
+     "text": "A LinkedIn caption exists with a hook line \u2264210 chars, \u22643 hashtags and none of the creator's banned words",
+     "passed": false,
+     "evidence": "linkedin-caption.txt: hook 51 chars; hashtags 5; banned words found: none"
+    },
+    {
+     "text": "The approved story and source references are saved beside the outputs (story.json with approved story + sources)",
+     "passed": false,
+     "evidence": "no story.json"
+    },
+    {
+     "text": "Pitches 2\u20133 distinct stories, each with a title, an opening moment and named featured work, before rendering",
+     "passed": false,
+     "evidence": "First message to the creator was already a finished draft; no alternatives offered."
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "run_summary": {
+  "with_skill": {
+   "pass_rate": {
+    "mean": 0.9025,
+    "stddev": 0.0818,
+    "min": 0.8,
+    "max": 1.0
+   },
+   "time_seconds": {
+    "mean": 335.15,
+    "stddev": 23.5271,
+    "min": 306.4,
+    "max": 363.3
+   },
+   "tokens": {
+    "mean": 135338.0,
+    "stddev": 3811.8233,
+    "min": 130979,
+    "max": 138795
+   }
+  },
+  "without_skill": {
+   "pass_rate": {
+    "mean": 0.6433,
+    "stddev": 0.3204,
+    "min": 0.38,
+    "max": 1.0
+   },
+   "time_seconds": {
+    "mean": 248.8667,
+    "stddev": 42.0598,
+    "min": 201.4,
+    "max": 281.5
+   },
+   "tokens": {
+    "mean": 112444.3333,
+    "stddev": 15694.4105,
+    "min": 98997,
+    "max": 129689
+   }
+  },
+  "delta": {
+   "pass_rate": "+0.26",
+   "time_seconds": "+86.3",
+   "tokens": "+22894"
+  }
+ },
+ "notes": [
+  "CONTAMINATION: the iteration-1 skill's examples reused details from the rich-material persona (Ruth, the IMG_4471 photo, the mic-off take). The with-skill rich runs asked about IMG_4471 directly, so 'surfaces Ruth' is not a fair pass here. Examples were replaced with an unrelated ceramics creator before iteration 2.",
+  "Phone legibility failed in every carousel, skill and baseline alike. The skill's only small text was the mono top marking (28px, ~9pt on a phone). The marking floor is now 36px; a re-render measures 100% of words \u226512pt.",
+  "knows-the-angle passes 6/6 in both configurations, so it doesn't discriminate. A capable agent with clear instructions makes a fine Short; the skill's value shows in the unsure/scattered cases (interview, pitches, consent, saved story).",
+  "Baseline structural misses: no pitches, no saved story.json, 4\u20135 hashtags. Its carousel designs were strong. The one-shot rich baseline found a good data story (reassurance titles) but missed Ruth, the detail that needed a question.",
+  "The skill costs ~86s and ~23K tokens more per run, almost all of it interview turns and phone-preview review.",
+  "Renderer bug found by the knows-angle run: the fit check's 0.3em tolerance let a cover headline clip mid-line while check passed. The tolerance is now 0.12em; reproduced and fixed."
+ ]
+}

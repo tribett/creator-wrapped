@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: knows-the-angle
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent skips the discovery interview (at most a brief confirmation), produces a 1080x1920 H.264 Short of roughly 30-45 seconds that uses the trailer clip, the day-100 devlog clip and the fan art with the Steam review quote, shows 41,000 and 100 accurately, never names the young player, and leaves publishing to the creator.

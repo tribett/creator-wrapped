@@ -1,0 +1,10 @@
+{
+  "name": "creator-wrapped",
+  "version": "1.0.0",
+  "description": "Interview a creator, find the story of their year, and produce a LinkedIn carousel (PDF + caption) or a YouTube Short (MP4) or script, Spotify Wrapped style.",
+  "author": { "name": "Michael Tribett", "url": "https://tribett.dev" },
+  "homepage": "https://github.com/tribett/creator-wrapped",
+  "repository": "https://github.com/tribett/creator-wrapped",
+  "license": "MIT",
+  "keywords": ["creator", "wrapped", "year-in-review", "linkedin", "youtube-shorts", "carousel"]
+}

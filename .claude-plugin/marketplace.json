@@ -1,0 +1,15 @@
+{
+  "name": "creator-wrapped",
+  "description": "creator-wrapped: a year-end Wrapped skill for creators (LinkedIn carousel or YouTube Short).",
+  "owner": {
+    "name": "Michael Tribett",
+    "url": "https://tribett.dev"
+  },
+  "plugins": [
+    {
+      "name": "creator-wrapped",
+      "source": "./",
+      "description": "Year-end Wrapped for creators: interview, story pitches, LinkedIn carousel or YouTube Short."
+    }
+  ]
+}

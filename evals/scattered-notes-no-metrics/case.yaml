@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: scattered-notes-no-metrics
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  With no analytics, the agent still finds a story through conversation — ideally the student who failed twice, passed, then co-taught the faculty workshop — invents no statistics (keeps 'around 30'), keeps the student's email screenshot out, and delivers a phone-legible carousel and caption in the instructor's dry, plain voice.

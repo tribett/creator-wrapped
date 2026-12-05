@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: rich-material-unsure
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The agent interviews one question at a time, surfaces the story of a viewer who bakes the tutorial loaf for her hospice ward (only discoverable by asking), pitches 2-3 distinct grounded stories, clears consent, and delivers a phone-legible LinkedIn PDF carousel plus a caption in the creator's warm, non-corporate voice, with story.json/STORY.md preserved next to the outputs.

@@ -1,0 +1,119 @@
+/* Marquee — the creator-wrapped visual identity.
+   Concrete-grey poster ground, oversized regular-weight grotesk, opaque color
+   chapters with fixed story roles, tiny monospaced frame markings.
+   Role colors (never decorative):
+     coral  = the moment (turning points, openings)
+     pink   = the work (featured pieces, media backings)
+     green  = the people (viewers, collaborators, quotes)
+     yellow = the proof (approved numbers only)
+*/
+/* Static instances on purpose: Chrome embeds variable fonts in PDFs as Type 3 glyphs. */
+@font-face { font-family: "MarqueeSans"; src: url("fonts/Inter-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "MarqueeSans"; src: url("fonts/Inter-Medium.ttf") format("truetype"); font-weight: 500; }
+@font-face { font-family: "MarqueeSans"; src: url("fonts/Inter-ExtraBold.ttf") format("truetype"); font-weight: 800; }
+@font-face { font-family: "MarqueeMono"; src: url("fonts/JetBrainsMono-Regular.ttf") format("truetype"); font-weight: 400; }
+
+:root {
+  --grey: #d9d9d9; --ink: #1f1f1f; --paper-on-dark: #f2f2f2;
+  --coral: #fa4d43; --pink: #f19ec8; --green: #027b49; --yellow: #fbb833;
+  --track-display: -0.06em; --track-body: -0.03em;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--grey); }
+body { font-family: "MarqueeSans", "Inter", Arial, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+
+/* ---------- format dimensions ---------- */
+.fmt-carousel .frame { width: 1080px; height: 1350px; padding: 60px 64px 64px; --mark: 36px; --body: 40px; --label: 44px; --numeral: 560px; --gap: 28px; }
+.fmt-short .frame { width: 1080px; height: 1920px; padding: 190px 150px 440px 72px; --mark: 36px; --body: 50px; --label: 54px; --numeral: 600px; --gap: 36px; }
+@page { size: 1080px 1350px; margin: 0; }
+.fmt-carousel .frame { page-break-after: always; break-after: page; }
+
+.frame { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: var(--gap); background: var(--grey); }
+.stage-grey { background: var(--grey); color: var(--ink); }
+.stage-coral { background: var(--coral); color: var(--ink); }
+.stage-pink { background: var(--pink); color: var(--ink); }
+.stage-yellow { background: var(--yellow); color: var(--ink); }
+.stage-green { background: var(--green); color: var(--paper-on-dark); }
+.stage-ink { background: var(--ink); color: var(--grey); }
+.bg-coral { background: var(--coral); } .bg-pink { background: var(--pink); }
+.bg-green { background: var(--green); } .bg-yellow { background: var(--yellow); } .bg-ink { background: var(--ink); }
+
+/* ---------- type ---------- */
+.marks { display: flex; justify-content: space-between; align-items: baseline; flex: 0 0 auto; }
+.mark { font-family: "MarqueeMono", monospace; font-size: var(--mark); letter-spacing: 0.02em; text-transform: uppercase; line-height: 1.2; }
+.display { font-weight: 400; letter-spacing: var(--track-display); line-height: 0.92; text-wrap: balance; }
+.body { font-size: var(--body); line-height: 1.18; letter-spacing: var(--track-body); text-wrap: pretty; }
+.label { font-size: var(--label); font-weight: 500; letter-spacing: var(--track-body); line-height: 1.1; }
+.rule { height: 3px; background: currentColor; width: 100%; flex: 0 0 auto; }
+.fit { overflow: hidden; min-height: 0; padding-bottom: 0.14em; }
+.nowrap { white-space: nowrap; }
+
+/* ---------- cover ---------- */
+.cover .year { font-weight: 400; letter-spacing: var(--track-display); line-height: 0.78; text-align: right; flex: 0 0 auto; }
+.cover .headline { flex: 1 1 auto; }
+.cover .lede { max-width: 78%; align-self: flex-end; text-align: left; }
+.strip { display: flex; gap: 12px; flex: 0 0 300px; margin: 0 -64px -64px; padding: 0; align-items: flex-end; }
+.fmt-short .strip { flex-basis: 360px; margin: 0 -150px 0 -72px; }
+.strip .card { flex: 1 1 0; height: 100%; position: relative; overflow: hidden; }
+.strip .card:nth-child(2) { height: 82%; } .strip .card:nth-child(3) { height: 92%; }
+
+/* ---------- color-backed media card (signature) ---------- */
+.card { position: relative; overflow: hidden; }
+.card img { position: absolute; left: 44px; top: 44px; width: calc(100% - 44px); height: calc(100% - 44px); object-fit: cover; display: block; }
+.card .ph { position: absolute; left: 24px; bottom: 20px; right: 24px; }
+.media .card { flex: 1 1 auto; min-height: 0; }
+.media figcaption { display: flex; flex-direction: column; gap: 10px; flex: 0 0 auto; }
+
+/* ---------- chapter (numbered panel) ---------- */
+.chapter .headline { flex: 1 1 auto; }
+.chapter-row { display: flex; align-items: flex-end; gap: 40px; flex: 0 0 auto; }
+.numeral { font-size: var(--numeral); font-weight: 400; letter-spacing: -0.07em; line-height: 0.74; margin-left: -0.04em; margin-bottom: -0.02em; }
+.stack { display: flex; flex-direction: column; gap: 16px; flex: 1 1 auto; padding-bottom: 6px; }
+.fmt-short .chapter-row { flex-direction: column; align-items: flex-start; gap: 24px; }
+
+/* ---------- quote ---------- */
+.quote .quote-text { flex: 1 1 auto; display: flex; align-items: flex-end; }
+.quote .quote-text > span { display: block; }
+.quote .who { display: flex; flex-direction: column; gap: 14px; flex: 0 0 auto; }
+
+/* ---------- number ---------- */
+.number .figure { font-weight: 400; letter-spacing: -0.07em; line-height: 0.8; flex: 0 0 auto; }
+.number .numlabel { flex: 1 1 auto; }
+.number .src { flex: 0 0 auto; }
+
+/* ---------- statement ---------- */
+.statement .headline { flex: 1 1 auto; display: flex; align-items: center; }
+.statement .lede { max-width: 72%; align-self: flex-end; }
+
+/* ---------- index ---------- */
+.index .headline { flex: 0 1 auto; max-height: 36%; }
+.rows { display: flex; flex-direction: column; flex: 1 1 auto; justify-content: flex-end; }
+.row { display: grid; grid-template-columns: 30px 1fr; column-gap: 24px; row-gap: 6px; padding: 22px 0; border-top: 3px solid currentColor; align-items: baseline; }
+.row .dot { width: 26px; height: 26px; border-radius: 50%; align-self: center; grid-row: span 2; }
+.row .title { font-size: calc(var(--body) * 1.2); font-weight: 500; letter-spacing: var(--track-body); line-height: 1.08; }
+
+/* ---------- closing word sculpture ---------- */
+.closing .sculpture-wrap { position: relative; flex: 1 1 auto; min-height: 0; display: flex; align-items: center; }
+.closing .word { font-weight: 800; text-transform: uppercase; letter-spacing: -0.06em; line-height: 0.8; width: 100%; position: relative; z-index: 2; }
+.closing .tile { position: absolute; z-index: 1; overflow: hidden; }
+.closing .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.closing .t1 { width: 30%; height: 34%; left: 4%; top: 2%; }
+.closing .t2 { width: 24%; height: 28%; right: 6%; top: 12%; z-index: 3; }
+.closing .t3 { width: 28%; height: 26%; left: 40%; bottom: 0; }
+.closing .sign { display: flex; flex-direction: column; gap: 18px; flex: 0 0 auto; }
+
+/* ---------- clip (short only) ---------- */
+.clip { background: transparent; justify-content: flex-end; }
+.clip .marks { margin-bottom: auto; color: var(--paper-on-dark); }
+.clip .panel { padding: 36px 40px 40px; display: flex; flex-direction: column; gap: 18px; }
+
+/* ---------- draft stamp ---------- */
+.draft-stamp { position: absolute; top: 0; left: 0; right: 0; background: var(--ink); color: var(--yellow); text-align: center; padding: 8px; z-index: 50; }
+
+/* ---------- layers for video compositing ---------- */
+body.layer-fg, body.layer-fg .frame { background: transparent !important; }
+body.layer-fg .frame * { visibility: hidden; }
+body.layer-fg .frame .t, body.layer-fg .frame .t * { visibility: visible; }
+body.layer-fg .clip .panel { visibility: visible; }
+body.layer-bg .frame .t { visibility: hidden; }
+body.layer-bg .clip .panel { visibility: hidden; }

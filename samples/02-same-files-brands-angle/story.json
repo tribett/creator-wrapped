@@ -1,0 +1,615 @@
+{
+  "schema": "creator-wrapped/1",
+  "year": 2026,
+  "creator": {
+    "name": "Priya",
+    "handle": "Small Batch",
+    "voice": "plain, warm, a bit self-deprecating; short sentences; starts with 'Honestly'; beginner-first ('that's normal', 'bake it anyway'); no corporate words like 'journey', 'content strategy' unless mocking them",
+    "voice_samples": [
+      "Honestly, nobody tells you the first loaf is supposed to be ugly. Mine looked like a hockey puck. Bake it anyway. Then bake the next one.",
+      "Bake Along Live is done. 40 people, 40 bowls, one very tired starter. Honestly the best part was the chat going quiet while everyone shaped at the same time.",
+      "A food brand asked me what my \"content strategy\" is. It's this: show the ugly loaf, then show the fix. That's it.",
+      "Teaching beginners is mostly saying \"that's normal\" in different ways."
+    ]
+  },
+  "audience": {
+    "who": "kitchenware brands that fit beginners (Dutch ovens, scales, proofing baskets)",
+    "remember": "she turned a hobby channel into a real business this year: 18,400 to 61,000 subscribers and a first paid workshop that sold out in two days"
+  },
+  "interview": [
+    {
+      "q": "IMG_4471 (loaf on a steel counter, DM'd in August) has no explanation. What's the story?",
+      "a": "Ruth, a hospice nurse in Ohio, bakes the no-knead loaf every Friday for her ward. It's what I think about most this year. But she's not for this one: this post is for brands.",
+      "unlocked": "Audience = brands. Ruth and IMG_4471 excluded."
+    },
+    {
+      "q": "When a brand flips through this, what's the one thing you want them to remember?",
+      "a": "That I turned a hobby channel into a real business: 18,400 to 61,000 subscribers, first paid workshop sold out all 40 seats in two days.",
+      "unlocked": "Turn angle + two proof numbers"
+    },
+    {
+      "q": "What happened behind the scenes of Bake Along Live?",
+      "a": "The oven died the night before. I taught the whole sold-out workshop from my neighbor's kitchen, carrying my starter across the street at 6am.",
+      "unlocked": "The behind-the-scenes moment (kitchen-6am clip)"
+    },
+    {
+      "q": "Who's the neighbor?",
+      "a": "Rather not name her. 'My neighbor' is fine. She saved the launch.",
+      "unlocked": "Neighbor alias"
+    },
+    {
+      "q": "What went wrong on take one of the first tutorial?",
+      "a": "Hit record and forgot to turn the mic on: a full silent take of me talking to nobody. Filmed it again.",
+      "unlocked": "Opening for the no-knead chapter"
+    },
+    {
+      "q": "What kind of brand would get a yes next year?",
+      "a": "Kitchenware that fits beginners: Dutch ovens, scales, proofing baskets. Gear I'd tell a first-timer to buy anyway.",
+      "unlocked": "Closing invitation"
+    }
+  ],
+  "sources": [
+    {
+      "id": "analytics",
+      "type": "data",
+      "path": "sources/analytics/small-batch-2026-analytics.csv",
+      "description": "Monthly YouTube analytics 2026",
+      "share_ok": true
+    },
+    {
+      "id": "topvids",
+      "type": "data",
+      "path": "sources/analytics/top-videos.md",
+      "description": "YouTube Studio top videos export, Dec 1",
+      "share_ok": true
+    },
+    {
+      "id": "noknead",
+      "type": "video",
+      "title": "No-knead loaf in 10 minutes of work",
+      "description": "Jan 9 tutorial, the reshoot after a silent take one",
+      "share_ok": true
+    },
+    {
+      "id": "take2",
+      "type": "clip",
+      "path": "sources/clips/first-tutorial-take2.mp4",
+      "title": "No-knead loaf in 10 minutes of work",
+      "label": "First tutorial, take 2 · Jan",
+      "description": "Jan, first tutorial take 2, Priya at the counter",
+      "poster_time": 2.0,
+      "share_ok": true
+    },
+    {
+      "id": "kitchen6am",
+      "type": "clip",
+      "path": "sources/clips/kitchen-6am.mp4",
+      "label": "6am · starter across the street",
+      "description": "June workshop morning, carrying the starter across the street to the neighbor's kitchen",
+      "poster_time": 1.0,
+      "share_ok": true
+    },
+    {
+      "id": "bakealong",
+      "type": "clip",
+      "path": "sources/clips/bake-along-live-june.mp4",
+      "label": "Bake Along Live · June",
+      "description": "June workshop, 40 laptops of dough on screen",
+      "poster_time": 3.0,
+      "share_ok": true
+    },
+    {
+      "id": "setup",
+      "type": "image",
+      "path": "sources/photos/workshop-setup.jpg",
+      "label": "Workshop morning",
+      "description": "Ring light + 3 bowls, workshop morning",
+      "share_ok": true
+    },
+    {
+      "id": "crumb",
+      "type": "image",
+      "path": "sources/photos/sourdough-crumb.jpg",
+      "label": "Crumb shot",
+      "description": "Crumb shot, open and glossy",
+      "share_ok": true
+    },
+    {
+      "id": "soldout",
+      "type": "image",
+      "path": "sources/screenshots/workshop-sold-out.png",
+      "label": "Ticket page · sold out",
+      "description": "Bake Along Live ticket page: SOLD OUT 40/40 in 2 days",
+      "share_ok": true
+    },
+    {
+      "id": "comments",
+      "type": "text",
+      "path": "sources/comments/top-comments.txt",
+      "description": "Top comments on the no-knead video",
+      "share_ok": true,
+      "share_note": "quote as 'a viewer', no handles"
+    },
+    {
+      "id": "posts",
+      "type": "text",
+      "path": "sources/posts/linkedin-posts-2026.md",
+      "description": "Priya's LinkedIn posts 2026",
+      "share_ok": true
+    },
+    {
+      "id": "notes",
+      "type": "text",
+      "path": "sources/notes/year-notes.md",
+      "description": "Priya's rough year notes",
+      "share_ok": true
+    },
+    {
+      "id": "ruth-photo",
+      "type": "image",
+      "path": "sources/photos/IMG_4471.jpg",
+      "description": "Loaf on a steel counter, DM'd by Ruth in August",
+      "share_ok": false,
+      "share_note": "Creator: Ruth not for this brand-facing post"
+    },
+    {
+      "id": "interview",
+      "type": "text",
+      "description": "Priya's answers in this chat",
+      "share_ok": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "subs",
+      "kind": "number",
+      "text": "Subscribers: 18,400 on Jan 1 → 61,000 on Nov 30",
+      "source": "topvids",
+      "share_ok": true
+    },
+    {
+      "id": "nkviews",
+      "kind": "number",
+      "text": "No-knead loaf in 10 minutes of work: 1.2M views",
+      "source": "topvids",
+      "share_ok": true
+    },
+    {
+      "id": "soldout40",
+      "kind": "number",
+      "text": "Bake Along Live: 40/40 seats sold out in 2 days",
+      "source": "soldout",
+      "share_ok": true
+    },
+    {
+      "id": "bowls40",
+      "kind": "fact",
+      "text": "40 people, 40 bowls, one very tired starter.",
+      "source": "posts",
+      "share_ok": true
+    },
+    {
+      "id": "micq",
+      "kind": "quote",
+      "text": "the mic fail in the intro made me trust you lol",
+      "source": "comments",
+      "share_ok": true,
+      "share_note": "attribute to 'a viewer', not @amandabakes"
+    },
+    {
+      "id": "oven",
+      "kind": "fact",
+      "text": "The oven died the night before; taught the workshop from my neighbor's kitchen, carrying the starter across the street at 6am.",
+      "source": "interview",
+      "share_ok": true
+    },
+    {
+      "id": "holiday",
+      "kind": "fact",
+      "text": "Holiday loaf, beginner version: best month since January",
+      "source": "notes",
+      "share_ok": false,
+      "share_note": "Creator cut it: felt vague"
+    },
+    {
+      "id": "next",
+      "kind": "fact",
+      "text": "Next year: a second workshop; looking for starter-friendly gear partners",
+      "source": "interview",
+      "share_ok": true
+    }
+  ],
+  "people": [
+    {
+      "name": "Priya",
+      "share_ok": true,
+      "note": "creator, first name in sign-off"
+    },
+    {
+      "name": "amandabakes",
+      "share_ok": false,
+      "alias": "a viewer"
+    },
+    {
+      "name": "Ruth",
+      "share_ok": false,
+      "alias": "(left out)"
+    },
+    {
+      "name": "",
+      "share_ok": false,
+      "alias": "my neighbor",
+      "note": "Priya's neighbor whose kitchen hosted the workshop; real name unknown/unused, never name her"
+    }
+  ],
+  "pitches": [
+    {
+      "id": "A",
+      "title": "The oven died. The workshop sold out anyway.",
+      "opening": "kitchen-6am clip: carrying the starter across the street",
+      "featured": [
+        "soldout",
+        "setup",
+        "bakealong"
+      ],
+      "for": "brands: her audience pays to bake with her and she delivers when the oven quits"
+    },
+    {
+      "id": "B",
+      "title": "Show the ugly loaf, then show the fix.",
+      "opening": "the silent take one of the first tutorial",
+      "featured": [
+        "take2",
+        "noknead",
+        "comments",
+        "crumb"
+      ],
+      "for": "brands: beginners trust her because she shows the mess"
+    },
+    {
+      "id": "C",
+      "title": "From hobby channel to real business.",
+      "opening": "18,400 subscribers on Jan 1",
+      "featured": [
+        "topvids",
+        "noknead",
+        "analytics"
+      ],
+      "for": "brands: the reach is real and compounding"
+    }
+  ],
+  "approved": {
+    "pitch": "C+A",
+    "title": "From hobby channel to real business",
+    "opening": "The numbers: 18,400 subscribers on Jan 1 → 61,000 on Nov 30",
+    "featured": [
+      "take2",
+      "noknead",
+      "comments",
+      "soldout",
+      "kitchen6am",
+      "bakealong"
+    ],
+    "ending": "Next year: a second workshop. If you make starter-friendly gear for first-timers, let's talk.",
+    "notes": "Creator chose C, wants the oven story in it; open on 18,400→61,000; sold-out workshop is the proof slide. Holiday-loaf line cut. Ruth out. Comment attributed to 'a viewer'. Neighbor unnamed.",
+    "format": "carousel"
+  },
+  "outputs": {
+    "carousel": {
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Small Batch",
+          "headline": "18,400 → 61,000 subscribers.",
+          "body": "Jan 1 to Nov 30. How my hobby channel became a real business.",
+          "images": [
+            "take2",
+            "kitchen6am",
+            "setup"
+          ],
+          "claims": [
+            "subs"
+          ]
+        },
+        {
+          "type": "statement",
+          "headline": "It started with a video I had to film twice.",
+          "body": "Take one: I forgot to turn the mic on. A full silent take of me talking to nobody."
+        },
+        {
+          "type": "media",
+          "role": "work",
+          "card": "pink",
+          "headline": "The reshoot became my biggest video.",
+          "media": "take2",
+          "caption_mark": "No-knead loaf in 10 minutes of work · Jan",
+          "caption": "1.2M views.",
+          "claims": [
+            "nkviews"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "the mic fail in the intro made me trust you lol",
+          "claim": "micq",
+          "attribution": "A viewer",
+          "context": "Comment on the no-knead video"
+        },
+        {
+          "type": "statement",
+          "headline": "So in June I tried charging for it.",
+          "body": "Bake Along Live. My first paid workshop."
+        },
+        {
+          "type": "number",
+          "figure": "40/40",
+          "headline": "seats sold in 2 days.",
+          "source_note": "Ticket page · Bake Along Live · June",
+          "claims": [
+            "soldout40"
+          ]
+        },
+        {
+          "type": "media",
+          "card": "coral",
+          "headline": "Then the oven died the night before.",
+          "media": "kitchen6am",
+          "caption_mark": "6am · carrying my starter across the street",
+          "caption": "I taught the whole workshop from my neighbor's kitchen."
+        },
+        {
+          "type": "media",
+          "card": "green",
+          "headline": "40 people, 40 bowls, one very tired starter.",
+          "media": "bakealong",
+          "caption_mark": "Bake Along Live · June",
+          "caption": "Best part: the chat going quiet while everyone shaped at the same time.",
+          "claims": [
+            "bowls40"
+          ]
+        },
+        {
+          "type": "closing",
+          "word": "Bake",
+          "images": [
+            "crumb",
+            "setup",
+            "bakealong"
+          ],
+          "headline": "Next year: a second workshop. Make gear a beginner would buy anyway? I'd love to talk.",
+          "signoff": "Priya · Small Batch",
+          "claims": [
+            "next"
+          ]
+        }
+      ]
+    }
+  },
+  "revisions": [
+    {
+      "at": "2026-12-05",
+      "request": "(self-review of v1 phone preview)",
+      "change": "Cover: dropped the 61,000 giant figure (its comma collided with the headline and the number repeated); year figure + '18,400 → 61,000 subscribers.' headline"
+    },
+    {
+      "at": "2026-12-05",
+      "request": "Caption sounds like a press release; 'looking for starter-friendly gear partners' is stiff. Say 'if you make gear a beginner would buy anyway, I'd love to talk.'",
+      "change": "Rewrote caption partner paragraph and closing question in her phrasing; matched the closing slide (9) headline to the same words. No layout or story change."
+    }
+  ],
+  "renders": [
+    {
+      "format": "carousel",
+      "file": "outputs/linkedin-carousel-v1.pdf",
+      "rendered_at": "2026-12-05T11:20:29",
+      "approved_title": "From hobby channel to real business",
+      "layout": [
+        {
+          "i": 1,
+          "type": "cover",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "quote",
+          "min_essential": 44,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "number",
+          "min_essential": 120,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 9,
+          "type": "closing",
+          "min_essential": 72,
+          "min_mark": 36,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "format": "carousel",
+      "file": "outputs/linkedin-carousel-v2.pdf",
+      "rendered_at": "2026-12-05T11:20:56",
+      "approved_title": "From hobby channel to real business",
+      "layout": [
+        {
+          "i": 1,
+          "type": "cover",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "quote",
+          "min_essential": 44,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "number",
+          "min_essential": 120,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 9,
+          "type": "closing",
+          "min_essential": 72,
+          "min_mark": 36,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "format": "carousel",
+      "file": "outputs/linkedin-carousel-v3.pdf",
+      "rendered_at": "2026-12-05T11:21:28",
+      "approved_title": "From hobby channel to real business",
+      "layout": [
+        {
+          "i": 1,
+          "type": "cover",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "quote",
+          "min_essential": 44,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "number",
+          "min_essential": 120,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 9,
+          "type": "closing",
+          "min_essential": 72,
+          "min_mark": 36,
+          "problems": []
+        }
+      ]
+    }
+  ]
+}

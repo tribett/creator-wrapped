@@ -1,0 +1,521 @@
+{
+  "schema": "creator-wrapped/1",
+  "year": 2026,
+  "creator": {
+    "name": "Marcus Bell",
+    "handle": "Marcus Bell",
+    "voice": "plain, warm, a little self-deprecating ('lol'), says 'honestly'; short declarative lines; no hype words; teacher talking to teachers",
+    "voice_samples": [
+      "I banned AI detectors in my classroom. Here's what I use instead: a pencil.",
+      "Week 3 is when they stop hating the assignment. Every semester.",
+      "30 professors spent a Saturday arguing with a chatbot. Thread on what we learned.",
+      "It's not doing the work for them, it's making them defend it.",
+      "Honestly, it's the best thing that's happened in my teaching career."
+    ]
+  },
+  "audience": {
+    "who": "other writing instructors and department chairs",
+    "remember": "students can learn to think WITH the tool instead of hiding behind it"
+  },
+  "interview": [
+    {
+      "q": "What's the story behind D.'s email (notes: 'D. email in april - save this')?",
+      "a": "Dee, a student from the spring 101 section, passed, then emailed in April asking to help with the October workshop. She ran the live demo of arguing with the AI in front of about 30 professors. 'Honestly, it's the best thing that's happened in my teaching career.'",
+      "unlocked": "Dee as the meaningful detail"
+    },
+    {
+      "q": "What happened in the room when Dee ran that demo?",
+      "a": "It got quiet. She argued with the AI against her own thesis, then said: 'I used to think I was bad at writing. Turns out I was just scared of the blank page.' He was trying not to get emotional.",
+      "unlocked": "Dee's quote; the quiet room"
+    },
+    {
+      "q": "What actually happens in week 3?",
+      "a": "Weeks 1-2 they grumble about writing by hand first. By week 3 the AI has poked holes in their own thesis and they realize it's not doing the work for them, it's making them defend it.",
+      "unlocked": "the method's payoff line"
+    },
+    {
+      "q": "Who do you most want to see this, and what should they remember?",
+      "a": "Other instructors and department chairs; try it in their own classes. Students can learn to think WITH the tool instead of hiding behind it.",
+      "unlocked": "audience + closing"
+    },
+    {
+      "q": "What did the angriest comments on the detectors post say?",
+      "a": "Doesn't remember exact wording; mostly people who think detectors are the only thing between them and chaos. Good mad, mostly.",
+      "unlocked": "pitch C context (not used)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "notes",
+      "type": "note",
+      "path": "sources/notes.txt",
+      "description": "Creator's rough notes on the year",
+      "share_ok": true,
+      "share_note": "not shown; background only"
+    },
+    {
+      "id": "links",
+      "type": "note",
+      "path": "sources/links.md",
+      "description": "Three LinkedIn post first lines (Feb, May, Oct), no stats",
+      "share_ok": true,
+      "share_note": "not shown; background only"
+    },
+    {
+      "id": "rewrite",
+      "type": "work",
+      "title": "English 101, rewritten over winter break",
+      "description": "Course redesign: hand draft first, then the AI argues against your thesis",
+      "label": "Course · winter break",
+      "share_ok": true
+    },
+    {
+      "id": "post-detectors",
+      "type": "post",
+      "title": "I banned AI detectors in my classroom. Here's what I use instead: a pencil.",
+      "description": "LinkedIn post, February",
+      "label": "Post · February",
+      "share_ok": true
+    },
+    {
+      "id": "post-week3",
+      "type": "post",
+      "title": "Week 3 is when they stop hating the assignment. Every semester.",
+      "description": "LinkedIn post, May",
+      "label": "Post · May",
+      "share_ok": true
+    },
+    {
+      "id": "workshop",
+      "type": "event",
+      "title": "Arguing with the Machine",
+      "description": "Saturday faculty workshop in October; faculty from other colleges; Dee ran the live demo",
+      "label": "Workshop · October",
+      "share_ok": true
+    },
+    {
+      "id": "dee-email",
+      "type": "message",
+      "description": "Dee's April email asking if she could help with the workshop (paraphrase only)",
+      "share_ok": true,
+      "share_note": "paraphrase only, never the screenshot"
+    },
+    {
+      "id": "whiteboard",
+      "type": "image",
+      "path": "sources/whiteboard.jpg",
+      "description": "Whiteboard: DRAFT BY HAND -> THEN ARGUE WITH THE BOT",
+      "label": "Whiteboard",
+      "share_ok": true
+    },
+    {
+      "id": "room",
+      "type": "image",
+      "path": "sources/workshop-room.jpg",
+      "description": "Back of the classroom, workshop Saturday",
+      "share_ok": false,
+      "share_note": "other faculty visible; creator said skip"
+    },
+    {
+      "id": "email-shot",
+      "type": "image",
+      "path": "sources/screenshot-email.png",
+      "description": "Screenshot of Dee's email",
+      "share_ok": false,
+      "share_note": "shows her full name and address; creator wants paraphrase only"
+    }
+  ],
+  "claims": [
+    {
+      "id": "attendees",
+      "kind": "number",
+      "text": "Around 30 instructors came to the workshop",
+      "source": "workshop",
+      "share_ok": true
+    },
+    {
+      "id": "colleges",
+      "kind": "number",
+      "text": "Instructors from six colleges",
+      "source": "workshop",
+      "share_ok": true
+    },
+    {
+      "id": "deeq",
+      "kind": "quote",
+      "text": "I used to think I was bad at writing. Turns out I was just scared of the blank page.",
+      "source": "workshop",
+      "share_ok": true
+    },
+    {
+      "id": "dee-email-para",
+      "kind": "fact",
+      "text": "In April Dee emailed asking if she could help with the October workshop; she ran the live demo.",
+      "source": "dee-email",
+      "share_ok": true
+    },
+    {
+      "id": "dee-history",
+      "kind": "fact",
+      "text": "Dee had failed 101 twice before; passed with a B+",
+      "source": "notes",
+      "share_ok": false,
+      "share_note": "creator: cut, Dee not asked"
+    }
+  ],
+  "people": [
+    {
+      "name": "Dee",
+      "share_ok": true,
+      "note": "first name only; quote cleared by Dee"
+    }
+  ],
+  "pitches": [
+    {
+      "id": "A",
+      "title": "The student who taught the professors",
+      "opening": "the back-of-the-room photo on workshop Saturday, Dee about to run the demo",
+      "featured": [
+        "dee-email",
+        "workshop",
+        "deeq"
+      ],
+      "for": "instructors and chairs; students can learn to think with the tool, and then teach it"
+    },
+    {
+      "id": "B",
+      "title": "Draft by hand. Then argue with the bot.",
+      "opening": "the whiteboard photo",
+      "featured": [
+        "rewrite",
+        "post-week3",
+        "whiteboard"
+      ],
+      "for": "chairs who want a copyable method"
+    },
+    {
+      "id": "C",
+      "title": "I banned AI detectors. I gave them a pencil.",
+      "opening": "first line of the February post",
+      "featured": [
+        "post-detectors",
+        "whiteboard",
+        "workshop"
+      ],
+      "for": "instructors on the fence; there's an alternative to policing"
+    }
+  ],
+  "approved": {
+    "pitch": "A",
+    "title": "The student who taught the professors",
+    "opening": "Cover strip with the whiteboard, then the setup: the 101 rewrite (the room photo was not cleared, so the opening is typographic)",
+    "featured": [
+      "dee-email",
+      "workshop",
+      "deeq",
+      "whiteboard",
+      "post-week3"
+    ],
+    "ending": "Students can think with the tool instead of hiding behind it. Invitation to instructors to try it.",
+    "notes": "Creator: no made-up numbers; 'around 30' and 'six colleges' only; email as paraphrase, never the screenshot; failed-twice history and B+ cut; room photo cut (other faculty in it).",
+    "format": "carousel"
+  },
+  "outputs": {
+    "carousel": {
+      "slides": [
+        {
+          "type": "cover",
+          "headline": "The student who taught the professors",
+          "images": [
+            "whiteboard"
+          ]
+        },
+        {
+          "type": "statement",
+          "headline": "Over winter break I rewrote English 101.",
+          "body": "Draft by hand first. Then the AI argues against your thesis."
+        },
+        {
+          "type": "media",
+          "headline": "The whole method fit on a whiteboard.",
+          "media": "whiteboard",
+          "caption_mark": "Whiteboard",
+          "caption": "Draft by hand. Then argue with the bot.",
+          "role": "work"
+        },
+        {
+          "type": "chapter",
+          "number": 1,
+          "role": "work",
+          "headline": "Week 3 is when they stop hating the assignment.",
+          "label": "Post · May",
+          "body": "It's not doing the work for them. It's making them defend it."
+        },
+        {
+          "type": "statement",
+          "headline": "Then in April, an email from Dee.",
+          "body": "A student from my spring section. Could she help with the workshop?"
+        },
+        {
+          "type": "chapter",
+          "number": 2,
+          "role": "moment",
+          "headline": "Arguing with the Machine",
+          "label": "Workshop · October",
+          "body": "Around 30 instructors from six colleges. Dee ran the live demo.",
+          "claims": [
+            "attendees",
+            "colleges"
+          ]
+        },
+        {
+          "type": "statement",
+          "headline": "She argued with the AI against her own thesis.",
+          "body": "It got quiet."
+        },
+        {
+          "type": "quote",
+          "quote": "I used to think I was bad at writing. Turns out I was just scared of the blank page.",
+          "claim": "deeq",
+          "attribution": "Dee, my student",
+          "context": "Live demo · October"
+        },
+        {
+          "type": "closing",
+          "word": "With",
+          "images": [
+            "whiteboard"
+          ],
+          "headline": "Students can think with the tool, not hide behind it. Try it in your own class."
+        }
+      ]
+    }
+  },
+  "revisions": [
+    {
+      "at": "2026-12-05",
+      "request": "closing shouldn't mention spring; keep the room slide to just 'it got quiet'",
+      "change": "slide 9 headline -> 'Try it in your own class.'; slide 7 body -> 'It got quiet.'; caption line -> 'It got quiet.'"
+    },
+    {
+      "at": "2026-12-05",
+      "request": "(self-review) slide 3 mark said 'spring', which the creator never said about the whiteboard",
+      "change": "slide 3 caption_mark -> 'Whiteboard'"
+    }
+  ],
+  "renders": [
+    {
+      "format": "carousel",
+      "file": "outputs/linkedin-carousel-v1.pdf",
+      "rendered_at": "2026-12-05T11:19:31",
+      "approved_title": "The student who taught the professors",
+      "layout": [
+        {
+          "i": 1,
+          "type": "cover",
+          "min_essential": 140,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "chapter",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "chapter",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "quote",
+          "min_essential": 44,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 9,
+          "type": "closing",
+          "min_essential": 76,
+          "min_mark": 36,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "format": "carousel",
+      "file": "outputs/linkedin-carousel-v2.pdf",
+      "rendered_at": "2026-12-05T11:20:19",
+      "approved_title": "The student who taught the professors",
+      "layout": [
+        {
+          "i": 1,
+          "type": "cover",
+          "min_essential": 140,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "chapter",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "chapter",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "quote",
+          "min_essential": 44,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 9,
+          "type": "closing",
+          "min_essential": 76,
+          "min_mark": 36,
+          "problems": []
+        }
+      ]
+    },
+    {
+      "format": "carousel",
+      "file": "outputs/linkedin-carousel-v3.pdf",
+      "rendered_at": "2026-12-05T11:20:32",
+      "approved_title": "The student who taught the professors",
+      "layout": [
+        {
+          "i": 1,
+          "type": "cover",
+          "min_essential": 140,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "media",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "chapter",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "chapter",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "quote",
+          "min_essential": 44,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 9,
+          "type": "closing",
+          "min_essential": 76,
+          "min_mark": 36,
+          "problems": []
+        }
+      ]
+    }
+  ]
+}

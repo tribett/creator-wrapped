@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: rich-material-different-angle
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Same creator and material as rich-material-unsure, but this time the creator chooses the business/growth angle for brands. The approved story, opening frame and featured work differ from the viewer-story version (the sold-out workshop and channel growth lead; the hospice viewer is not the opening), and the carousel still passes the phone checks.

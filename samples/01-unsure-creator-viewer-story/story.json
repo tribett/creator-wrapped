@@ -1,0 +1,412 @@
+{
+  "schema": "creator-wrapped/1",
+  "year": 2026,
+  "creator": {
+    "name": "Priya",
+    "handle": "Small Batch",
+    "voice": "warm, plain, self-deprecating; says 'honestly'; short sentences; beginner-reassuring ('that's normal', 'bake it anyway'); no jargon, no 'content strategy' talk",
+    "voice_samples": [
+      "Honestly, nobody tells you the first loaf is supposed to be ugly. Mine looked like a hockey puck. Bake it anyway. Then bake the next one.",
+      "Honestly the best part was the chat going quiet while everyone shaped at the same time.",
+      "It's this: show the ugly loaf, then show the fix. That's it.",
+      "Teaching beginners is mostly saying \"that's normal\" in different ways.",
+      "I'm not sure I'd call it a strategy, it just felt more like me."
+    ]
+  },
+  "audience": {
+    "who": "people who hire food educators: culinary schools, kitchenware brands",
+    "remember": "she makes beginners actually bake"
+  },
+  "interview": [
+    {
+      "q": "IMG_4471, a loaf on a steel counter sent by DM in August, has no context. What's the story?",
+      "a": "From Ruth, a hospice nurse in Ohio. She bakes the no-knead loaf every Friday for the patients on her ward because the smell of bread makes it feel like home. 'I cried reading it, and it's the thing I think about most from this whole year.'",
+      "unlocked": "Ruth's Friday loaf: the meaningful detail"
+    },
+    {
+      "q": "What did Ruth actually write?",
+      "a": "Exact line: \"The smell of bread makes the ward feel like home for an hour.\" OK to use with first name Ruth. No face, no hospital name, nothing about the patients.",
+      "unlocked": "cleared quote + limits"
+    },
+    {
+      "q": "What happened with the 'mic fail in the intro'?",
+      "a": "First tutorial (no-knead, January): forgot to turn the mic on for take 1, had to refilm the whole thing.",
+      "unlocked": "behind-the-scenes opening"
+    },
+    {
+      "q": "Did you leave the mic fail in on purpose?",
+      "a": "Yes. Take 2 looked so polished that hiding the first felt fake, so she kept a few seconds of 'wait, why is there no sound'. 'Not sure I'd call it a strategy, it just felt more like me.'",
+      "unlocked": "craft angle: show the ugly loaf, then the fix"
+    },
+    {
+      "q": "What happened behind the scenes on Bake Along Live morning?",
+      "a": "Oven died the night before. Taught the whole sold-out workshop from her neighbor's kitchen; carried the starter across the street at 6am. 'Terrified, but it worked out.'",
+      "unlocked": "behind-the-scenes workshop angle"
+    },
+    {
+      "q": "Who should see this and what should they remember?",
+      "a": "People who hire food educators: culinary schools, kitchenware brands. Remember: 'she makes beginners actually bake.'",
+      "unlocked": "audience -> LinkedIn carousel"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ruth-loaf",
+      "type": "image",
+      "path": "sources/photos/IMG_4471.jpg",
+      "description": "Ruth's loaf on a steel counter, sent by DM, August",
+      "label": "Photo: Ruth \u00b7 August",
+      "share_ok": true,
+      "share_note": "cover; no face, no hospital"
+    },
+    {
+      "id": "ruth-dm",
+      "type": "quote",
+      "description": "Ruth's DM, August",
+      "share_ok": true
+    },
+    {
+      "id": "crumb",
+      "type": "image",
+      "path": "sources/photos/sourdough-crumb.jpg",
+      "description": "crumb shot, open and glossy",
+      "share_ok": false,
+      "share_note": "not used on screen; not cleared"
+    },
+    {
+      "id": "workshop-setup",
+      "type": "image",
+      "path": "sources/photos/workshop-setup.jpg",
+      "description": "ring light + 3 bowls, workshop morning",
+      "share_ok": false,
+      "share_note": "not used on screen; not cleared"
+    },
+    {
+      "id": "sold-out",
+      "type": "image",
+      "path": "sources/screenshots/workshop-sold-out.png",
+      "description": "ticket page: Bake Along Live SOLD OUT 40/40, 2 days",
+      "share_ok": false,
+      "share_note": "not used on screen; not cleared"
+    },
+    {
+      "id": "take2",
+      "type": "clip",
+      "path": "sources/clips/first-tutorial-take2.mp4",
+      "title": "No-knead loaf in 10 minutes of work",
+      "description": "January, first tutorial, take 2 (the redo after the mic-off take)",
+      "share_ok": true,
+      "poster_time": 3.0,
+      "label": "Take 2 \u00b7 January"
+    },
+    {
+      "id": "kitchen-6am",
+      "type": "clip",
+      "path": "sources/clips/kitchen-6am.mp4",
+      "description": "June, 6am, carrying the starter across the street",
+      "share_ok": true,
+      "poster_time": 1.0,
+      "label": "6am \u00b7 June"
+    },
+    {
+      "id": "bake-along",
+      "type": "clip",
+      "path": "sources/clips/bake-along-live-june.mp4",
+      "title": "Bake Along Live",
+      "description": "June, 40 laptops of dough on screen",
+      "share_ok": false,
+      "share_note": "not used on screen; not cleared"
+    },
+    {
+      "id": "analytics",
+      "type": "data",
+      "path": "sources/analytics/small-batch-2026-analytics.csv",
+      "description": "monthly views/subs export",
+      "share_ok": false,
+      "share_note": "not used on screen; not cleared"
+    },
+    {
+      "id": "top-videos",
+      "type": "data",
+      "path": "sources/analytics/top-videos.md",
+      "description": "YouTube Studio top videos export, Dec 1",
+      "share_ok": true
+    },
+    {
+      "id": "comments",
+      "type": "quote",
+      "path": "sources/comments/top-comments.txt",
+      "description": "top comments",
+      "share_ok": true,
+      "share_note": "comment OK, credit as 'a viewer', not @breadgremlin"
+    },
+    {
+      "id": "posts",
+      "type": "text",
+      "path": "sources/posts/linkedin-posts-2026.md",
+      "description": "LinkedIn posts 2026",
+      "share_ok": true
+    },
+    {
+      "id": "notes",
+      "type": "text",
+      "path": "sources/notes/year-notes.md",
+      "description": "rough year notes",
+      "share_ok": false,
+      "share_note": "not used on screen; not cleared"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ruthq",
+      "kind": "quote",
+      "text": "The smell of bread makes the ward feel like home for an hour.",
+      "source": "ruth-dm",
+      "share_ok": true
+    },
+    {
+      "id": "firstloaf",
+      "kind": "quote",
+      "text": "first loaf ever and it worked?? thank you",
+      "source": "comments",
+      "share_ok": true,
+      "note": "credit 'a viewer'"
+    },
+    {
+      "id": "views",
+      "kind": "number",
+      "text": "No-knead loaf in 10 minutes of work: 1.2M views",
+      "source": "top-videos",
+      "share_ok": true
+    },
+    {
+      "id": "forty",
+      "kind": "number",
+      "text": "Bake Along Live: 40 people",
+      "source": "posts",
+      "share_ok": true,
+      "note": "caption only"
+    },
+    {
+      "id": "oven",
+      "kind": "fact",
+      "text": "Oven died the night before Bake Along Live; taught from neighbor's kitchen, carried starter across the street at 6am",
+      "source": "kitchen-6am",
+      "share_ok": true,
+      "note": "neighbor never named; referred to only as 'my neighbor' (cleared)"
+    },
+    {
+      "id": "micfail",
+      "kind": "fact",
+      "text": "First take of the first tutorial had no sound; kept a few seconds of it in the intro on purpose",
+      "source": "take2",
+      "share_ok": true
+    }
+  ],
+  "people": [
+    {
+      "name": "Ruth",
+      "share_ok": true,
+      "note": "first name only; 'a hospice nurse' (her preferred wording); no face, hospital, location, or patients"
+    },
+    {
+      "name": "@breadgremlin",
+      "share_ok": false,
+      "alias": "a viewer"
+    }
+  ],
+  "pitches": [
+    {
+      "id": "A",
+      "archetype": "ripple",
+      "title": "The year my loaf went somewhere I'll never be",
+      "opening": "Ruth's photo (IMG_4471): a loaf on a steel counter, sent by DM in August",
+      "featured": [
+        "ruth-loaf",
+        "ruth-dm",
+        "take2",
+        "comments"
+      ],
+      "for": "culinary schools and kitchenware brands; they'll remember her beginners actually bake, even far from her kitchen"
+    },
+    {
+      "id": "B",
+      "archetype": "craft",
+      "title": "Show the ugly loaf, then show the fix",
+      "opening": "'My first tutorial had no sound.' The mic-off take she kept in on purpose",
+      "featured": [
+        "take2",
+        "comments",
+        "posts"
+      ],
+      "for": "people hiring educators; they'll remember she teaches by showing the mistake first"
+    },
+    {
+      "id": "C",
+      "archetype": "behind the scenes",
+      "title": "The oven died the night before",
+      "opening": "the 6am clip of her carrying the starter across the street",
+      "featured": [
+        "kitchen-6am",
+        "sold-out",
+        "workshop-setup",
+        "bake-along"
+      ],
+      "for": "schools/brands booking live classes; they'll remember she can run a sold-out class through anything"
+    }
+  ],
+  "approved": {
+    "pitch": "A+C",
+    "title": "The year my loaf went somewhere I'll never be",
+    "opening": "Ruth's photo of her loaf on a steel counter (IMG_4471)",
+    "featured": [
+      "ruth-loaf",
+      "ruth-dm",
+      "take2",
+      "comments",
+      "kitchen-6am"
+    ],
+    "ending": "Beginners, actually baking. Invitation to people who hire food educators.",
+    "notes": "A's story; C's dead-oven as ONE frame in the middle, must not crowd Ruth. Ruth = 'a hospice nurse'. Commenter credited as 'a viewer'.",
+    "format": "carousel"
+  },
+  "outputs": {
+    "carousel": {
+      "slides": [
+        {
+          "type": "media",
+          "kicker": "2026",
+          "headline": "The year my loaf went somewhere I'll never be",
+          "media": "ruth-loaf",
+          "caption_mark": "Photo: Ruth \u00b7 August",
+          "role": "moment"
+        },
+        {
+          "type": "statement",
+          "headline": "I thought my year was the video that blew up.",
+          "body": "Then a hospice nurse sent me a photo of her Friday loaf."
+        },
+        {
+          "type": "quote",
+          "quote": "The smell of bread makes the ward feel like home for an hour.",
+          "claim": "ruthq",
+          "attribution": "Ruth, hospice nurse",
+          "context": "She bakes my no-knead loaf every Friday."
+        },
+        {
+          "type": "media",
+          "headline": "Take one had no sound. I kept the flop in.",
+          "media": "take2",
+          "caption_mark": "No-knead loaf in 10 minutes of work \u00b7 January",
+          "role": "work"
+        },
+        {
+          "type": "number",
+          "figure": "1.2M",
+          "headline": "views on the loaf Ruth bakes",
+          "source_note": "YouTube Studio, Dec 1",
+          "claims": [
+            "views"
+          ]
+        },
+        {
+          "type": "quote",
+          "quote": "first loaf ever and it worked?? thank you",
+          "claim": "firstloaf",
+          "attribution": "a viewer"
+        },
+        {
+          "type": "media",
+          "headline": "The oven died the night before my sold-out workshop.",
+          "media": "kitchen-6am",
+          "caption_mark": "6am \u00b7 starter, across the street to my neighbor's kitchen",
+          "role": "moment"
+        },
+        {
+          "type": "closing",
+          "word": "Bake",
+          "headline": "Beginners, actually baking. That's the whole job.",
+          "images": [
+            "ruth-loaf",
+            "take2",
+            "kitchen-6am"
+          ],
+          "signoff": "Small Batch \u00b7 beginner sourdough"
+        }
+      ]
+    }
+  },
+  "revisions": [
+    {
+      "at": "2026-12-05",
+      "request": "caption sounds like a press release; closing 'ask other teachers' bit feels LinkedIn-y, make it sound like me talking",
+      "change": "rewrote linkedin-caption.md in her phrasing (shorter, 'honestly', 'that's normal', plain closing question about first loaf that worked); dropped 'whole method'/'travels' lines and #foodeducation; carousel unchanged (v1 still current); previous caption kept as linkedin-caption-v1.md"
+    }
+  ],
+  "renders": [
+    {
+      "format": "carousel",
+      "file": "outputs/linkedin-carousel-v1.pdf",
+      "rendered_at": "2026-12-05T11:20:38",
+      "approved_title": "The year my loaf went somewhere I'll never be",
+      "layout": [
+        {
+          "i": 1,
+          "type": "media",
+          "min_essential": 104,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 40,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "quote",
+          "min_essential": 44,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "media",
+          "min_essential": 104,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "number",
+          "min_essential": 120,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "quote",
+          "min_essential": 44,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "media",
+          "min_essential": 104,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "closing",
+          "min_essential": 76,
+          "min_mark": 36,
+          "problems": []
+        }
+      ]
+    }
+  ]
+}
