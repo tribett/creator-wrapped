@@ -46,9 +46,13 @@ The essentials, which you confirm one by one:
   hand you **exported Planning Center data** instead (CSV or JSON files), use that: count
   with a script, keep only totals, and treat the files under the same fetch rules. Don't
   copy any row into `story.json` or your replies.
-- At the consent screen they ticked **read** access for People, Services, Groups,
-  Check-Ins and Registrations, and **left every write scope unticked**.
-  **Giving** is ticked only if leadership has already opted in (step 2).
+- At the consent screen they connected only People, Services, Groups, Check-Ins and
+  Registrations. **Giving** is ticked only if leadership has already opted in (step 2).
+  People's separate **Write access** option is left off. It would enable
+  `people_notes_create` and `people_form_submissions_create`. Never call those two, and have
+  the staffer also block them in their app where it allows it (setup.md, step 2).
+  If they connected earlier and aren't sure what they chose, they disconnect and connect
+  again: Planning Center doesn't show afterwards whether Write access was granted.
 - Model training is **turned off** in their Claude (or ChatGPT) account settings.
 - The MCP sees what *their* Planning Center login can see. That's fine; you'll only
   keep totals.

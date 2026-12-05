@@ -24,8 +24,9 @@ members meeting** (16:9 PDF) and a **social carousel** (PDF and caption), all in
 own colors and logo. Church staff run it in their own Claude, and the pastor approves the
 pieces before they're made final.
 
-It reads Planning Center through Planning Center's own MCP connector (read-only scopes) and
-keeps **totals only**. The renderer refuses a final render when:
+It reads Planning Center through Planning Center's own MCP connector and keeps **totals only**.
+The setup guide has staff leave Write access off and block the two tools that can change
+People records. The renderer refuses a final render when:
 
 - a child could be identified: a child's name, or a count of children under 10, which must read "<10"
 - a number is about one person rather than a total

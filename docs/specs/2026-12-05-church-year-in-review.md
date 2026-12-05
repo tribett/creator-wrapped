@@ -1,6 +1,6 @@
 # church-year-in-review — spec
 
-Status: decided in a /grilling session on 2026-12-05 (24 answers from Michael). Built and shipped in v1.2.0 (v1.2.1: name-matching fix).
+Status: decided in a /grilling session on 2026-12-05 (24 answers from Michael; first-run decisions 25–28 at the end). Built and shipped in v1.2.0 (v1.2.1: name-matching fix; v1.2.2: setup guide corrected for Planning Center consent).
 Target: built, gated and public this weekend (Dec 5–6, 2026).
 
 ## What it is
@@ -41,9 +41,12 @@ The outputs use type and the church's brand only. They contain **no photos** of 
 - Through Planning Center's **official MCP server** (`https://mcp.planningcenteronline.com/mcp`).
   Staff connect it in Claude themselves. There is no PAT and no OAuth app of ours.
 - **Setup checklist** (in the skill, shown before the first run):
-  - Tick only the read scopes for People, Services, Groups, Check-Ins and Registrations.
+  - Connect only People, Services, Groups, Check-Ins and Registrations.
     Tick Giving only if leadership has opted in.
-  - Leave all **write** scopes off (`mcp:people:write`, `mcp:services:write`).
+  - Leave People's **Write access** option off, and also block the two write tools in the
+    client where it allows it (`people_notes_create`, `people_form_submissions_create`).
+    Corrected in v1.2.2: the old wording named write scopes (`mcp:people:write`,
+    `mcp:services:write`) that Planning Center doesn't show (see "First real run" below).
   - Turn off model training in the church's Claude account (Planning Center recommends it).
   - Tell the staffer that the MCP sees what *their* Planning Center login can see.
 - **Fetch rule:** Claude is told to use event-level totals (headcounts, plan counts, sign-up
@@ -148,3 +151,22 @@ FlockConnect integration, and real church data.
 
 Answers 4, 5, 11, 12, 15 and 16 went against the recommendation offered. They are recorded
 as Michael's decisions and are not to be reopened without him.
+
+## First real run (decided 2026-12-05, second /grilling session)
+
+| # | Decision | Michael's answer |
+|---|---|---|
+| 25 | Which church gets the first real run | **None this season.** It's a free tool that churches run themselves; not a paid engagement. Connection, consent and sign-off questions fall away with it. |
+| 26 | Confirm read-only access | Claude checked the dev org (changed nothing) |
+| 27 | Lock the connection down | Block the two write tools in Claude Code (done). Michael chose NOT to reconnect or change his dev-org Planning Center connection; it keeps all 8 products. |
+| 28 | Fix the setup guide | v1.2.2 patch |
+
+**What the check found (2026-12-05):** the dev-org "Planning Center MCP" connection (made Oct 30,
+2026) had 8 products: People, Services, Check-Ins, Giving, Groups, Calendar, Registrations,
+Publishing. Neither the Integrations page nor Planning Center's connection email shows whether
+People's Write access was granted. Planning Center's changelog (June 23, 2026) says the consent
+screen is a product picker plus a separate "Write access" option for People that enables the
+two write tools; the default is not stated. So the lock is two-part: leave Write access off at
+consent, and block the two tools in the client (Claude Code `permissions.deny`, Codex
+`disabled_tools`, claude.ai Team/Enterprise owners set them to Blocked). Claude Code's deny rule
+is in place on Michael's Mac; his dev-org connection is left as it is, by his choice.
