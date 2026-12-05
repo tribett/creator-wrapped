@@ -24,6 +24,27 @@ DEFAULT_STAGE = {"cover": "grey", "statement": "grey", "chapter": "coral", "medi
                  "quote": "green", "number": "yellow", "index": "grey", "closing": "grey",
                  "clip": "coral"}
 SLIDE_TYPES = set(DEFAULT_STAGE)
+# story.json is written from creators' files and chats, so it's untrusted input: every value that
+# reaches HTML classes, CSS or an ffmpeg filtergraph must come from one of these fixed sets.
+STAGES = {"grey", "coral", "pink", "yellow", "green", "ink"}
+BG_COLORS = {"coral", "pink", "green", "yellow", "ink"}
+XFADES = {"fade", "fadeblack", "fadewhite", "fadegrays", "dissolve", "distance", "radial", "pixelize",
+          "wipeleft", "wiperight", "wipeup", "wipedown", "wipetl", "wipetr", "wipebl", "wipebr",
+          "slideleft", "slideright", "slideup", "slidedown", "smoothleft", "smoothright", "smoothup", "smoothdown",
+          "circlecrop", "rectcrop", "circleopen", "circleclose", "vertopen", "vertclose", "horzopen", "horzclose",
+          "diagtl", "diagtr", "diagbl", "diagbr", "hlslice", "hrslice", "vuslice", "vdslice", "hblur",
+          "squeezeh", "squeezev", "zoomin"}
+FOCUS_RE = re.compile(r"^\d{1,3}(\.\d+)?% \d{1,3}(\.\d+)?%$")
+
+
+def safe_focus(src):
+    f = str(src.get("focus") or "")
+    return f if FOCUS_RE.match(f) else "50% 40%"
+
+
+def pick(value, allowed, default):
+    """Render-time guard: anything outside the allowlist falls back to the default."""
+    return value if value in allowed else default
 VIDEO_EXT = {".mp4", ".mov", ".m4v", ".webm", ".mkv"}
 IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
 # Phone legibility floors (px on the 1080-wide canvas). A 1080px slide shown ~360pt wide
@@ -70,10 +91,12 @@ def run(cmd, **kw):
 
 
 def chrome(args, url, timeout=90):
-    base = [which_chrome(), "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-sandbox",
-            "--allow-file-access-from-files", "--force-device-scale-factor=1",
+    base = [which_chrome(), "--headless=new", "--disable-gpu", "--hide-scrollbars",
+            "--force-device-scale-factor=1",
             "--virtual-time-budget=4000", "--no-pdf-header-footer", "--mute-audio",
             f"--user-data-dir={tempfile.mkdtemp(prefix='cw-chrome-')}"]
+    if hasattr(os, "geteuid") and os.geteuid() == 0:
+        base.append("--no-sandbox")  # Chrome refuses to start its sandbox as root (containers, CI)
     r = subprocess.run(base + args + [url], capture_output=True, text=True, timeout=timeout)
     return r
 
@@ -145,11 +168,27 @@ def validate(project, story, fmt, draft=False):
     title_numbers = set()
     for src in sources.values():
         title_numbers |= number_tokens(src.get("title", ""))
+        if src.get("focus") and not FOCUS_RE.match(str(src["focus"])):
+            errors.append(f"source '{src.get('id')}': focus must look like \"50% 40%\"")
     for i, s in enumerate(slides, 1):
         where = f"{fmt} #{i} ({s.get('type')})"
         t = s.get("type")
         if t not in SLIDE_TYPES:
             errors.append(f"{where}: unknown type '{t}'. Use one of {sorted(SLIDE_TYPES)}")
+        for key, allowed in (("stage", STAGES), ("card", BG_COLORS), ("panel", BG_COLORS), ("transition", XFADES)):
+            if s.get(key) is not None and s.get(key) not in allowed:
+                errors.append(f"{where}: {key} '{s.get(key)}' isn't one of {sorted(allowed)}")
+        if s.get("role") is not None and s.get("role") not in ROLE_COLORS:
+            errors.append(f"{where}: role '{s.get('role')}' isn't one of {sorted(ROLE_COLORS)}")
+        for it in s.get("items") or []:
+            if it.get("color") is not None and it.get("color") not in BG_COLORS:
+                errors.append(f"{where}: item color '{it.get('color')}' isn't one of {sorted(BG_COLORS)}")
+        for key in ("duration", "reveal_delay", "clip_start"):
+            if s.get(key) is not None:
+                try:
+                    float(s.get(key))
+                except (TypeError, ValueError):
+                    errors.append(f"{where}: {key} must be a number of seconds")
             continue
         if t == "clip" and fmt != "short":
             errors.append(f"{where}: clip scenes only exist in the Short; use a media slide with a poster frame.")
@@ -237,7 +276,7 @@ def media_html(project, story, sid, cls="", color="pink", poster_t=1.0):
         if p.suffix.lower() in VIDEO_EXT and p.exists():
             p = poster_frame(project, p, float(src.get("poster_time", poster_t)))
         if p.exists() and p.suffix.lower() in IMAGE_EXT | {".jpg"}:
-            inner = f'<img src="{p.as_uri()}" alt="{label}" style="object-position:{esc(src.get("focus", "50% 40%"))}">'
+            inner = f'<img src="{p.as_uri()}" alt="{label}" style="object-position:{safe_focus(src)}">'
     return f'<div class="card bg-{color} {cls}">{inner}</div>'
 
 
@@ -252,7 +291,7 @@ def marks(story, s, i, n, fmt):
 
 def slide_html(project, story, s, i, n, fmt):
     t = s["type"]
-    stage = s.get("stage") or ROLE_COLORS.get(s.get("role", ""), None) or DEFAULT_STAGE[t]
+    stage = pick(s.get("stage") or ROLE_COLORS.get(s.get("role", ""), None), STAGES, DEFAULT_STAGE[t])
     short = fmt == "short"
     k = 1.25 if short else 1.0
     m = marks(story, s, i, n, fmt)
@@ -276,7 +315,7 @@ def slide_html(project, story, s, i, n, fmt):
                  f'<div class="t label">{esc(s.get("label", ""))}</div>'
                  + (f'<p class="t body">{esc(s["body"])}</p>' if s.get("body") else "") + "</div></div>")
     elif t == "media":
-        color = s.get("card", "pink")
+        color = pick(s.get("card"), BG_COLORS, "pink")
         cap = (f'<figcaption><span class="t mark">{esc(s.get("caption_mark", ""))}</span>'
                + (f'<p class="t body">{esc(s["caption"])}</p>' if s.get("caption") else "") + "</figcaption>")
         inner = (f'{m}{fit("h2", "headline", s.get("headline", ""), int(104*k), int(56*k), "style=\"flex:0 1 auto;max-height:30%\"")}'
@@ -292,7 +331,7 @@ def slide_html(project, story, s, i, n, fmt):
     elif t == "index":
         rows = ""
         for it in (s.get("items") or [])[:5]:
-            c = ROLE_COLORS.get(it.get("role", "work"), it.get("color", "pink"))
+            c = pick(ROLE_COLORS.get(it.get("role", "work"), it.get("color")), BG_COLORS, "pink")
             rows += (f'<div class="row"><span class="dot bg-{c}"></span><span class="t title">{esc(it.get("title", ""))}</span>'
                      f'<span class="t mark">{esc(it.get("meta", ""))}</span></div>')
         inner = f'{m}{fit("h2", "headline", s.get("headline", ""), int(110*k), int(60*k))}<div class="rows">{rows}</div>'
@@ -303,7 +342,7 @@ def slide_html(project, story, s, i, n, fmt):
                  f'<div class="sign"><div class="rule"></div>{fit("p", "headline", s.get("headline", ""), int(76*k), int(48*k), "style=\"max-height:260px\"")}'
                  f'<span class="t mark">{esc(s.get("signoff") or story.get("creator", {}).get("handle", ""))}</span></div>')
     elif t == "clip":
-        color = s.get("panel", ROLE_COLORS.get(s.get("role", ""), "coral"))
+        color = pick(s.get("panel") or ROLE_COLORS.get(s.get("role", ""), "coral"), BG_COLORS, "coral")
         txt_cls = "stage-green" if color == "green" else ""
         inner = (f'{m}<div class="panel bg-{color} {txt_cls}">{fit("h2", "headline", s.get("headline", ""), 104, 56, "style=\"max-height:520px\"")}'
                  + (f'<span class="t mark">{esc(s["caption_mark"])}</span>' if s.get("caption_mark") else "") + "</div>")
@@ -557,7 +596,7 @@ def cmd_short(a):
         offset += dprev - TRANSITION
         timeline.append({"scene": k, "start": round(t0, 2), "end": round(offset + TRANSITION, 2)})
         t0 = offset
-        tr = scenes[k].get("transition") or default_transition(scenes[k])
+        tr = pick(scenes[k].get("transition"), XFADES, default_transition(scenes[k]))
         fc.append(f"{vlast}[{k}:v]xfade=transition={tr}:duration={TRANSITION}:offset={offset:.3f}[v{k}]")
         fc.append(f"{alast}[{k}:a]acrossfade=d={TRANSITION}[a{k}]")
         vlast, alast = f"[v{k}]", f"[a{k}]"
