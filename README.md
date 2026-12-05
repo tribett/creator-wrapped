@@ -9,7 +9,9 @@ It doesn't start from your analytics. It interviews you, one question at a time,
 moment worth telling, such as the viewer who did something with your work or the thing
 that went wrong the night before. Then it pitches 2–3 different stories and lets you
 choose. It renders with Spotify Wrapped pacing, checks that every number has a source,
-and confirms what you're OK sharing before anything is drawn. Publishing stays with you.
+and confirms what you're OK sharing before anything is drawn. Shorts get an original
+soundtrack composed by the renderer, so there's nothing to clear and no copyright claims, and every
+cut lands on the beat. Publishing stays with you.
 
 See [`samples/`](samples/) for real outputs. The same files with two different audiences
 produce two different stories.

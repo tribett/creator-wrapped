@@ -1,0 +1,574 @@
+{
+  "schema": "creator-wrapped/1",
+  "year": 2026,
+  "creator": {
+    "name": "Jo",
+    "handle": "@jomakesgames",
+    "voice": "direct, plain, short sentences; first person; no hype words",
+    "voice_samples": [
+      "the year I shipped my first game in public"
+    ]
+  },
+  "audience": {
+    "who": "YouTube Shorts viewers: players, other indie devs building in public",
+    "remember": "one devlog a day got a first game shipped, and it reached a 12-year-old who now wants to make games"
+  },
+  "interview": [
+    {
+      "q": "(opening request)",
+      "a": "Angle: 'the year I shipped my first game in public'. YouTube Short, 30-45s. Feature launch trailer, day-100 devlog, fan art + Steam review from a 12-year-old player (unnamed). Numbers OK: 41,000 wishlists, 100 devlogs.",
+      "unlocked": "Creator knew the angle; interview skipped per skill"
+    },
+    {
+      "q": "Consent checklist (trailer, devlog clip, fan art, review quote, 41,000 wishlists, 100 devlogs + dates, Lanternfall name); OK to share as-is?",
+      "a": "Yep, all good, ship it as-is. Sign it @jomakesgames in the corner.",
+      "unlocked": "All items cleared; handle @jomakesgames"
+    }
+  ],
+  "sources": [
+    {
+      "id": "trailer",
+      "type": "clip",
+      "path": "sources/clips/lanternfall-launch-trailer.mp4",
+      "title": "Lanternfall launch trailer",
+      "description": "Launch trailer, 8s vertical",
+      "label": "Launch trailer",
+      "clip_start": 0.0,
+      "share_ok": true
+    },
+    {
+      "id": "devlog100",
+      "type": "clip",
+      "path": "sources/clips/devlog-day-100.mp4",
+      "title": "Devlog day 100",
+      "description": "Day-100 devlog, 10s vertical: at the desk, cake with a '100' candle",
+      "label": "Devlog · day 100",
+      "clip_start": 1.0,
+      "share_ok": true
+    },
+    {
+      "id": "fanart",
+      "type": "image",
+      "path": "sources/images/fan-art.png",
+      "title": "Fan art: the lantern keeper",
+      "description": "Crayon fan art of the lantern keeper by a 12-year-old player",
+      "label": "Fan art",
+      "share_ok": true,
+      "share_note": "credit only as 'a 12-year-old player', never by name"
+    },
+    {
+      "id": "review",
+      "type": "quote",
+      "path": "sources/steam-review.txt",
+      "description": "Steam review (Recommended) from the same 12-year-old player",
+      "share_ok": true
+    },
+    {
+      "id": "stats",
+      "type": "note",
+      "path": "sources/stats.md",
+      "description": "Creator's stats note: release date, wishlists, devlog streak",
+      "share_ok": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "wishlists",
+      "kind": "number",
+      "text": "Wishlists before launch: 41,000",
+      "source": "stats",
+      "share_ok": true
+    },
+    {
+      "id": "devlogs",
+      "kind": "number",
+      "text": "Devlogs posted: 100 (day 1 to day 100 streak, Jun 4 - Sep 11)",
+      "source": "stats",
+      "share_ok": true
+    },
+    {
+      "id": "release",
+      "kind": "number",
+      "text": "Steam release: Sept 12, 2026",
+      "source": "stats",
+      "share_ok": true
+    },
+    {
+      "id": "kidage",
+      "kind": "fact",
+      "text": "The fan art and Steam review are from a 12-year-old player",
+      "source": "fanart",
+      "share_ok": true
+    },
+    {
+      "id": "reviewq",
+      "kind": "quote",
+      "text": "This game made me want to learn to make games. I drew the lantern keeper. 10/10",
+      "source": "review",
+      "share_ok": true
+    }
+  ],
+  "people": [
+    {
+      "name": "(player's real name, not provided)",
+      "share_ok": false,
+      "alias": "a 12-year-old player",
+      "note": "creator: don't name them; real name not in material"
+    }
+  ],
+  "pitches": [
+    {
+      "id": "A",
+      "title": "The year I shipped my first game in public",
+      "opening": "Lanternfall launch trailer, full bleed",
+      "featured": [
+        "trailer",
+        "devlog100",
+        "fanart",
+        "review"
+      ],
+      "for": "players and indie devs; remember the 100-day streak and the kid it reached",
+      "note": "Creator supplied the angle; no alternative pitches needed"
+    }
+  ],
+  "approved": {
+    "pitch": "A",
+    "title": "The year I shipped my first game in public",
+    "opening": "Launch trailer with the title over it",
+    "featured": [
+      "trailer",
+      "devlog100",
+      "fanart",
+      "review"
+    ],
+    "ending": "The 12-year-old's review, then 'What are you building in public next year?'",
+    "notes": "Numbers: 41,000 wishlists, 100 devlogs. Kid never named.",
+    "format": "short"
+  },
+  "outputs": {
+    "short": {
+      "scenes": [
+        {
+          "type": "clip",
+          "media": "trailer",
+          "kicker": "2026",
+          "headline": "The year I shipped my first game in public.",
+          "caption_mark": "Lanternfall · launch trailer",
+          "role": "moment",
+          "duration": 5.5
+        },
+        {
+          "type": "statement",
+          "headline": "June 4. Devlog, day 1.",
+          "body": "One a day, every day, until launch.",
+          "claims": [
+            "devlogs"
+          ],
+          "duration": 3.4
+        },
+        {
+          "type": "clip",
+          "media": "devlog100",
+          "headline": "Day 100.",
+          "caption_mark": "Devlog · Sep 11",
+          "role": "work",
+          "claims": [
+            "devlogs"
+          ],
+          "duration": 5.0
+        },
+        {
+          "type": "number",
+          "figure": "41,000",
+          "headline": "wishlists before launch day",
+          "source_note": "Steam, before Sept 12",
+          "claims": [
+            "wishlists",
+            "release"
+          ],
+          "duration": 3.6
+        },
+        {
+          "type": "statement",
+          "headline": "Lanternfall came out Sept 12.",
+          "body": "The best part wasn't a number.",
+          "claims": [
+            "release"
+          ],
+          "duration": 3.4
+        },
+        {
+          "type": "media",
+          "media": "fanart",
+          "headline": "A 12-year-old player drew the lantern keeper.",
+          "caption_mark": "Fan art · a 12-year-old player",
+          "role": "people",
+          "claims": [
+            "kidage"
+          ],
+          "duration": 4.6
+        },
+        {
+          "type": "quote",
+          "quote": "This game made me want to learn to make games.",
+          "claim": "reviewq",
+          "claims": [
+            "kidage"
+          ],
+          "attribution": "A 12-year-old player, Steam review",
+          "duration": 5.0
+        },
+        {
+          "type": "closing",
+          "word": "Ship",
+          "images": [
+            "fanart"
+          ],
+          "headline": "What are you building in public next year?",
+          "signoff": "@jomakesgames",
+          "duration": 4.6
+        }
+      ],
+      "music": "generated"
+    }
+  },
+  "revisions": [
+    {
+      "at": "2026-12-05",
+      "request": "(self-review of v1 phone preview)",
+      "change": "Scene 7 quote overflowed the top of the frame on phone; trimmed to 'This game made me want to learn to make games.' (fan-art frame already says they drew the lantern keeper)."
+    },
+    {
+      "at": "2026-12-05",
+      "request": "demo: add the generated music bed",
+      "change": "outputs.short.music = generated"
+    }
+  ],
+  "renders": [
+    {
+      "format": "short",
+      "file": "outputs/youtube-short-v1.mp4",
+      "rendered_at": "2026-12-05T11:18:30",
+      "approved_title": "The year I shipped my first game in public",
+      "layout": [
+        {
+          "i": 1,
+          "type": "clip",
+          "min_essential": 104,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 50,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "clip",
+          "min_essential": 104,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "number",
+          "min_essential": 150,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "statement",
+          "min_essential": 50,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "media",
+          "min_essential": 130,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "quote",
+          "min_essential": 54,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "closing",
+          "min_essential": 93,
+          "min_mark": 36,
+          "problems": []
+        }
+      ],
+      "timeline": [
+        {
+          "scene": 1,
+          "start": 0.0,
+          "end": 5.5
+        },
+        {
+          "scene": 2,
+          "start": 5.05,
+          "end": 8.45
+        },
+        {
+          "scene": 3,
+          "start": 8.0,
+          "end": 13.0
+        },
+        {
+          "scene": 4,
+          "start": 12.55,
+          "end": 16.15
+        },
+        {
+          "scene": 5,
+          "start": 15.7,
+          "end": 19.1
+        },
+        {
+          "scene": 6,
+          "start": 18.65,
+          "end": 23.25
+        },
+        {
+          "scene": 7,
+          "start": 22.8,
+          "end": 28.4
+        },
+        {
+          "scene": 8,
+          "start": 27.95,
+          "end": 32.55
+        }
+      ],
+      "duration": 32.55
+    },
+    {
+      "format": "short",
+      "file": "outputs/youtube-short-v2.mp4",
+      "rendered_at": "2026-12-05T11:19:40",
+      "approved_title": "The year I shipped my first game in public",
+      "layout": [
+        {
+          "i": 1,
+          "type": "clip",
+          "min_essential": 104,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 50,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "clip",
+          "min_essential": 104,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "number",
+          "min_essential": 150,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "statement",
+          "min_essential": 50,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "media",
+          "min_essential": 130,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "quote",
+          "min_essential": 54,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "closing",
+          "min_essential": 93,
+          "min_mark": 36,
+          "problems": []
+        }
+      ],
+      "timeline": [
+        {
+          "scene": 1,
+          "start": 0.0,
+          "end": 5.5
+        },
+        {
+          "scene": 2,
+          "start": 5.05,
+          "end": 8.45
+        },
+        {
+          "scene": 3,
+          "start": 8.0,
+          "end": 13.0
+        },
+        {
+          "scene": 4,
+          "start": 12.55,
+          "end": 16.15
+        },
+        {
+          "scene": 5,
+          "start": 15.7,
+          "end": 19.1
+        },
+        {
+          "scene": 6,
+          "start": 18.65,
+          "end": 23.25
+        },
+        {
+          "scene": 7,
+          "start": 22.8,
+          "end": 27.8
+        },
+        {
+          "scene": 8,
+          "start": 27.35,
+          "end": 31.95
+        }
+      ],
+      "duration": 31.95
+    },
+    {
+      "format": "short",
+      "file": "outputs/youtube-short-v1.mp4",
+      "rendered_at": "2026-12-05T12:16:14",
+      "approved_title": "The year I shipped my first game in public",
+      "layout": [
+        {
+          "i": 1,
+          "type": "clip",
+          "min_essential": 104,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 2,
+          "type": "statement",
+          "min_essential": 50,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 3,
+          "type": "clip",
+          "min_essential": 104,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 4,
+          "type": "number",
+          "min_essential": 150,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 5,
+          "type": "statement",
+          "min_essential": 50,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 6,
+          "type": "media",
+          "min_essential": 130,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 7,
+          "type": "quote",
+          "min_essential": 54,
+          "min_mark": 36,
+          "problems": []
+        },
+        {
+          "i": 8,
+          "type": "closing",
+          "min_essential": 93,
+          "min_mark": 36,
+          "problems": []
+        }
+      ],
+      "timeline": [
+        {
+          "scene": 1,
+          "start": 0.0,
+          "end": 5.27
+        },
+        {
+          "scene": 2,
+          "start": 4.82,
+          "end": 8.49
+        },
+        {
+          "scene": 3,
+          "start": 8.04,
+          "end": 12.77
+        },
+        {
+          "scene": 4,
+          "start": 12.32,
+          "end": 15.99
+        },
+        {
+          "scene": 5,
+          "start": 15.54,
+          "end": 19.2
+        },
+        {
+          "scene": 6,
+          "start": 18.75,
+          "end": 23.49
+        },
+        {
+          "scene": 7,
+          "start": 23.04,
+          "end": 27.77
+        },
+        {
+          "scene": 8,
+          "start": 27.32,
+          "end": 32.74
+        }
+      ],
+      "duration": 32.74,
+      "music": {
+        "generated": true,
+        "bpm": 112.0
+      }
+    }
+  ]
+}
