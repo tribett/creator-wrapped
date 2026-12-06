@@ -1,5 +1,7 @@
 # creator-wrapped
 
+> **Archived.** Its successor is **[founder-wrapped](https://github.com/tribett/founder-wrapped)**: a founder's year as a Wrapped story, counted from git, GitHub, Linear and meeting notes. The skills below still install and work as released (v1.2.2), but they won't be updated.
+
 An agent skill for Claude Code, Codex and other agents that read SKILL.md. It turns
 "Make my year-end Wrapped" into something a creator can publish: a LinkedIn carousel (PDF and
 caption), a YouTube Short (MP4), or a script with a shot list for a video they record
